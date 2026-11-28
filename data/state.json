@@ -304,7 +304,8 @@
   "7d4fefe35ece": 1795846093.951771,
   "291a1f561bb1": 1795846093.951772,
   "de60f3e95427": 1795859777.477474,
-  "012a740030d7": 1795890781.469693
+  "012a740030d7": 1795890781.469693,
+  "aedc6e28a785": 1795904470.473521
  },
  "queue": [
   {
@@ -559,6 +560,43 @@
    "type": "story",
    "files": [
     "stories/20261128-012a740030d7.jpg"
+   ]
+  },
+  {
+   "id": "aedc6e28a785",
+   "headline": "Medaka Kuroiwa Is Impervious to My Charms Saison 2 : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/11/toutes-les-infos-sur-lanime-medaka-kuroiwa-is-impervious-to-my-charms-saison-2/",
+   "work": "Medaka Kuroiwa Is Impervious to My Charms Saison 2",
+   "key": [
+    "charms",
+    "impervious",
+    "is",
+    "kuroiwa",
+    "medaka",
+    "my",
+    "to"
+   ],
+   "ts": 1795904472.025756,
+   "type": "post",
+   "files": [
+    "posts/20261128-aedc6e28a785.jpg"
+   ],
+   "caption": "🎬 MEDAKA KUROIWA IS IMPERVIOUS TO MY CHARMS SAISON 2 : TOUTES LES NOUVELLES INFOS\n\nDate de sortie, affiche officielle et trailer : L’anime Medaka Kuroiwa Is Impervious to My Charms Saison 2 ( Craque pour moi Medaka! Saison 2 ) dévoile toutes ses informations clés avant le retour des tentatives de séduction de Mona face à l’imperturbable moine Medaka. (via Adala News)\n\n📅 Date : 5 Janvier 2027\n🎥 Réalisation : Yoshiaki Okumura\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : Medaka Kuroiwa Is Impervious to My Charms Saison 2\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Medaka Kuroiwa Is Impervious to My Charms Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Medaka Kuroiwa Is Impervious to My Charms Saison 2 : toutes les nouvelles infos",
+   "visual": "visuals/20261128-aedc6e28a785.jpg"
+  },
+  {
+   "id": "aedc6e28a785",
+   "headline": "Medaka Kuroiwa Is Impervious to My Charms Saison 2 : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/11/toutes-les-infos-sur-lanime-medaka-kuroiwa-is-impervious-to-my-charms-saison-2/",
+   "work": "Medaka Kuroiwa Is Impervious to My Charms Saison 2",
+   "key": null,
+   "ts": 1795904472.025756,
+   "type": "story",
+   "files": [
+    "stories/20261128-aedc6e28a785.jpg"
    ]
   }
  ],
@@ -4445,7 +4483,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1795904437.9032865,
+ "ig_pause_until": 1795906292.8202865,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
