@@ -303,7 +303,8 @@
   "dd410300710e": 1795846093.951769,
   "7d4fefe35ece": 1795846093.951771,
   "291a1f561bb1": 1795846093.951772,
-  "de60f3e95427": 1795859777.477474
+  "de60f3e95427": 1795859777.477474,
+  "012a740030d7": 1795890781.469693
  },
  "queue": [
   {
@@ -554,6 +555,45 @@
    "type": "story",
    "files": [
     "stories/20261128-de60f3e95427.jpg"
+   ]
+  },
+  {
+   "id": "012a740030d7",
+   "headline": "The Eminence in Shadow : le film Lost Echoes sortira en mai 2027 au…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/film-the-eminence-in-shadow-lost-echoes-mai-2027-trailer/",
+   "work": "The Eminence in Shadow",
+   "key": [
+    "2027",
+    "echoes",
+    "eminence",
+    "in",
+    "japon",
+    "lost",
+    "mai",
+    "shadow",
+    "sortira"
+   ],
+   "ts": 1795890783.69269,
+   "type": "post",
+   "files": [
+    "posts/20261128-012a740030d7.jpg"
+   ],
+   "caption": "🎬 THE EMINENCE IN SHADOW : LE FILM LOST ECHOES SORTIRA EN MAI 2027 AU…\n\nÀ l’occasion d’un événement célébrant le quatrième anniversaire de la série animée et de son jeu vidéo, un premier trailer principal et un nouveau visuel ont également été dévoilés. Comme confirmé sur le site web officiel du projet, le film The Eminence in Shadow : Lost Echoes sortira en mai 2027 dans les cinémas japonais. (via Animotaku)\n\n📅 Date : mai 2027\n🎬 Studio : Nexus\n📺 Diffusion : ADN, Netflix\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : The Eminence in Shadow\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de The Eminence in Shadow et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#TheEminenceInShadow #anime #animefr #japanime #manga",
+   "alt": "ANIME — The Eminence in Shadow : le film Lost Echoes sortira en mai 2027 au…",
+   "visual": "visuals/20261128-012a740030d7.jpg"
+  },
+  {
+   "id": "012a740030d7",
+   "headline": "The Eminence in Shadow : le film Lost Echoes sortira en mai 2027 au…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/film-the-eminence-in-shadow-lost-echoes-mai-2027-trailer/",
+   "work": "The Eminence in Shadow",
+   "key": null,
+   "ts": 1795890783.69269,
+   "type": "story",
+   "files": [
+    "stories/20261128-012a740030d7.jpg"
    ]
   }
  ],
