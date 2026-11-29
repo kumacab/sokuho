@@ -1,6 +1,5 @@
 {
  "seen": {
-  "756cafb7df1d": 1793346502.156606,
   "1dffa9f5894d": 1793350143.487812,
   "ac24eacbdb8a": 1793354706.442405,
   "5606507a9d64": 1793354706.442632,
@@ -564,39 +563,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "756cafb7df1d",
-   "type": "reel",
-   "headline": "Solo Leveling: ARISE OVERDRIVE",
-   "key": [
-    "annoncee",
-    "arise",
-    "leveling",
-    "overdrive",
-    "ps5",
-    "series",
-    "solo",
-    "xbox"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/solo-leveling-arise-overdrive-ps5-xbox-series-date-sortie",
-   "visual": "visuals/20261030-756cafb7df1d.jpg",
-   "work": "Solo Leveling: ARISE OVERDRIVE",
-   "media_id": "18641756008047500",
-   "ts": 1793346713.193857,
-   "card": "posts/20261030-756cafb7df1d.jpg"
-  },
-  {
-   "id": "756cafb7df1d",
-   "type": "story",
-   "headline": "Solo Leveling: ARISE OVERDRIVE",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/solo-leveling-arise-overdrive-ps5-xbox-series-date-sortie",
-   "visual": null,
-   "work": "Solo Leveling: ARISE OVERDRIVE",
-   "media_id": "18124318750728936",
-   "ts": 1793346727.117627,
-   "card": null
-  },
   {
    "id": "5606507a9d64",
    "type": "post",
