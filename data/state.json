@@ -299,7 +299,8 @@
   "128e01bef1d5": 1795935472.720347,
   "6c9eeec7c6f7": 1795935472.72035,
   "6817e162ae95": 1795946423.200016,
-  "e7d798e7f6fc": 1795949157.663125
+  "e7d798e7f6fc": 1795949157.663125,
+  "c82595f852b5": 1795991114.681593
  },
  "queue": [
   {
@@ -551,6 +552,39 @@
    "type": "story",
    "files": [
     "stories/20261129-e7d798e7f6fc.jpg"
+   ]
+  },
+  {
+   "id": "c82595f852b5",
+   "headline": "Free Fire Daybreak : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/11/toutes-les-infos-sur-lanime-free-fire-daybreak/",
+   "work": "Free Fire Daybreak",
+   "key": [
+    "daybreak",
+    "fire",
+    "free"
+   ],
+   "ts": 1795991116.464328,
+   "type": "post",
+   "files": [
+    "posts/20261129-c82595f852b5.jpg"
+   ],
+   "caption": "🎬 FREE FIRE DAYBREAK : TOUTES LES NOUVELLES INFOS\n\nAdaptation officielle du célèbre battle royale Garena Free Fire, l’anime de science-fiction Free Fire Daybreak lève le voile sur son univers dystopique à travers un premier trailer nerveux, centré sur l’éveil des pouvoirs de Kelly au cœur de la mégapole de New Dawn. (via Adala News)\n\n📅 Date : Avril 2027\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : Free Fire Daybreak\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Free Fire Daybreak et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#FreeFireDaybreak #anime #animefr #japanime #manga",
+   "alt": "ANIME — Free Fire Daybreak : toutes les nouvelles infos",
+   "visual": "visuals/20261129-c82595f852b5.jpg"
+  },
+  {
+   "id": "c82595f852b5",
+   "headline": "Free Fire Daybreak : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/11/toutes-les-infos-sur-lanime-free-fire-daybreak/",
+   "work": "Free Fire Daybreak",
+   "key": null,
+   "ts": 1795991116.464328,
+   "type": "story",
+   "files": [
+    "stories/20261129-c82595f852b5.jpg"
    ]
   }
  ],
@@ -4133,7 +4167,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1795991084.3312757,
+ "ig_pause_until": 1795992930.7642043,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
