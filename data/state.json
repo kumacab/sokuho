@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e89c4a7ff696": 1793344675.66532,
   "756cafb7df1d": 1793346502.156606,
   "1dffa9f5894d": 1793350143.487812,
   "ac24eacbdb8a": 1793354706.442405,
@@ -565,34 +564,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "e89c4a7ff696",
-   "type": "reel",
-   "headline": "Death Stranding Isolations dévoile un teaser vidéo",
-   "key": [
-    "death",
-    "isolations",
-    "stranding"
-   ],
-   "link": "https://adala-news.fr/2026/10/lanime-death-stranding-isolations-en-teaser-video/",
-   "visual": "visuals/20261030-e89c4a7ff696.jpg",
-   "work": "Death Stranding Isolations",
-   "media_id": "17895546198615250",
-   "ts": 1793344792.483433,
-   "card": "posts/20261030-e89c4a7ff696.jpg"
-  },
-  {
-   "id": "e89c4a7ff696",
-   "type": "story",
-   "headline": "Death Stranding Isolations dévoile un teaser vidéo",
-   "key": null,
-   "link": "https://adala-news.fr/2026/10/lanime-death-stranding-isolations-en-teaser-video/",
-   "visual": null,
-   "work": "Death Stranding Isolations",
-   "media_id": "18140479225627596",
-   "ts": 1793344804.868707,
-   "card": null
-  },
   {
    "id": "756cafb7df1d",
    "type": "reel",
