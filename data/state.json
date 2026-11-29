@@ -1,6 +1,5 @@
 {
  "seen": {
-  "976aa611de98": 1793373861.970484,
   "498668d51599": 1793378420.150223,
   "e51271edb338": 1793382756.507905,
   "fec7218c978c": 1793443456.691285,
@@ -590,45 +589,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "976aa611de98",
-   "type": "post",
-   "headline": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess:…",
-   "key": [
-    "boss",
-    "chubby",
-    "devoile",
-    "final",
-    "is",
-    "me",
-    "obsessed",
-    "prince",
-    "reincarnated",
-    "somehow",
-    "special",
-    "villainess",
-    "visuel",
-    "with"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-reincarnated-me-visuel-special",
-   "visual": "visuals/20261030-976aa611de98.jpg",
-   "work": "",
-   "media_id": "18594586486068976",
-   "ts": 1793373920.032482,
-   "card": "posts/20261030-976aa611de98.jpg"
-  },
-  {
-   "id": "976aa611de98",
-   "type": "story",
-   "headline": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess:…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-reincarnated-me-visuel-special",
-   "visual": null,
-   "work": "",
-   "media_id": "17975316696156651",
-   "ts": 1793373932.242508,
-   "card": null
-  },
   {
    "id": "498668d51599",
    "type": "post",
