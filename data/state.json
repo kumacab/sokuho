@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e51271edb338": 1793382756.507905,
   "fec7218c978c": 1793443456.691285,
   "dba49ee8be41": 1793444371.692855,
   "beadd232a0e6": 1793445284.604696,
@@ -588,36 +587,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "e51271edb338",
-   "type": "post",
-   "headline": "Regarde Les Noces des Lucioles en VF sur Crunchyroll",
-   "key": [
-    "crunchyroll",
-    "lucioles",
-    "noces",
-    "regarde",
-    "vf"
-   ],
-   "link": "https://crunchyroll.com/fr/news/announcements/2026/10/30/regarder-les-noces-des-lucioles-vf-crunchyroll",
-   "visual": "visuals/20261030-e51271edb338.jpg",
-   "work": "",
-   "media_id": "18095462261168831",
-   "ts": 1793382805.667754,
-   "card": "posts/20261030-e51271edb338.jpg"
-  },
-  {
-   "id": "e51271edb338",
-   "type": "story",
-   "headline": "Regarde Les Noces des Lucioles en VF sur Crunchyroll",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/announcements/2026/10/30/regarder-les-noces-des-lucioles-vf-crunchyroll",
-   "visual": null,
-   "work": "",
-   "media_id": "18115871323861087",
-   "ts": 1793382819.387344,
-   "card": null
-  },
   {
    "id": "fec7218c978c",
    "type": "reel",
