@@ -1,6 +1,5 @@
 {
  "seen": {
-  "498668d51599": 1793378420.150223,
   "e51271edb338": 1793382756.507905,
   "fec7218c978c": 1793443456.691285,
   "dba49ee8be41": 1793444371.692855,
@@ -589,41 +588,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "498668d51599",
-   "type": "post",
-   "headline": "Chitose Is in the Ramune Bottle Cour 2 : L'été s'invite dans un nouveau…",
-   "key": [
-    "bottle",
-    "chitose",
-    "cour",
-    "dans",
-    "ete",
-    "in",
-    "invite",
-    "is",
-    "ramune",
-    "visuel"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/chitose-is-in-the-ramune-bottle-cour-2-visuel-ete",
-   "visual": "visuals/20261030-498668d51599.jpg",
-   "work": "Chitose Is in the Ramune Bottle Cour 2",
-   "media_id": "18020786786739259",
-   "ts": 1793378469.718292,
-   "card": "posts/20261030-498668d51599.jpg"
-  },
-  {
-   "id": "498668d51599",
-   "type": "story",
-   "headline": "Chitose Is in the Ramune Bottle Cour 2 : L'été s'invite dans un nouveau…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/chitose-is-in-the-ramune-bottle-cour-2-visuel-ete",
-   "visual": null,
-   "work": "Chitose Is in the Ramune Bottle Cour 2",
-   "media_id": "18210007081365217",
-   "ts": 1793378482.734359,
-   "card": null
-  },
   {
    "id": "car-movies-2026-W44",
    "type": "carousel",
@@ -4244,7 +4208,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1795971020.5354009,
+ "ig_pause_until": 1795972847.0573618,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
