@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ddc8bf6d2ef2": 1793369309.736268,
   "976aa611de98": 1793373861.970484,
   "498668d51599": 1793378420.150223,
   "e51271edb338": 1793382756.507905,
@@ -591,37 +590,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "ddc8bf6d2ef2",
-   "type": "post",
-   "headline": "Mercedes and the Waning Moon : Nouveau Trailer et nouvelles voix",
-   "key": [
-    "and",
-    "mercedes",
-    "moon",
-    "nouvelles",
-    "voix",
-    "waning"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/mercedes-and-the-waning-moon-trailer-casting",
-   "visual": "visuals/20261030-ddc8bf6d2ef2.jpg",
-   "work": "Mercedes and the Waning Moon",
-   "media_id": "18117735773097796",
-   "ts": 1793369358.401596,
-   "card": "posts/20261030-ddc8bf6d2ef2.jpg"
-  },
-  {
-   "id": "ddc8bf6d2ef2",
-   "type": "story",
-   "headline": "Mercedes and the Waning Moon : Nouveau Trailer et nouvelles voix",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/mercedes-and-the-waning-moon-trailer-casting",
-   "visual": null,
-   "work": "Mercedes and the Waning Moon",
-   "media_id": "18121089554287810",
-   "ts": 1793369372.405082,
-   "card": null
-  },
   {
    "id": "976aa611de98",
    "type": "post",
@@ -4316,7 +4284,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1795961899.585543,
+ "ig_pause_until": 1795963715.4728549,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
