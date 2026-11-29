@@ -1,6 +1,5 @@
 {
  "seen": {
-  "20593775b6a5": 1793362910.356345,
   "ddc8bf6d2ef2": 1793369309.736268,
   "976aa611de98": 1793373861.970484,
   "498668d51599": 1793378420.150223,
@@ -592,38 +591,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "20593775b6a5",
-   "type": "reel",
-   "headline": "L’anime Destiny Unchain Online sortira en 2027 et dévoile son Premier…",
-   "key": [
-    "2027",
-    "destiny",
-    "devoile",
-    "online",
-    "premier",
-    "sortira",
-    "unchain"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-destiny-unchain-online-2027-teaser/",
-   "visual": "visuals/20261030-20593775b6a5.jpg",
-   "work": "anime Destiny Unchain Online",
-   "media_id": "18126527221927969",
-   "ts": 1793362987.849723,
-   "card": "posts/20261030-20593775b6a5.jpg"
-  },
-  {
-   "id": "20593775b6a5",
-   "type": "story",
-   "headline": "L’anime Destiny Unchain Online sortira en 2027 et dévoile son Premier…",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-destiny-unchain-online-2027-teaser/",
-   "visual": null,
-   "work": "anime Destiny Unchain Online",
-   "media_id": "18062343134796091",
-   "ts": 1793363001.502274,
-   "card": null
-  },
   {
    "id": "ddc8bf6d2ef2",
    "type": "post",
