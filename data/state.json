@@ -1,7 +1,5 @@
 {
  "seen": {
-  "ac24eacbdb8a": 1793354706.442405,
-  "5606507a9d64": 1793354706.442632,
   "6a2b6c1c1aa3": 1793358348.978943,
   "20593775b6a5": 1793362910.356345,
   "ddc8bf6d2ef2": 1793369309.736268,
@@ -595,38 +593,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "5606507a9d64",
-   "type": "post",
-   "headline": "Marshmello x JUJUTSU KAISEN : Une collaboration sur le passé de Gojo et…",
-   "key": [
-    "collaboration",
-    "geto",
-    "gojo",
-    "jujutsu",
-    "kaisen",
-    "marshmello",
-    "passe"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/marshmello-jujutsu-kaisen-collaboration-collection-gojo-geto",
-   "visual": "visuals/20261030-5606507a9d64.jpg",
-   "work": "Marshmello x JUJUTSU KAISEN",
-   "media_id": "17992689543112071",
-   "ts": 1793354754.880138,
-   "card": "posts/20261030-5606507a9d64.jpg"
-  },
-  {
-   "id": "5606507a9d64",
-   "type": "story",
-   "headline": "Marshmello x JUJUTSU KAISEN : Une collaboration sur le passé de Gojo et…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/marshmello-jujutsu-kaisen-collaboration-collection-gojo-geto",
-   "visual": null,
-   "work": "Marshmello x JUJUTSU KAISEN",
-   "media_id": "18187151815420442",
-   "ts": 1793354767.719884,
-   "card": null
-  },
   {
    "id": "6a2b6c1c1aa3",
    "type": "reel",
@@ -4416,7 +4382,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1795947309.023309,
+ "ig_pause_until": 1795949137.6151621,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
