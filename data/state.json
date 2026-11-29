@@ -524,45 +524,6 @@
    ]
   },
   {
-   "id": "012a740030d7",
-   "headline": "The Eminence in Shadow : le film Lost Echoes sortira en mai 2027 au…",
-   "category": "ANIME",
-   "link": "https://animotaku.fr/actualite/film-the-eminence-in-shadow-lost-echoes-mai-2027-trailer/",
-   "work": "The Eminence in Shadow",
-   "key": [
-    "2027",
-    "echoes",
-    "eminence",
-    "in",
-    "japon",
-    "lost",
-    "mai",
-    "shadow",
-    "sortira"
-   ],
-   "ts": 1795890783.69269,
-   "type": "post",
-   "files": [
-    "posts/20261128-012a740030d7.jpg"
-   ],
-   "caption": "🎬 THE EMINENCE IN SHADOW : LE FILM LOST ECHOES SORTIRA EN MAI 2027 AU…\n\nÀ l’occasion d’un événement célébrant le quatrième anniversaire de la série animée et de son jeu vidéo, un premier trailer principal et un nouveau visuel ont également été dévoilés. Comme confirmé sur le site web officiel du projet, le film The Eminence in Shadow : Lost Echoes sortira en mai 2027 dans les cinémas japonais. (via Animotaku)\n\n📅 Date : mai 2027\n🎬 Studio : Nexus\n📺 Diffusion : ADN, Netflix\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : The Eminence in Shadow\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de The Eminence in Shadow et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#TheEminenceInShadow #anime #animefr #japanime #manga",
-   "alt": "ANIME — The Eminence in Shadow : le film Lost Echoes sortira en mai 2027 au…",
-   "visual": "visuals/20261128-012a740030d7.jpg"
-  },
-  {
-   "id": "012a740030d7",
-   "headline": "The Eminence in Shadow : le film Lost Echoes sortira en mai 2027 au…",
-   "category": "ANIME",
-   "link": "https://animotaku.fr/actualite/film-the-eminence-in-shadow-lost-echoes-mai-2027-trailer/",
-   "work": "The Eminence in Shadow",
-   "key": null,
-   "ts": 1795890783.69269,
-   "type": "story",
-   "files": [
-    "stories/20261128-012a740030d7.jpg"
-   ]
-  },
-  {
    "id": "aedc6e28a785",
    "headline": "Medaka Kuroiwa Is Impervious to My Charms Saison 2 : toutes les nouvelles infos",
    "category": "ANIME",
@@ -4483,7 +4444,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1795934533.391014,
+ "ig_pause_until": 1795936358.0471218,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
