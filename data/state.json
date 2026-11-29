@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6a2b6c1c1aa3": 1793358348.978943,
   "20593775b6a5": 1793362910.356345,
   "ddc8bf6d2ef2": 1793369309.736268,
   "976aa611de98": 1793373861.970484,
@@ -593,38 +592,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "6a2b6c1c1aa3",
-   "type": "reel",
-   "headline": "Destiny Unchain Online : Diffusion en 2027, Trailer, casting et staff",
-   "key": [
-    "2027",
-    "casting",
-    "destiny",
-    "diffusion",
-    "online",
-    "staff",
-    "unchain"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/destiny-unchain-online-2027-trailer-staff-casting",
-   "visual": "visuals/20261030-6a2b6c1c1aa3.jpg",
-   "work": "Destiny Unchain Online",
-   "media_id": "18645326404025709",
-   "ts": 1793358466.354166,
-   "card": "posts/20261030-6a2b6c1c1aa3.jpg"
-  },
-  {
-   "id": "6a2b6c1c1aa3",
-   "type": "story",
-   "headline": "Destiny Unchain Online : Diffusion en 2027, Trailer, casting et staff",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/10/30/destiny-unchain-online-2027-trailer-staff-casting",
-   "visual": null,
-   "work": "Destiny Unchain Online",
-   "media_id": "18079757189718843",
-   "ts": 1793358477.7839,
-   "card": null
-  },
   {
    "id": "20593775b6a5",
    "type": "reel",
@@ -4382,7 +4349,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1795950971.2157853,
+ "ig_pause_until": 1795952780.158804,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
