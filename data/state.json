@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ae12de5f97c0": 1793467155.891545,
   "2926c32b721b": 1793528212.444539,
   "a1dd2c66a888": 1793530035.607633,
   "d8157faa7940": 1793540066.896644,
@@ -611,38 +610,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "ae12de5f97c0",
-   "type": "post",
-   "headline": "L’anime Romelia War Chronicle Part 2 arrive au Printemps 2027",
-   "key": [
-    "2027",
-    "arrive",
-    "chronicle",
-    "part",
-    "printemps",
-    "romelia",
-    "war"
-   ],
-   "link": "https://adala-news.fr/2026/10/lanime-romelia-war-chronicle-part-2-arrive-au-printemps-2027/",
-   "visual": "visuals/20261031-ae12de5f97c0.jpg",
-   "work": "Romelia War Chronicle",
-   "media_id": "17971300533188890",
-   "ts": 1793467206.054538,
-   "card": "posts/20261031-ae12de5f97c0.jpg"
-  },
-  {
-   "id": "ae12de5f97c0",
-   "type": "story",
-   "headline": "L’anime Romelia War Chronicle Part 2 arrive au Printemps 2027",
-   "key": null,
-   "link": "https://adala-news.fr/2026/10/lanime-romelia-war-chronicle-part-2-arrive-au-printemps-2027/",
-   "visual": null,
-   "work": "Romelia War Chronicle",
-   "media_id": "18091743239499757",
-   "ts": 1793467220.395875,
-   "card": null
-  },
   {
    "id": "2926c32b721b",
    "type": "reel",
@@ -4095,7 +4062,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796059577.6664922,
+ "ig_pause_until": 1796061407.7734666,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
