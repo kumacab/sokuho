@@ -1,6 +1,5 @@
 {
  "seen": {
-  "beadd232a0e6": 1793445284.604696,
   "564a32a30a9b": 1793447103.88626,
   "ae12de5f97c0": 1793467155.891545,
   "2926c32b721b": 1793528212.444539,
@@ -524,38 +523,6 @@
    ]
   },
   {
-   "id": "4ae53b5b2b30",
-   "headline": "L’anime Oblivion Battery Saison 2, en Teaser Vidéo et Date de sortie",
-   "category": "ANIME",
-   "link": "https://adala-news.fr/2026/11/lanime-oblivion-battery-saison-2-en-teaser-video-et-date-de-sortie/",
-   "work": "Oblivion Battery Saison 2",
-   "key": [
-    "battery",
-    "oblivion"
-   ],
-   "ts": 1795993859.705807,
-   "type": "post",
-   "files": [
-    "posts/20261129-4ae53b5b2b30.jpg"
-   ],
-   "caption": "🎬 L’ANIME OBLIVION BATTERY SAISON 2, EN TEASER VIDÉO ET DATE DE SORTIE\n\nL’anime Oblivion Battery Saison 2 ( Boukyaku Battery Saison 2 ) arrive au Printemps 2027 et se montre avec un Teaser Vidéo ! La série animée Oblivion Battery Saison 2 est prévue pour Avril 2027. On suit l’histoire de Haruka, un lanceur exceptionnellement talentueux, et de Kei, un receveur habile, qui a perdu la mémoire suite à un accident. (via Adala News)\n\n📅 Date : Printemps 2027\n🎥 Réalisation : Parako Shinohara\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : Oblivion Battery Saison 2\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’Oblivion Battery Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#OblivionBatterySaison2 #anime #animefr #japanime #manga",
-   "alt": "ANIME — L’anime Oblivion Battery Saison 2, en Teaser Vidéo et Date de sortie",
-   "visual": "visuals/20261129-4ae53b5b2b30.jpg"
-  },
-  {
-   "id": "4ae53b5b2b30",
-   "headline": "L’anime Oblivion Battery Saison 2, en Teaser Vidéo et Date de sortie",
-   "category": "ANIME",
-   "link": "https://adala-news.fr/2026/11/lanime-oblivion-battery-saison-2-en-teaser-video-et-date-de-sortie/",
-   "work": "Oblivion Battery Saison 2",
-   "key": null,
-   "ts": 1795993859.705807,
-   "type": "story",
-   "files": [
-    "stories/20261129-4ae53b5b2b30.jpg"
-   ]
-  },
-  {
    "id": "car-week-2026-W49",
    "type": "carousel",
    "headline": "🗓️ LE PLANNING DE LA SEMAINE EST LÀ ! (30/11 → 6/12)",
@@ -609,37 +576,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "beadd232a0e6",
-   "type": "post",
-   "headline": "Mercedes de la Lune Décroissante (Kaketa Tsuki no Mercedes) : toutes les nouvelles infos",
-   "key": [
-    "decroissante",
-    "kaketa",
-    "lune",
-    "mercedes",
-    "no",
-    "tsuki"
-   ],
-   "link": "https://adala-news.fr/2026/10/toutes-les-infos-sur-lanime-mercedes-de-la-lune-decroissante-kaketa-tsuki-no-mercedes/",
-   "visual": "visuals/20261031-beadd232a0e6.jpg",
-   "work": "Mercedes de la Lune Décroissante",
-   "media_id": "17965356372220628",
-   "ts": 1793445340.629102,
-   "card": "posts/20261031-beadd232a0e6.jpg"
-  },
-  {
-   "id": "beadd232a0e6",
-   "type": "story",
-   "headline": "Mercedes de la Lune Décroissante (Kaketa Tsuki no Mercedes) : toutes les nouvelles infos",
-   "key": null,
-   "link": "https://adala-news.fr/2026/10/toutes-les-infos-sur-lanime-mercedes-de-la-lune-decroissante-kaketa-tsuki-no-mercedes/",
-   "visual": null,
-   "work": "Mercedes de la Lune Décroissante",
-   "media_id": "18121075063970626",
-   "ts": 1793445354.676005,
-   "card": null
-  },
   {
    "id": "564a32a30a9b",
    "type": "reel",
@@ -4152,7 +4088,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796037647.4559135,
+ "ig_pause_until": 1796039458.7907054,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
