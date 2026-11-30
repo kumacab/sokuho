@@ -1,6 +1,5 @@
 {
  "seen": {
-  "564a32a30a9b": 1793447103.88626,
   "ae12de5f97c0": 1793467155.891545,
   "2926c32b721b": 1793528212.444539,
   "a1dd2c66a888": 1793530035.607633,
@@ -612,34 +611,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "564a32a30a9b",
-   "type": "reel",
-   "headline": "Hagure Idol Jigokuhen adapté en anime",
-   "key": [
-    "hagure",
-    "idol",
-    "jigokuhen"
-   ],
-   "link": "https://adala-news.fr/2026/10/le-manga-hagure-idol-jigokuhen-adapte-en-anime/",
-   "visual": "visuals/20261031-564a32a30a9b.jpg",
-   "work": "Hagure Idol Jigokuhen",
-   "media_id": "18113894126156275",
-   "ts": 1793447181.282129,
-   "card": "posts/20261031-564a32a30a9b.jpg"
-  },
-  {
-   "id": "564a32a30a9b",
-   "type": "story",
-   "headline": "Hagure Idol Jigokuhen adapté en anime",
-   "key": null,
-   "link": "https://adala-news.fr/2026/10/le-manga-hagure-idol-jigokuhen-adapte-en-anime/",
-   "visual": null,
-   "work": "Hagure Idol Jigokuhen",
-   "media_id": "17963121651228687",
-   "ts": 1793447194.90776,
-   "card": null
-  },
   {
    "id": "ae12de5f97c0",
    "type": "post",
@@ -4124,7 +4095,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796039458.7907054,
+ "ig_pause_until": 1796041280.6580243,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
