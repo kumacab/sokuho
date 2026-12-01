@@ -307,7 +307,8 @@
   "a4b2221b714c": 1796105284.982399,
   "b07755469a22": 1796105284.9824,
   "7c393ba40349": 1796105284.982401,
-  "39ad3b6f6cdb": 1796125368.946045
+  "39ad3b6f6cdb": 1796125368.946045,
+  "d5245d78ae1e": 1796150063.456037
  },
  "queue": [
   {
@@ -580,6 +581,41 @@
    "type": "story",
    "files": [
     "stories/20261201-39ad3b6f6cdb.jpg"
+   ]
+  },
+  {
+   "id": "d5245d78ae1e",
+   "headline": "Dengeki Daisy : Date de diffusion et génériques dans le nouveau Trailer",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/1/dengeki-daisy-date-diffusion-trailer-generiques-casting",
+   "work": "Dengeki Daisy",
+   "key": [
+    "daisy",
+    "dans",
+    "dengeki",
+    "diffusion",
+    "generiques"
+   ],
+   "ts": 1796150064.503977,
+   "type": "post",
+   "files": [
+    "posts/20261201-d5245d78ae1e.jpg"
+   ],
+   "caption": "🎬 DENGEKI DAISY : DATE DE DIFFUSION ET GÉNÉRIQUES DANS LE NOUVEAU TRAILER\n\nUne toute nouvelle bande-annonce de Dengeki Daisy a été dévoilée, donnant un aperçu des génériques de cet anime de romance. La diffusion en deux cours ininterrompue débutera le 9 janvier 2027 au Japon. (via Crunchyroll News)\n\n📅 Date : 9 janvier 2027\n🎬 Studio : Deen\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Dengeki Daisy\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Dengeki Daisy et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#DengekiDaisy #anime #animefr #japanime #manga",
+   "alt": "ANIME — Dengeki Daisy : Date de diffusion et génériques dans le nouveau Trailer",
+   "visual": "visuals/20261201-d5245d78ae1e.jpg"
+  },
+  {
+   "id": "d5245d78ae1e",
+   "headline": "Dengeki Daisy : Date de diffusion et génériques dans le nouveau Trailer",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/1/dengeki-daisy-date-diffusion-trailer-generiques-casting",
+   "work": "Dengeki Daisy",
+   "key": null,
+   "ts": 1796150064.503977,
+   "type": "story",
+   "files": [
+    "stories/20261201-d5245d78ae1e.jpg"
    ]
   }
  ],
@@ -3892,7 +3928,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796150032.5823567,
+ "ig_pause_until": 1796151882.291191,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
