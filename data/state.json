@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a1dd2c66a888": 1793530035.607633,
   "d8157faa7940": 1793540066.896644,
   "c99b33db07f8": 1793553727.33038,
   "e922720e9a7f": 1793612154.999397,
@@ -622,32 +621,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "a1dd2c66a888",
-   "type": "reel",
-   "headline": "Charisma dévoile un teaser vidéo",
-   "key": [
-    "charisma"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-charisma-en-teaser-video/",
-   "visual": "visuals/20261101-a1dd2c66a888.jpg",
-   "work": "Charisma",
-   "media_id": "17914006008550857",
-   "ts": 1793530113.033292,
-   "card": "posts/20261101-a1dd2c66a888.jpg"
-  },
-  {
-   "id": "a1dd2c66a888",
-   "type": "story",
-   "headline": "Charisma dévoile un teaser vidéo",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-charisma-en-teaser-video/",
-   "visual": null,
-   "work": "Charisma",
-   "media_id": "18197474521360353",
-   "ts": 1793530125.968599,
-   "card": null
-  },
   {
    "id": "d8157faa7940",
    "type": "reel",
