@@ -308,7 +308,8 @@
   "3552150f9808": 1796105284.982397,
   "a4b2221b714c": 1796105284.982399,
   "b07755469a22": 1796105284.9824,
-  "7c393ba40349": 1796105284.982401
+  "7c393ba40349": 1796105284.982401,
+  "39ad3b6f6cdb": 1796125368.946045
  },
  "queue": [
   {
@@ -575,6 +576,45 @@
    "type": "story",
    "files": [
     "stories/20261201-7c393ba40349.jpg"
+   ]
+  },
+  {
+   "id": "39ad3b6f6cdb",
+   "headline": "MASHLE : Le film live-action dévoile un Trailer et les Visuels de 16…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/1/mashle-magic-and-muscles-film-live-action-casting-trailer-visuels",
+   "work": "MASHLE",
+   "key": [
+    "16",
+    "action",
+    "casting",
+    "devoile",
+    "live",
+    "mashle",
+    "membres",
+    "nouveaux",
+    "visuels"
+   ],
+   "ts": 1796125369.758488,
+   "type": "post",
+   "files": [
+    "posts/20261201-39ad3b6f6cdb.jpg"
+   ],
+   "caption": "🎬 MASHLE : LE FILM LIVE-ACTION DÉVOILE UN TRAILER ET LES VISUELS DE 16…\n\nLe site web du film en prise de vues réelles MASHLE: MAGIC AND MUSCLES a dévoilé aujourd’hui une bande-annonce et des images révélant les noms de 16 nouveaux membres de son casting. L'adaptation live-action du manga de Hajime Komoto devrait sortir au Japon le 19 mars 2027. (via Crunchyroll News)\n\n📅 Date : janvier 2027\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 13\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : MASHLE\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de MASHLE et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#MASHLE #anime #animefr #japanime #manga",
+   "alt": "ANIME — MASHLE : Le film live-action dévoile un Trailer et les Visuels de 16…",
+   "visual": "visuals/20261201-39ad3b6f6cdb.jpg"
+  },
+  {
+   "id": "39ad3b6f6cdb",
+   "headline": "MASHLE : Le film live-action dévoile un Trailer et les Visuels de 16…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/1/mashle-magic-and-muscles-film-live-action-casting-trailer-visuels",
+   "work": "MASHLE",
+   "key": null,
+   "ts": 1796125369.758488,
+   "type": "story",
+   "files": [
+    "stories/20261201-39ad3b6f6cdb.jpg"
    ]
   }
  ],
