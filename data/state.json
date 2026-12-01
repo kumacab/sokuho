@@ -306,7 +306,11 @@
   "e3b9a979687c": 1796038572.115252,
   "e85865aa6b75": 1796080607.370566,
   "e646667ba353": 1796080607.370567,
-  "267cea0e0eef": 1796080607.370568
+  "267cea0e0eef": 1796080607.370568,
+  "3552150f9808": 1796105284.982397,
+  "a4b2221b714c": 1796105284.982399,
+  "b07755469a22": 1796105284.9824,
+  "7c393ba40349": 1796105284.982401
  },
  "queue": [
   {
@@ -582,6 +586,39 @@
    "type": "story",
    "files": [
     "stories/20261130-267cea0e0eef.jpg"
+   ]
+  },
+  {
+   "id": "7c393ba40349",
+   "headline": "Ultimate Exorcist Kiyoshi adapté en anime",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/11/le-manga-ultimate-exorcist-kiyoshi-adapte-en-anime/",
+   "work": "Ultimate Exorcist Kiyoshi",
+   "key": [
+    "exorcist",
+    "kiyoshi",
+    "ultimate"
+   ],
+   "ts": 1796105286.505702,
+   "type": "post",
+   "files": [
+    "posts/20261201-7c393ba40349.jpg"
+   ],
+   "caption": "🎬 ULTIMATE EXORCIST KIYOSHI ADAPTÉ EN ANIME\n\nC’est par le biais de Sugoilite que nous apprenons l’adaptation en anime du manga Ultimate Exorcist Kiyoshi ( Exorcist no Kiyoshi-kun ) de USUI Shouichi ! La date de sortie n’a pas encore été révélée. Plus d’informations prochainement. (via Adala News)\n\n📺 Diffusion : Crunchyroll\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : Ultimate Exorcist Kiyoshi\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’Ultimate Exorcist Kiyoshi et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#UltimateExorcistKiyoshi #anime #animefr #japanime #manga",
+   "alt": "ANIME — Ultimate Exorcist Kiyoshi adapté en anime",
+   "visual": "visuals/20261201-7c393ba40349.jpg"
+  },
+  {
+   "id": "7c393ba40349",
+   "headline": "Ultimate Exorcist Kiyoshi adapté en anime",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/11/le-manga-ultimate-exorcist-kiyoshi-adapte-en-anime/",
+   "work": "Ultimate Exorcist Kiyoshi",
+   "key": null,
+   "ts": 1796105286.505702,
+   "type": "story",
+   "files": [
+    "stories/20261201-7c393ba40349.jpg"
    ]
   }
  ],
@@ -4038,7 +4075,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796083319.0385308,
+ "ig_pause_until": 1796107100.8633246,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
