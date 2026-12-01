@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2926c32b721b": 1793528212.444539,
   "a1dd2c66a888": 1793530035.607633,
   "d8157faa7940": 1793540066.896644,
   "c99b33db07f8": 1793553727.33038,
@@ -623,40 +622,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "2926c32b721b",
-   "type": "reel",
-   "headline": "L’anime SHIBA INU ROOMS annoncé pour l’été 2027 au Japon",
-   "key": [
-    "2027",
-    "devoiles",
-    "ete",
-    "inu",
-    "japon",
-    "premier",
-    "rooms",
-    "shiba",
-    "visuel"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-shiba-inu-rooms-annonce-ete-2027/",
-   "visual": "visuals/20261101-2926c32b721b.jpg",
-   "work": "",
-   "media_id": "18098723060426062",
-   "ts": 1793528393.304871,
-   "card": "posts/20261101-2926c32b721b.jpg"
-  },
-  {
-   "id": "2926c32b721b",
-   "type": "story",
-   "headline": "L’anime SHIBA INU ROOMS annoncé pour l’été 2027 au Japon",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-shiba-inu-rooms-annonce-ete-2027/",
-   "visual": null,
-   "work": "",
-   "media_id": "18440707390178714",
-   "ts": 1793528406.450004,
-   "card": null
-  },
   {
    "id": "a1dd2c66a888",
    "type": "reel",
