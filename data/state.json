@@ -1,6 +1,5 @@
 {
  "seen": {
-  "4eb00f6db246": 1793630441.216035,
   "95d12b0f02d8": 1793631355.009181,
   "99e8e798e083": 1793697272.720792,
   "24c2cb9e2abf": 1793700003.606398,
@@ -627,38 +626,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "4eb00f6db246",
-   "type": "reel",
-   "headline": "La mascotte de Sanrio Kuromi aura droit à un film anime prévu pour 2027",
-   "key": [
-    "2027",
-    "aura",
-    "droit",
-    "kuromi",
-    "mascotte",
-    "prevu",
-    "sanrio"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/kuromi-mascotte-sanrio-film-anime-2027",
-   "visual": "visuals/20261102-4eb00f6db246.jpg",
-   "work": "",
-   "media_id": "18429821932159187",
-   "ts": 1793630560.503581,
-   "card": "posts/20261102-4eb00f6db246.jpg"
-  },
-  {
-   "id": "4eb00f6db246",
-   "type": "story",
-   "headline": "La mascotte de Sanrio Kuromi aura droit à un film anime prévu pour 2027",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/kuromi-mascotte-sanrio-film-anime-2027",
-   "visual": null,
-   "work": "",
-   "media_id": "18117476756276617",
-   "ts": 1793630573.526193,
-   "card": null
-  },
   {
    "id": "95d12b0f02d8",
    "type": "post",
@@ -3700,7 +3667,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796223136.1953716,
+ "ig_pause_until": 1796224962.4639435,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
