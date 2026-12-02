@@ -1,6 +1,5 @@
 {
  "seen": {
-  "95d12b0f02d8": 1793631355.009181,
   "99e8e798e083": 1793697272.720792,
   "24c2cb9e2abf": 1793700003.606398,
   "433d4a33242a": 1793704566.919468,
@@ -626,37 +625,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "95d12b0f02d8",
-   "type": "post",
-   "headline": "Shiba Inu Rooms sera adapté en anime dès l'été 2027",
-   "key": [
-    "2027",
-    "ete",
-    "inu",
-    "rooms",
-    "sera",
-    "shiba"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/shiba-inu-rooms-annonce-adaptation-ete-2027",
-   "visual": "visuals/20261102-95d12b0f02d8.jpg",
-   "work": "",
-   "media_id": "18127125103924224",
-   "ts": 1793631427.217773,
-   "card": "posts/20261102-95d12b0f02d8.jpg"
-  },
-  {
-   "id": "95d12b0f02d8",
-   "type": "story",
-   "headline": "Shiba Inu Rooms sera adapté en anime dès l'été 2027",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/shiba-inu-rooms-annonce-adaptation-ete-2027",
-   "visual": null,
-   "work": "",
-   "media_id": "17915318478493601",
-   "ts": 1793631441.248542,
-   "card": null
-  },
   {
    "id": "99e8e798e083",
    "type": "reel",
