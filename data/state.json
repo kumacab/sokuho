@@ -1,7 +1,5 @@
 {
  "seen": {
-  "35a90628f3de": 1793628616.355256,
-  "efd0e17d5025": 1793628617.287214,
   "4eb00f6db246": 1793630441.216035,
   "95d12b0f02d8": 1793631355.009181,
   "99e8e798e083": 1793697272.720792,
@@ -629,73 +627,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "35a90628f3de",
-   "type": "post",
-   "headline": "Regarde Full Clearing Another World under a Goddess with Zero Believers…",
-   "key": [
-    "another",
-    "believers",
-    "clearing",
-    "crunchyroll",
-    "full",
-    "goddess",
-    "regarde",
-    "under",
-    "vf",
-    "with",
-    "world",
-    "zero"
-   ],
-   "link": "https://crunchyroll.com/fr/news/announcements/2026/11/2/regarder-full-clearing-another-world-under-a-goddess-with-zero-believers-vf-crunchyroll",
-   "visual": "visuals/20261102-35a90628f3de.jpg",
-   "work": "",
-   "media_id": "18095513858169339",
-   "ts": 1793628692.969866,
-   "card": "posts/20261102-35a90628f3de.jpg"
-  },
-  {
-   "id": "efd0e17d5025",
-   "type": "reel",
-   "headline": "Hiragi-san's House of Vampires sera adapté en anime",
-   "key": [
-    "hiragi",
-    "house",
-    "san",
-    "sera",
-    "vampires"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/hiragisans-house-of-vampires-annonce-adaptation-visuel",
-   "visual": "visuals/20261102-efd0e17d5025.jpg",
-   "work": "",
-   "media_id": "18400465336165030",
-   "ts": 1793628763.22207,
-   "card": "posts/20261102-efd0e17d5025.jpg"
-  },
-  {
-   "id": "35a90628f3de",
-   "type": "story",
-   "headline": "Regarde Full Clearing Another World under a Goddess with Zero Believers…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/announcements/2026/11/2/regarder-full-clearing-another-world-under-a-goddess-with-zero-believers-vf-crunchyroll",
-   "visual": null,
-   "work": "",
-   "media_id": "17918859120468847",
-   "ts": 1793628776.561001,
-   "card": null
-  },
-  {
-   "id": "efd0e17d5025",
-   "type": "story",
-   "headline": "Hiragi-san's House of Vampires sera adapté en anime",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/hiragisans-house-of-vampires-annonce-adaptation-visuel",
-   "visual": null,
-   "work": "",
-   "media_id": "18125922988902267",
-   "ts": 1793628789.435324,
-   "card": null
-  },
   {
    "id": "4eb00f6db246",
    "type": "reel",
@@ -3769,7 +3700,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796221302.571892,
+ "ig_pause_until": 1796223136.1953716,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
