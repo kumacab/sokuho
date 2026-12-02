@@ -1,6 +1,5 @@
 {
  "seen": {
-  "7d39f6996d91": 1793620389.61366,
   "53f28aa5e3b2": 1793626784.766518,
   "35a90628f3de": 1793628616.355256,
   "efd0e17d5025": 1793628617.287214,
@@ -631,36 +630,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "7d39f6996d91",
-   "type": "reel",
-   "headline": "L’anime Charisma sortira le 7 janvier 2027, Trailer Officiel",
-   "key": [
-    "2027",
-    "charisma",
-    "janvier",
-    "officiel",
-    "sortira"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-charisma-date-sortie-trailer/",
-   "visual": "visuals/20261102-7d39f6996d91.jpg",
-   "work": "anime Charisma",
-   "media_id": "17881787001545346",
-   "ts": 1793620517.726199,
-   "card": "posts/20261102-7d39f6996d91.jpg"
-  },
-  {
-   "id": "7d39f6996d91",
-   "type": "story",
-   "headline": "L’anime Charisma sortira le 7 janvier 2027, Trailer Officiel",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-charisma-date-sortie-trailer/",
-   "visual": null,
-   "work": "anime Charisma",
-   "media_id": "17990263716065971",
-   "ts": 1793620530.006169,
-   "card": null
-  },
   {
    "id": "53f28aa5e3b2",
    "type": "post",
