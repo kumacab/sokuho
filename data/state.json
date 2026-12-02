@@ -1,6 +1,5 @@
 {
  "seen": {
-  "504253ddfec9": 1793616723.78353,
   "7d39f6996d91": 1793620389.61366,
   "53f28aa5e3b2": 1793626784.766518,
   "35a90628f3de": 1793628616.355256,
@@ -632,35 +631,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "504253ddfec9",
-   "type": "post",
-   "headline": "Charisma : L'anime confirme une diffusion dès le 7 janvier",
-   "key": [
-    "charisma",
-    "confirme",
-    "diffusion",
-    "janvier"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/charisma-date-diffusion-trailer-casting-opening",
-   "visual": "visuals/20261102-504253ddfec9.jpg",
-   "work": "Charisma",
-   "media_id": "17993533776110601",
-   "ts": 1793616782.42818,
-   "card": "posts/20261102-504253ddfec9.jpg"
-  },
-  {
-   "id": "504253ddfec9",
-   "type": "story",
-   "headline": "Charisma : L'anime confirme une diffusion dès le 7 janvier",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/charisma-date-diffusion-trailer-casting-opening",
-   "visual": null,
-   "work": "Charisma",
-   "media_id": "18645620242050898",
-   "ts": 1793616795.69224,
-   "card": null
-  },
   {
    "id": "7d39f6996d91",
    "type": "reel",
