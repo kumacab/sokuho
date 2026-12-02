@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e922720e9a7f": 1793612154.999397,
   "453a964d2642": 1793613046.493138,
   "cd08a52e3a6b": 1793614885.117895,
   "504253ddfec9": 1793616723.78353,
@@ -635,41 +634,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "e922720e9a7f",
-   "type": "reel",
-   "headline": "Isshiki-san Wants to Know About Love : L'opening dévoilé dans le…",
-   "key": [
-    "about",
-    "dans",
-    "devoile",
-    "isshiki",
-    "know",
-    "love",
-    "opening",
-    "san",
-    "to",
-    "wants"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/isshiki-san-wants-to-know-about-love-trailer-opening",
-   "visual": "visuals/20261102-e922720e9a7f.jpg",
-   "work": "Isshiki-san Wants to Know About Love",
-   "media_id": "18174571732460052",
-   "ts": 1793612224.57599,
-   "card": "posts/20261102-e922720e9a7f.jpg"
-  },
-  {
-   "id": "e922720e9a7f",
-   "type": "story",
-   "headline": "Isshiki-san Wants to Know About Love : L'opening dévoilé dans le…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/isshiki-san-wants-to-know-about-love-trailer-opening",
-   "visual": null,
-   "work": "Isshiki-san Wants to Know About Love",
-   "media_id": "18356849749219662",
-   "ts": 1793612237.782573,
-   "card": null
-  },
   {
    "id": "453a964d2642",
    "type": "post",
@@ -3931,7 +3895,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796204860.4101543,
+ "ig_pause_until": 1796206680.9408107,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
