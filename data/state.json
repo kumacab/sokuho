@@ -321,7 +321,9 @@
   "abd5c8d89097": 1796192092.639868,
   "715f34cc96e1": 1796192092.639869,
   "954d583a8b59": 1796192092.63987,
-  "c287d74a503a": 1796192092.639871
+  "c287d74a503a": 1796192092.639871,
+  "e8dff3698aca": 1796202141.155789,
+  "224635cdc9d1": 1796202143.028703
  },
  "queue": [
   {
@@ -555,6 +557,80 @@
     "carousels/20261130-2026-W49-week-5.jpg",
     "carousels/20261130-2026-W49-week-6.jpg",
     "carousels/20261130-2026-W49-week-7.jpg"
+   ]
+  },
+  {
+   "id": "e8dff3698aca",
+   "headline": "Isekai Douraku ni Akitara (Living It Up in Another World Until I Get Bored) : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-isekai-douraku-ni-akitara-living-it-up-in-another-world-until-i-get-bored/",
+   "work": "Living It Up in Another World Until I Get Bored",
+   "key": [
+    "akitara",
+    "another",
+    "bored",
+    "douraku",
+    "get",
+    "in",
+    "isekai",
+    "it",
+    "living",
+    "ni",
+    "until",
+    "up",
+    "world"
+   ],
+   "ts": 1796202142.837692,
+   "type": "post",
+   "files": [
+    "posts/20261202-e8dff3698aca.jpg"
+   ],
+   "caption": "🎬 ISEKAI DOURAKU NI AKITARA (LIVING IT UP IN ANOTHER WORLD UNTIL I GET BORED) : TOUTES LES NOUVELLES INFOS\n\nDate de sortie, trailer et affiche officielle : l’anime Isekai Douraku ni Akitara ( Living It Up in Another World Until I Get Bored ) dévoile toutes les informations clés autour de ce nouvel isekai décalé porté par un trentenaire surpuissant bien décidé à profiter de sa nouvelle vie sans contraintes. (via Adala News)\n\n📅 Date : 7 janvier 2027\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : Living It Up in Another World Until I Get Bored\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Living It Up in Another World Until I Get Bored et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Isekai Douraku ni Akitara (Living It Up in Another World Until I Get Bored) : toutes les nouvelles infos",
+   "visual": "visuals/20261202-e8dff3698aca.jpg"
+  },
+  {
+   "id": "e8dff3698aca",
+   "headline": "Isekai Douraku ni Akitara (Living It Up in Another World Until I Get Bored) : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-isekai-douraku-ni-akitara-living-it-up-in-another-world-until-i-get-bored/",
+   "work": "Living It Up in Another World Until I Get Bored",
+   "key": null,
+   "ts": 1796202142.837692,
+   "type": "story",
+   "files": [
+    "stories/20261202-e8dff3698aca.jpg"
+   ]
+  },
+  {
+   "id": "224635cdc9d1",
+   "headline": "L’anime Yurayura Q, en Teaser Vidéo et Date de sortie",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/lanime-yurayura-q-en-teaser-video-et-date-de-sortie/",
+   "work": "Yurayura Q",
+   "key": [
+    "yurayura"
+   ],
+   "ts": 1796202145.306993,
+   "type": "post",
+   "files": [
+    "posts/20261202-224635cdc9d1.jpg"
+   ],
+   "caption": "🎬 L’ANIME YURAYURA Q, EN TEASER VIDÉO ET DATE DE SORTIE\n\nL’adaptation animée de la romance fantastique Yurayura Q se dévoile à travers un premier teaser vidéo tout en douceur, centré sur le quotidien mouvementé de Kyuuko Konno, une lycéenne mi-humaine mi-kitsune qui peine à dissimuler ses oreilles et sa queue de renard. (via Adala News)\n\n🔢 Épisodes : 12\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : Yurayura Q\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’Yurayura Q et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#YurayuraQ #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime Yurayura Q, en Teaser Vidéo et Date de sortie",
+   "visual": "visuals/20261202-224635cdc9d1.jpg"
+  },
+  {
+   "id": "224635cdc9d1",
+   "headline": "L’anime Yurayura Q, en Teaser Vidéo et Date de sortie",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/lanime-yurayura-q-en-teaser-video-et-date-de-sortie/",
+   "work": "Yurayura Q",
+   "key": null,
+   "ts": 1796202145.306993,
+   "type": "story",
+   "files": [
+    "stories/20261202-224635cdc9d1.jpg"
    ]
   }
  ],
