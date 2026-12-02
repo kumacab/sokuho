@@ -1,6 +1,5 @@
 {
  "seen": {
-  "453a964d2642": 1793613046.493138,
   "cd08a52e3a6b": 1793614885.117895,
   "504253ddfec9": 1793616723.78353,
   "7d39f6996d91": 1793620389.61366,
@@ -634,38 +633,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "453a964d2642",
-   "type": "post",
-   "headline": "Romelia War Chronicle : La Cour 2 prévue pour avril 2027",
-   "key": [
-    "2027",
-    "avril",
-    "chronicle",
-    "cour",
-    "prevue",
-    "romelia",
-    "war"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/romelia-war-chronicle-cour-2-avril-2027",
-   "visual": "visuals/20261102-453a964d2642.jpg",
-   "work": "Romelia War Chronicle",
-   "media_id": "18129344539851993",
-   "ts": 1793613097.441969,
-   "card": "posts/20261102-453a964d2642.jpg"
-  },
-  {
-   "id": "453a964d2642",
-   "type": "story",
-   "headline": "Romelia War Chronicle : La Cour 2 prévue pour avril 2027",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/2/romelia-war-chronicle-cour-2-avril-2027",
-   "visual": null,
-   "work": "Romelia War Chronicle",
-   "media_id": "18090307871274108",
-   "ts": 1793613110.513043,
-   "card": null
-  },
   {
    "id": "504253ddfec9",
    "type": "post",
