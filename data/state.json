@@ -560,18 +560,6 @@
  ],
  "posted": [
   {
-   "id": "car-week-2026-W45",
-   "type": "carousel",
-   "headline": "🗓️ LE PLANNING DE LA SEMAINE EST LÀ ! (2/11 → 8/11)",
-   "key": null,
-   "link": null,
-   "visual": null,
-   "work": null,
-   "media_id": "18079440785437033",
-   "ts": 1793606757.152249,
-   "card": null
-  },
-  {
    "id": "e922720e9a7f",
    "type": "reel",
    "headline": "Isshiki-san Wants to Know About Love : L'opening dévoilé dans le…",
@@ -3867,7 +3855,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796199378.9726524,
+ "ig_pause_until": 1796201205.3252888,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
