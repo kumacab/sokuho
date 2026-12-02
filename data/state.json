@@ -1,6 +1,5 @@
 {
  "seen": {
-  "53f28aa5e3b2": 1793626784.766518,
   "35a90628f3de": 1793628616.355256,
   "efd0e17d5025": 1793628617.287214,
   "4eb00f6db246": 1793630441.216035,
@@ -630,36 +629,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "53f28aa5e3b2",
-   "type": "post",
-   "headline": "Regarde The Vermilion Mask en VF sur Crunchyroll",
-   "key": [
-    "crunchyroll",
-    "mask",
-    "regarde",
-    "vermilion",
-    "vf"
-   ],
-   "link": "https://crunchyroll.com/fr/news/announcements/2026/11/2/regarder-the-vermilion-mask-vf-crunchyroll",
-   "visual": "visuals/20261102-53f28aa5e3b2.jpg",
-   "work": "",
-   "media_id": "17912441904305844",
-   "ts": 1793626840.847916,
-   "card": "posts/20261102-53f28aa5e3b2.jpg"
-  },
-  {
-   "id": "53f28aa5e3b2",
-   "type": "story",
-   "headline": "Regarde The Vermilion Mask en VF sur Crunchyroll",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/announcements/2026/11/2/regarder-the-vermilion-mask-vf-crunchyroll",
-   "visual": null,
-   "work": "",
-   "media_id": "17970149901193428",
-   "ts": 1793626853.724202,
-   "card": null
-  },
   {
    "id": "35a90628f3de",
    "type": "post",
@@ -3800,7 +3769,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796219475.4738784,
+ "ig_pause_until": 1796221302.571892,
  "carousels_done": {
   "upcoming": "2026-W48",
   "movies": "2026-W48",
