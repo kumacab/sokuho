@@ -1,6 +1,5 @@
 {
  "seen": {
-  "0762854ab624": 1793721031.546382,
   "9490a6f5348b": 1793724692.783906,
   "f1a02d5246ee": 1793784032.133393,
   "2915a9f7d4bf": 1793785856.472285,
@@ -655,35 +654,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "0762854ab624",
-   "type": "reel",
-   "headline": "Girls Band Cry : Une date et un Trailer pour le film original",
-   "key": [
-    "band",
-    "cry",
-    "girls",
-    "original"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/girls-band-cry-film-the-stage-date-sortie-trailer-visuels",
-   "visual": "visuals/20261103-0762854ab624.jpg",
-   "work": "Girls Band Cry",
-   "media_id": "18146893426567300",
-   "ts": 1793721223.667476,
-   "card": "posts/20261103-0762854ab624.jpg"
-  },
-  {
-   "id": "0762854ab624",
-   "type": "story",
-   "headline": "Girls Band Cry : Une date et un Trailer pour le film original",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/girls-band-cry-film-the-stage-date-sortie-trailer-visuels",
-   "visual": null,
-   "work": "Girls Band Cry",
-   "media_id": "17975822331172949",
-   "ts": 1793721237.383593,
-   "card": null
-  },
   {
    "id": "9490a6f5348b",
    "type": "reel",
