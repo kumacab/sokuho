@@ -1,6 +1,5 @@
 {
  "seen": {
-  "3b7f7efb47dc": 1793713691.781696,
   "0a941e497950": 1793716428.898399,
   "0762854ab624": 1793721031.546382,
   "9490a6f5348b": 1793724692.783906,
@@ -657,40 +656,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "3b7f7efb47dc",
-   "type": "post",
-   "headline": "The Iceblade Sorcerer Shall Rule the World II : 5 nouvelles voix au…",
-   "key": [
-    "casting",
-    "iceblade",
-    "ii",
-    "nouvelles",
-    "rule",
-    "shall",
-    "sorcerer",
-    "voix",
-    "world"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/the-iceblade-sorcerer-shall-rule-the-world-ii-casting",
-   "visual": "visuals/20261103-3b7f7efb47dc.jpg",
-   "work": "The Iceblade Sorcerer Shall Rule the World II",
-   "media_id": "17916813663497974",
-   "ts": 1793713794.172488,
-   "card": "posts/20261103-3b7f7efb47dc.jpg"
-  },
-  {
-   "id": "3b7f7efb47dc",
-   "type": "story",
-   "headline": "The Iceblade Sorcerer Shall Rule the World II : 5 nouvelles voix au…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/the-iceblade-sorcerer-shall-rule-the-world-ii-casting",
-   "visual": null,
-   "work": "The Iceblade Sorcerer Shall Rule the World II",
-   "media_id": "18029256812864282",
-   "ts": 1793713808.917954,
-   "card": null
-  },
   {
    "id": "0a941e497950",
    "type": "reel",
