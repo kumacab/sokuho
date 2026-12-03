@@ -1,6 +1,5 @@
 {
  "seen": {
-  "99e8e798e083": 1793697272.720792,
   "24c2cb9e2abf": 1793700003.606398,
   "433d4a33242a": 1793704566.919468,
   "3b7f7efb47dc": 1793713691.781696,
@@ -643,39 +642,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "99e8e798e083",
-   "type": "reel",
-   "headline": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF - Visuel de novembre",
-   "key": [
-    "and",
-    "meets",
-    "merchant",
-    "novembre",
-    "spice",
-    "visuel",
-    "wise",
-    "wolf"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/spice-and-wolf-merchant-meets-the-wise-wolf-visuel-novembre",
-   "visual": "visuals/20261103-99e8e798e083.jpg",
-   "work": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
-   "media_id": "17988771627083206",
-   "ts": 1793697398.560296,
-   "card": "posts/20261103-99e8e798e083.jpg"
-  },
-  {
-   "id": "99e8e798e083",
-   "type": "story",
-   "headline": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF - Visuel de novembre",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/spice-and-wolf-merchant-meets-the-wise-wolf-visuel-novembre",
-   "visual": null,
-   "work": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
-   "media_id": "18169240114475425",
-   "ts": 1793697412.490723,
-   "card": null
-  },
   {
    "id": "24c2cb9e2abf",
    "type": "post",
