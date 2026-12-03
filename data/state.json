@@ -1,6 +1,5 @@
 {
  "seen": {
-  "433d4a33242a": 1793704566.919468,
   "3b7f7efb47dc": 1793713691.781696,
   "0a941e497950": 1793716428.898399,
   "0762854ab624": 1793721031.546382,
@@ -658,37 +657,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "433d4a33242a",
-   "type": "post",
-   "headline": "L'auteur de Claymore, Norihiro Yagi, lance une nouvelle série",
-   "key": [
-    "auteur",
-    "claymore",
-    "lance",
-    "norihiro",
-    "serie",
-    "yagi"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/claymore-norihiro-yagi-manga-bartlet-fairy-basslet",
-   "visual": "visuals/20261103-433d4a33242a.jpg",
-   "work": "",
-   "media_id": "18496945336105741",
-   "ts": 1793704627.855785,
-   "card": "posts/20261103-433d4a33242a.jpg"
-  },
-  {
-   "id": "433d4a33242a",
-   "type": "story",
-   "headline": "L'auteur de Claymore, Norihiro Yagi, lance une nouvelle série",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/claymore-norihiro-yagi-manga-bartlet-fairy-basslet",
-   "visual": null,
-   "work": "",
-   "media_id": "18640536190019058",
-   "ts": 1793704641.58131,
-   "card": null
-  },
   {
    "id": "3b7f7efb47dc",
    "type": "post",
