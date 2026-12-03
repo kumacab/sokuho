@@ -1,6 +1,5 @@
 {
  "seen": {
-  "24c2cb9e2abf": 1793700003.606398,
   "433d4a33242a": 1793704566.919468,
   "3b7f7efb47dc": 1793713691.781696,
   "0a941e497950": 1793716428.898399,
@@ -659,36 +658,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "24c2cb9e2abf",
-   "type": "post",
-   "headline": "Hirayasumi : Quel artiste interprétera l'ending ?",
-   "key": [
-    "artiste",
-    "ending",
-    "hirayasumi",
-    "interpretera",
-    "quel"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/hirayasumi-ending-artiste-tomoo",
-   "visual": "visuals/20261103-24c2cb9e2abf.jpg",
-   "work": "Hirayasumi",
-   "media_id": "18129541709486551",
-   "ts": 1793700087.288458,
-   "card": "posts/20261103-24c2cb9e2abf.jpg"
-  },
-  {
-   "id": "24c2cb9e2abf",
-   "type": "story",
-   "headline": "Hirayasumi : Quel artiste interprétera l'ending ?",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/3/hirayasumi-ending-artiste-tomoo",
-   "visual": null,
-   "work": "Hirayasumi",
-   "media_id": "18121268074960317",
-   "ts": 1793700101.116419,
-   "card": null
-  },
   {
    "id": "433d4a33242a",
    "type": "post",
@@ -3636,7 +3605,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796292615.5814238,
+ "ig_pause_until": 1796294443.6173384,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W48",
