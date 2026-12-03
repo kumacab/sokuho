@@ -566,79 +566,6 @@
     "carousels/20261202-2026-W49-upcoming-5.jpg",
     "carousels/20261202-2026-W49-upcoming-6.jpg"
    ]
-  },
-  {
-   "id": "ed45983b9565",
-   "headline": "L’anime Yura Yura Queen sortira en avril 2027",
-   "category": "ANIME",
-   "link": "https://animotaku.fr/actualite/anime-yura-yura-queen-avril-2027-teaser/",
-   "work": "",
-   "key": [
-    "2027",
-    "avril",
-    "premier",
-    "queen",
-    "sortira",
-    "visuel",
-    "yura"
-   ],
-   "ts": 1796246959.616215,
-   "type": "post",
-   "files": [
-    "posts/20261202-ed45983b9565.jpg"
-   ],
-   "caption": "🎬 L’ANIME YURA YURA QUEEN SORTIRA EN AVRIL 2027\n\nEn parallèle, une première bande-annonce et un nouveau visuel ont été dévoilés. Le casting réunit Riko Akechi et Katsumi Fukuhara, respectivement crédités pour les rôles de Kyuko Konno et Haruto Mizushima. C’est Kenta Onishi qui réalise le projet au studio d’animation Elle. (via Animotaku)\n\n📅 Date : Hiver 2027\n\n💬 Tu attendais cette annonce ?\n\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — L’anime Yura Yura Queen sortira en avril 2027",
-   "visual": "visuals/20261202-ed45983b9565.jpg"
-  },
-  {
-   "id": "ed45983b9565",
-   "headline": "L’anime Yura Yura Queen sortira en avril 2027",
-   "category": "ANIME",
-   "link": "https://animotaku.fr/actualite/anime-yura-yura-queen-avril-2027-teaser/",
-   "work": "",
-   "key": null,
-   "ts": 1796246959.616215,
-   "type": "story",
-   "files": [
-    "stories/20261202-ed45983b9565.jpg"
-   ]
-  },
-  {
-   "id": "ece433a0b7d3",
-   "headline": "Make It An Eternity sera adapté en anime en 2027",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/2/make-it-an-eternity-annonce-adaptation",
-   "work": "",
-   "key": [
-    "2027",
-    "an",
-    "eternity",
-    "it",
-    "make",
-    "sera"
-   ],
-   "ts": 1796246960.544519,
-   "type": "post",
-   "files": [
-    "posts/20261202-ece433a0b7d3.jpg"
-   ],
-   "caption": "🎬 MAKE IT AN ETERNITY SERA ADAPTÉ EN ANIME EN 2027\n\nImage via la vidéo de manga doublé Un site web et un compte X ont été lancés pour annoncer qu’une adaptation animée du manga Make It An Eternity de Kanae Sato est en cours de développement et devrait être diffusée en 2027. (via Crunchyroll News)\n\n💬 Note ta hype sur 10 👇\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — Make It An Eternity sera adapté en anime en 2027",
-   "visual": "visuals/20261202-ece433a0b7d3.jpg"
-  },
-  {
-   "id": "ece433a0b7d3",
-   "headline": "Make It An Eternity sera adapté en anime en 2027",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/2/make-it-an-eternity-annonce-adaptation",
-   "work": "",
-   "key": null,
-   "ts": 1796246960.544519,
-   "type": "story",
-   "files": [
-    "stories/20261202-ece433a0b7d3.jpg"
-   ]
   }
  ],
  "posted": [
@@ -3619,7 +3546,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796290787.3956065,
+ "ig_pause_until": 1796292615.5814238,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W48",
