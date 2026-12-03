@@ -314,7 +314,24 @@
   "e8dff3698aca": 1796202141.155789,
   "224635cdc9d1": 1796202143.028703,
   "ed45983b9565": 1796246958.376214,
-  "ece433a0b7d3": 1796246959.816249
+  "ece433a0b7d3": 1796246959.816249,
+  "a9d1888c0f5e": 1796291730.108624,
+  "3e5f6ae61ef9": 1796291730.108626,
+  "703e3ebdb3ec": 1796291730.108628,
+  "22154c1eac5c": 1796291730.10863,
+  "e7aa03885f9f": 1796291730.108631,
+  "afff0a9e7cc4": 1796291730.108632,
+  "91879fd81df4": 1796291730.108633,
+  "34530bb57c4c": 1796291730.108634,
+  "c1b25edf36e7": 1796291730.108635,
+  "5af5538ebe92": 1796291730.108636,
+  "84982d82e12f": 1796291730.108637,
+  "47647d21a2e7": 1796291730.108637,
+  "d3e0c0a930e2": 1796291730.108638,
+  "cdb50fa0dc78": 1796291730.108639,
+  "c9a065b97f33": 1796291730.10864,
+  "acf987f8435a": 1796291730.108641,
+  "665282360250": 1796291731.083984
  },
  "queue": [
   {
@@ -565,6 +582,79 @@
     "carousels/20261202-2026-W49-upcoming-4.jpg",
     "carousels/20261202-2026-W49-upcoming-5.jpg",
     "carousels/20261202-2026-W49-upcoming-6.jpg"
+   ]
+  },
+  {
+   "id": "acf987f8435a",
+   "headline": "Detective Conan: The Two Great Detectives",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/3/detective-conan-the-two-great-detectives-film-annonce-sortie-visuel",
+   "work": "Detective Conan: The Two Great Detectives",
+   "key": [
+    "16",
+    "2027",
+    "avril",
+    "conan",
+    "detective",
+    "detectives",
+    "great",
+    "japon",
+    "sortira",
+    "two"
+   ],
+   "ts": 1796291730.798654,
+   "type": "post",
+   "files": [
+    "posts/20261203-acf987f8435a.jpg"
+   ],
+   "caption": "🎬 DETECTIVE CONAN: THE TWO GREAT DETECTIVES\n\nL'anime Détective Conan poursuit les célébrations de son 30e anniversaire avec l'annonce d'un nouveau film intitulé Detective Conan: The Two Great Detectives ( Futari no Sherlock au Japon), qui sortira dans les salles japonaises à partir du 16 avril 2027. (via Crunchyroll News)\n\n📅 Date : 16 avril 2027\n🎬 Studio : TMS Entertainment\n🎥 Réalisation : Gosho Aoyama\n📺 Diffusion : ADN\n🔢 Épisodes : 000\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Detective Conan: The Two Great Detectives\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Detective Conan: The Two Great Detectives et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Detective Conan: The Two Great Detectives",
+   "visual": "visuals/20261203-acf987f8435a.jpg"
+  },
+  {
+   "id": "acf987f8435a",
+   "headline": "Detective Conan: The Two Great Detectives",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/3/detective-conan-the-two-great-detectives-film-annonce-sortie-visuel",
+   "work": "Detective Conan: The Two Great Detectives",
+   "key": null,
+   "ts": 1796291730.798654,
+   "type": "story",
+   "files": [
+    "stories/20261203-acf987f8435a.jpg"
+   ]
+  },
+  {
+   "id": "665282360250",
+   "headline": "THE ONE PIECE : Date de sortie de la Saison 1 dans le Trailer",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/3/the-one-piece-saison-1-date-diffusion-trailer-casting",
+   "work": "THE ONE PIECE",
+   "key": [
+    "dans",
+    "one",
+    "piece"
+   ],
+   "ts": 1796291731.664121,
+   "type": "post",
+   "files": [
+    "posts/20261203-665282360250.jpg"
+   ],
+   "caption": "🎬 THE ONE PIECE : DATE DE SORTIE DE LA SAISON 1 DANS LE TRAILER\n\nUne nouvelle bande-annonce de l'anime THE ONE PIECE de WIT Studio vient d’être dévoilée, accompagnée d’une date de sortie et de nouvelles informations concernant le casting vocal, après la confirmation du retour de Mayumi Tanaka dans le rôle de Luffy. (via Crunchyroll News)\n\n📅 Date : 4 février 2027\n🎥 Réalisation : Masashi Koizuka\n📺 Diffusion : Crunchyroll, Netflix\n🔢 Épisodes : 7\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : THE ONE PIECE\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de THE ONE PIECE et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#THEONEPIECE #anime #animefr #japanime #manga",
+   "alt": "ANIME — THE ONE PIECE : Date de sortie de la Saison 1 dans le Trailer",
+   "visual": "visuals/20261203-665282360250.jpg"
+  },
+  {
+   "id": "665282360250",
+   "headline": "THE ONE PIECE : Date de sortie de la Saison 1 dans le Trailer",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/3/the-one-piece-saison-1-date-diffusion-trailer-casting",
+   "work": "THE ONE PIECE",
+   "key": null,
+   "ts": 1796291731.664121,
+   "type": "story",
+   "files": [
+    "stories/20261203-665282360250.jpg"
    ]
   }
  ],
