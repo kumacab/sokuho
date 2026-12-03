@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9490a6f5348b": 1793724692.783906,
   "f1a02d5246ee": 1793784032.133393,
   "2915a9f7d4bf": 1793785856.472285,
   "7ce6b9f1fb01": 1793786772.53009,
@@ -654,38 +653,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "9490a6f5348b",
-   "type": "reel",
-   "headline": "Black Clover Saison 2 Épisode 6 : Date et Heure de Sortie",
-   "key": [
-    "black",
-    "clover",
-    "episode",
-    "heure",
-    "images",
-    "premieres",
-    "resume"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-black-clover-saison-2-episode-6-date-heure-sortie/",
-   "visual": "visuals/20261103-9490a6f5348b.jpg",
-   "work": "Black Clover Saison 2 Épisode 6",
-   "media_id": "17956885170295801",
-   "ts": 1793724823.066424,
-   "card": "posts/20261103-9490a6f5348b.jpg"
-  },
-  {
-   "id": "9490a6f5348b",
-   "type": "story",
-   "headline": "Black Clover Saison 2 Épisode 6 : Date et Heure de Sortie",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-black-clover-saison-2-episode-6-date-heure-sortie/",
-   "visual": null,
-   "work": "Black Clover Saison 2 Épisode 6",
-   "media_id": "18570891397073120",
-   "ts": 1793724837.148294,
-   "card": null
-  },
   {
    "id": "f1a02d5246ee",
    "type": "reel",
