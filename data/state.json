@@ -580,79 +580,6 @@
     "carousels/20261202-2026-W49-upcoming-5.jpg",
     "carousels/20261202-2026-W49-upcoming-6.jpg"
    ]
-  },
-  {
-   "id": "af9ee99ba349",
-   "headline": "L’anime THE ISEKAI DOCTOR annoncé pour juillet 2027 avec un premier…",
-   "category": "ANIME",
-   "link": "https://animotaku.fr/actualite/anime-the-isekai-doctor-juillet-2027-teaser/",
-   "work": "",
-   "key": [
-    "2027",
-    "doctor",
-    "isekai",
-    "juillet",
-    "premier",
-    "visuel"
-   ],
-   "ts": 1796336593.181529,
-   "type": "post",
-   "files": [
-    "posts/20261203-af9ee99ba349.jpg"
-   ],
-   "caption": "🎬 L’ANIME THE ISEKAI DOCTOR ANNONCÉ POUR JUILLET 2027 AVEC UN PREMIER…\n\nSur le site web du projet, ouvert pour l’occasion, une première bande-annonce et une affiche promotionnelle ont été dévoilées. C’est le studio domerica qui produit l’animation. Basée sur un manga écrit par Houkou Tsuda et dessiné par Nobuhide Takishita, la série racontera l’histoire de Yuito Amami, un médecin généraliste soudainement transporté dans un autre monde. (via Animotaku)\n\n📅 Date : juillet 2027\n🎥 Réalisation : Kazuya Ichikawa\n\n💬 Tu attendais cette annonce ?\n\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — L’anime THE ISEKAI DOCTOR annoncé pour juillet 2027 avec un premier…",
-   "visual": "visuals/20261203-af9ee99ba349.jpg"
-  },
-  {
-   "id": "af9ee99ba349",
-   "headline": "L’anime THE ISEKAI DOCTOR annoncé pour juillet 2027 avec un premier…",
-   "category": "ANIME",
-   "link": "https://animotaku.fr/actualite/anime-the-isekai-doctor-juillet-2027-teaser/",
-   "work": "",
-   "key": null,
-   "ts": 1796336593.181529,
-   "type": "story",
-   "files": [
-    "stories/20261203-af9ee99ba349.jpg"
-   ]
-  },
-  {
-   "id": "004ef7db27fa",
-   "headline": "Décès du créateur de mangas Jiro Tsunoda à 90 ans",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/3/deces-jiro-tsunoda-manga",
-   "work": "",
-   "key": [
-    "90",
-    "ans",
-    "createur",
-    "deces",
-    "jiro",
-    "mangas",
-    "tsunoda"
-   ],
-   "ts": 1796336594.26819,
-   "type": "post",
-   "files": [
-    "posts/20261203-004ef7db27fa.jpg"
-   ],
-   "caption": "🎬 DÉCÈS DU CRÉATEUR DE MANGAS JIRO TSUNODA À 90 ANS\n\nPhoto via le compte X de l'équipe de Jiro Tsunoda Le dessinateur de mangas Jiro Tsunoda est décédé le 2 décembre à l'âge de 90 ans des suites d'un cancer du larynx. Son frère cadet, le musicien Hiro Tsunoda, a annoncé la nouvelle le jour même sur sa page Facebook officielle. (via Crunchyroll News)\n\n🎬 Studio : Zero\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — Décès du créateur de mangas Jiro Tsunoda à 90 ans",
-   "visual": "visuals/20261203-004ef7db27fa.jpg"
-  },
-  {
-   "id": "004ef7db27fa",
-   "headline": "Décès du créateur de mangas Jiro Tsunoda à 90 ans",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/3/deces-jiro-tsunoda-manga",
-   "work": "",
-   "key": null,
-   "ts": 1796336594.26819,
-   "type": "story",
-   "files": [
-    "stories/20261203-004ef7db27fa.jpg"
-   ]
   }
  ],
  "posted": [
@@ -3355,7 +3282,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796380590.4529684,
+ "ig_pause_until": 1796382423.4154255,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W48",
