@@ -1,7 +1,5 @@
 {
  "seen": {
-  "1fa6f1935086": 1793814486.586719,
-  "7a04fe96c700": 1793814508.97437,
   "386005b5aee8": 1793815410.60229,
   "1801a3537917": 1793815411.466925,
   "c31fe76cfd2d": 1793815411.467061,
@@ -693,50 +691,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "7a04fe96c700",
-   "type": "post",
-   "headline": "Promise Me the Spotlight : Trailer, Visuel, casting vocal et staff",
-   "key": [
-    "casting",
-    "me",
-    "promise",
-    "spotlight",
-    "staff",
-    "visuel",
-    "vocal"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/4/promise-me-the-spotlight-trailer-visuel-casting-staff",
-   "visual": "visuals/20261104-7a04fe96c700.jpg",
-   "work": "Promise Me the Spotlight",
-   "media_id": "17965043784211321",
-   "ts": 1793814588.592269,
-   "card": "posts/20261104-7a04fe96c700.jpg"
-  },
-  {
-   "id": "car-upcoming-2026-W45",
-   "type": "carousel",
-   "headline": "🔥 ON VA PAS S'ENNUYER CET HIVER 2027 !",
-   "key": null,
-   "link": null,
-   "visual": null,
-   "work": null,
-   "media_id": "18039561539848738",
-   "ts": 1793814696.300189,
-   "card": null
-  },
-  {
-   "id": "7a04fe96c700",
-   "type": "story",
-   "headline": "Promise Me the Spotlight : Trailer, Visuel, casting vocal et staff",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/4/promise-me-the-spotlight-trailer-visuel-casting-staff",
-   "visual": null,
-   "work": "Promise Me the Spotlight",
-   "media_id": "18113140775626685",
-   "ts": 1793814714.734168,
-   "card": null
-  },
   {
    "id": "1fa6f1935086",
    "type": "reel",
@@ -3359,7 +3313,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796407101.000291,
+ "ig_pause_until": 1796408931.959936,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
