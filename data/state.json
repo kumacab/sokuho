@@ -1,6 +1,5 @@
 {
  "seen": {
-  "7ce6b9f1fb01": 1793786772.53009,
   "c840050c0786": 1793789521.833213,
   "1fa6f1935086": 1793814486.586719,
   "7a04fe96c700": 1793814508.97437,
@@ -657,34 +656,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "2915a9f7d4bf",
-   "type": "reel",
-   "headline": "À crocs à toi sera adapté en anime",
-   "key": [
-    "crocs",
-    "sera",
-    "toi"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/4/otaku-vampires-love-bite-annonce-adaptation",
-   "visual": "visuals/20261104-2915a9f7d4bf.jpg",
-   "work": "",
-   "media_id": "17915010189473816",
-   "ts": 1793785989.428577,
-   "card": "posts/20261104-2915a9f7d4bf.jpg"
-  },
-  {
-   "id": "2915a9f7d4bf",
-   "type": "story",
-   "headline": "À crocs à toi sera adapté en anime",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/4/otaku-vampires-love-bite-annonce-adaptation",
-   "visual": null,
-   "work": "",
-   "media_id": "18127139126477479",
-   "ts": 1793786002.880796,
-   "card": null
-  },
   {
    "id": "7ce6b9f1fb01",
    "type": "reel",
@@ -3416,7 +3387,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796378759.1613402,
+ "ig_pause_until": 1796380590.4529684,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W48",
