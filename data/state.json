@@ -659,34 +659,6 @@
  ],
  "posted": [
   {
-   "id": "f1a02d5246ee",
-   "type": "reel",
-   "headline": "Watashi wo Center dévoile un teaser vidéo",
-   "key": [
-    "center",
-    "watashi",
-    "wo"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-watashi-wo-center-en-teaser-video/",
-   "visual": "visuals/20261104-f1a02d5246ee.jpg",
-   "work": "",
-   "media_id": "18651179389011557",
-   "ts": 1793784171.724617,
-   "card": "posts/20261104-f1a02d5246ee.jpg"
-  },
-  {
-   "id": "f1a02d5246ee",
-   "type": "story",
-   "headline": "Watashi wo Center dévoile un teaser vidéo",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-watashi-wo-center-en-teaser-video/",
-   "visual": null,
-   "work": "",
-   "media_id": "18354103105268101",
-   "ts": 1793784185.463893,
-   "card": null
-  },
-  {
    "id": "2915a9f7d4bf",
    "type": "reel",
    "headline": "À crocs à toi sera adapté en anime",
@@ -3445,7 +3417,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796376939.8178358,
+ "ig_pause_until": 1796378759.1613402,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W48",
