@@ -657,38 +657,6 @@
  ],
  "posted": [
   {
-   "id": "7ce6b9f1fb01",
-   "type": "reel",
-   "headline": "MASHLE : Un film live-action sortira le 19 mars 2027",
-   "key": [
-    "19",
-    "2027",
-    "action",
-    "live",
-    "mars",
-    "mashle",
-    "sortira"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/4/mashle-magic-and-muscles-film-live-action-date-sortie",
-   "visual": "visuals/20261104-7ce6b9f1fb01.jpg",
-   "work": "MASHLE",
-   "media_id": "17990582784110194",
-   "ts": 1793786903.84227,
-   "card": "posts/20261104-7ce6b9f1fb01.jpg"
-  },
-  {
-   "id": "7ce6b9f1fb01",
-   "type": "story",
-   "headline": "MASHLE : Un film live-action sortira le 19 mars 2027",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/4/mashle-magic-and-muscles-film-live-action-date-sortie",
-   "visual": null,
-   "work": "MASHLE",
-   "media_id": "18099405848392835",
-   "ts": 1793786918.118718,
-   "card": null
-  },
-  {
    "id": "c840050c0786",
    "type": "post",
    "headline": "Made in Abyss: Mezameru Shinpi publie un clip vidéo de son générique",
