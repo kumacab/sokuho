@@ -1,6 +1,5 @@
 {
  "seen": {
-  "d2edddeaaaa4": 1793890266.759581,
   "ea1e7d90b3d3": 1793893018.29861,
   "b2ec3c428ebd": 1793893020.042378,
   "7014c604b0d5": 1793945040.613135,
@@ -697,37 +696,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "d2edddeaaaa4",
-   "type": "post",
-   "headline": "Fool Night : Trailer, Visuel, génériques et nouvelles voix",
-   "key": [
-    "fool",
-    "generiques",
-    "night",
-    "nouvelles",
-    "visuel",
-    "voix"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/5/fool-night-trailer-visuel-generiques-casting",
-   "visual": "visuals/20261105-d2edddeaaaa4.jpg",
-   "work": "Fool Night",
-   "media_id": "17905433106670337",
-   "ts": 1793890362.968453,
-   "card": "posts/20261105-d2edddeaaaa4.jpg"
-  },
-  {
-   "id": "d2edddeaaaa4",
-   "type": "story",
-   "headline": "Fool Night : Trailer, Visuel, génériques et nouvelles voix",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/5/fool-night-trailer-visuel-generiques-casting",
-   "visual": null,
-   "work": "Fool Night",
-   "media_id": "18147074839571040",
-   "ts": 1793890376.640926,
-   "card": null
-  },
   {
    "id": "ea1e7d90b3d3",
    "type": "post",
