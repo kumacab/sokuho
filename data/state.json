@@ -1,6 +1,5 @@
 {
  "seen": {
-  "48419e220f62": 1793881120.661409,
   "72c66b6abf3e": 1793884790.886665,
   "805bb455486d": 1793887527.754681,
   "919cbd294872": 1793887529.762142,
@@ -701,38 +700,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "48419e220f62",
-   "type": "reel",
-   "headline": "L’anime Spirit Circle annoncé pour décembre 2026 avec 18 épisodes",
-   "key": [
-    "18",
-    "2026",
-    "circle",
-    "decembre",
-    "episodes",
-    "premier",
-    "spirit"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-spirit-circle-annonce-decembre-2026/",
-   "visual": "visuals/20261105-48419e220f62.jpg",
-   "work": "anime Spirit Circle",
-   "media_id": "18141355102627344",
-   "ts": 1793881256.686863,
-   "card": "posts/20261105-48419e220f62.jpg"
-  },
-  {
-   "id": "48419e220f62",
-   "type": "story",
-   "headline": "L’anime Spirit Circle annoncé pour décembre 2026 avec 18 épisodes",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-spirit-circle-annonce-decembre-2026/",
-   "visual": null,
-   "work": "anime Spirit Circle",
-   "media_id": "18107834054269240",
-   "ts": 1793881272.363464,
-   "card": null
-  },
   {
    "id": "805bb455486d",
    "type": "post",
