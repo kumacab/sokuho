@@ -1,6 +1,5 @@
 {
  "seen": {
-  "1c43a60bc2d4": 1793869263.968655,
   "cba261768ed2": 1793871078.758189,
   "8bea115a610b": 1793878381.828335,
   "48419e220f62": 1793881120.661409,
@@ -691,38 +690,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "1c43a60bc2d4",
-   "type": "reel",
-   "headline": "Dragon's Dogma 2: Dark Arisen annonce sa collaboration avec Gloutons et…",
-   "key": [
-    "arisen",
-    "collaboration",
-    "dark",
-    "dogma",
-    "dragon",
-    "dragons",
-    "gloutons"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/5/dragons-dogma-2-dark-arisen-delicious-in-dungeon-collaboration",
-   "visual": "visuals/20261105-1c43a60bc2d4.jpg",
-   "work": "Dragon's Dogma 2",
-   "media_id": "18136143196675160",
-   "ts": 1793869377.847135,
-   "card": "posts/20261105-1c43a60bc2d4.jpg"
-  },
-  {
-   "id": "1c43a60bc2d4",
-   "type": "story",
-   "headline": "Dragon's Dogma 2: Dark Arisen annonce sa collaboration avec Gloutons et…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/5/dragons-dogma-2-dark-arisen-delicious-in-dungeon-collaboration",
-   "visual": null,
-   "work": "Dragon's Dogma 2",
-   "media_id": "18571513045078833",
-   "ts": 1793869391.063087,
-   "card": null
-  },
   {
    "id": "cba261768ed2",
    "type": "post",
@@ -3254,7 +3221,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796461866.9718492,
+ "ig_pause_until": 1796463687.8178117,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
