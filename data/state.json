@@ -1,7 +1,5 @@
 {
  "seen": {
-  "805bb455486d": 1793887527.754681,
-  "919cbd294872": 1793887529.762142,
   "d2edddeaaaa4": 1793890266.759581,
   "ea1e7d90b3d3": 1793893018.29861,
   "b2ec3c428ebd": 1793893020.042378,
@@ -699,72 +697,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "805bb455486d",
-   "type": "post",
-   "headline": "L’anime Fool Night dévoile son Trailer Principal avec un extrait de son…",
-   "key": [
-    "devoile",
-    "extrait",
-    "fool",
-    "night",
-    "opening",
-    "principal",
-    "tempalay"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-fool-night-trailer-opening/",
-   "visual": "visuals/20261105-805bb455486d.jpg",
-   "work": "anime Fool Night",
-   "media_id": "18641679334025628",
-   "ts": 1793887594.922108,
-   "card": "posts/20261105-805bb455486d.jpg"
-  },
-  {
-   "id": "919cbd294872",
-   "type": "post",
-   "headline": "Code Geass: Star Chaser Aspal dévoile un Visuel et son casting vocal",
-   "key": [
-    "aspal",
-    "casting",
-    "chaser",
-    "code",
-    "devoile",
-    "geass",
-    "star",
-    "visuel",
-    "vocal"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/5/code-geass-star-chaser-aspal-visuel-casting",
-   "visual": "visuals/20261105-919cbd294872.jpg",
-   "work": "Code Geass",
-   "media_id": "17916040188473281",
-   "ts": 1793887609.048514,
-   "card": "posts/20261105-919cbd294872.jpg"
-  },
-  {
-   "id": "805bb455486d",
-   "type": "story",
-   "headline": "L’anime Fool Night dévoile son Trailer Principal avec un extrait de son…",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-fool-night-trailer-opening/",
-   "visual": null,
-   "work": "anime Fool Night",
-   "media_id": "17930457294424964",
-   "ts": 1793887624.008367,
-   "card": null
-  },
-  {
-   "id": "919cbd294872",
-   "type": "story",
-   "headline": "Code Geass: Star Chaser Aspal dévoile un Visuel et son casting vocal",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/5/code-geass-star-chaser-aspal-visuel-casting",
-   "visual": null,
-   "work": "Code Geass",
-   "media_id": "18136559350785114",
-   "ts": 1793887637.242299,
-   "card": null
-  },
   {
    "id": "d2edddeaaaa4",
    "type": "post",
@@ -3131,7 +3063,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796480117.4706619,
+ "ig_pause_until": 1796481941.8050642,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
