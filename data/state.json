@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ea6d90dc0ca3": 1793964193.632812,
   "fc93789abcf9": 1793966014.693146,
   "24ef5efb6ca9": 1793966944.486884,
   "052d4319bf07": 1793967846.069254,
@@ -682,38 +681,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "ea6d90dc0ca3",
-   "type": "post",
-   "headline": "33-sai Dokushin Onna Kishi Taicho. sera adapté en anime",
-   "key": [
-    "33",
-    "dokushin",
-    "kishi",
-    "onna",
-    "sai",
-    "sera",
-    "taicho"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/6/33-sai-dokushin-onna-kishi-taicho-annonce-adaptation",
-   "visual": "visuals/20261106-ea6d90dc0ca3.jpg",
-   "work": "",
-   "media_id": "18077718044578955",
-   "ts": 1793964247.919741,
-   "card": "posts/20261106-ea6d90dc0ca3.jpg"
-  },
-  {
-   "id": "ea6d90dc0ca3",
-   "type": "story",
-   "headline": "33-sai Dokushin Onna Kishi Taicho. sera adapté en anime",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/6/33-sai-dokushin-onna-kishi-taicho-annonce-adaptation",
-   "visual": null,
-   "work": "",
-   "media_id": "18028766768863488",
-   "ts": 1793964261.550887,
-   "card": null
-  },
   {
    "id": "fc93789abcf9",
    "type": "post",
