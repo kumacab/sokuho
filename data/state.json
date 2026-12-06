@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8e19be86c595": 1793958722.939307,
   "914b2bc10364": 1793962367.990033,
   "556d1456a5e5": 1793962386.604496,
   "2adf8ae68f86": 1793963278.771788,
@@ -686,36 +685,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "8e19be86c595",
-   "type": "reel",
-   "headline": "L’anime ecchi Booty Royale annoncé pour janvier 2027",
-   "key": [
-    "2027",
-    "booty",
-    "ecchi",
-    "janvier",
-    "royale"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-ecchi-booty-royale-annonce-janvier-2027/",
-   "visual": "visuals/20261106-8e19be86c595.jpg",
-   "work": "",
-   "media_id": "17913845310555246",
-   "ts": 1793958846.967486,
-   "card": "posts/20261106-8e19be86c595.jpg"
-  },
-  {
-   "id": "8e19be86c595",
-   "type": "story",
-   "headline": "L’anime ecchi Booty Royale annoncé pour janvier 2027",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-ecchi-booty-royale-annonce-janvier-2027/",
-   "visual": null,
-   "work": "",
-   "media_id": "17927675655203488",
-   "ts": 1793958861.37839,
-   "card": null
-  },
   {
    "id": "556d1456a5e5",
    "type": "post",
