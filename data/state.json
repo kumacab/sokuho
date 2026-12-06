@@ -1,6 +1,5 @@
 {
  "seen": {
-  "fc93789abcf9": 1793966014.693146,
   "24ef5efb6ca9": 1793966944.486884,
   "052d4319bf07": 1793967846.069254,
   "0791f882513e": 1794031689.983686,
@@ -681,38 +680,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "fc93789abcf9",
-   "type": "post",
-   "headline": "Wound & Bandage : Opening par MIYAVI et nouvelles voix dans le Trailer",
-   "key": [
-    "bandage",
-    "dans",
-    "miyavi",
-    "nouvelles",
-    "opening",
-    "voix",
-    "wound"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/6/wound-bandage-trailer-opening-casting",
-   "visual": "visuals/20261106-fc93789abcf9.jpg",
-   "work": "Wound & Bandage",
-   "media_id": "18651543820000760",
-   "ts": 1793966104.614139,
-   "card": "posts/20261106-fc93789abcf9.jpg"
-  },
-  {
-   "id": "fc93789abcf9",
-   "type": "story",
-   "headline": "Wound & Bandage : Opening par MIYAVI et nouvelles voix dans le Trailer",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/6/wound-bandage-trailer-opening-casting",
-   "visual": null,
-   "work": "Wound & Bandage",
-   "media_id": "18651380224021887",
-   "ts": 1793966119.642989,
-   "card": null
-  },
   {
    "id": "052d4319bf07",
    "type": "post",
