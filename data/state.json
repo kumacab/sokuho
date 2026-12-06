@@ -1,6 +1,5 @@
 {
  "seen": {
-  "d08b2f067b47": 1793955976.93806,
   "a13fb44dddb6": 1793957807.11334,
   "8e19be86c595": 1793958722.939307,
   "914b2bc10364": 1793962367.990033,
@@ -688,38 +687,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "d08b2f067b47",
-   "type": "reel",
-   "headline": "Les Carnets de l’Apothicaire Saison 3 Épisode 6 : Date et Heure de…",
-   "key": [
-    "apothicaire",
-    "carnets",
-    "episode",
-    "heure",
-    "images",
-    "premieres",
-    "resume"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-carnets-apothicaire-saison-3-episode-6-date-heure-sortie/",
-   "visual": "visuals/20261106-d08b2f067b47.jpg",
-   "work": "Les carnets de l'apothicaire",
-   "media_id": "18196413640395497",
-   "ts": 1793956126.611915,
-   "card": "posts/20261106-d08b2f067b47.jpg"
-  },
-  {
-   "id": "d08b2f067b47",
-   "type": "story",
-   "headline": "Les Carnets de l’Apothicaire Saison 3 Épisode 6 : Date et Heure de…",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-carnets-apothicaire-saison-3-episode-6-date-heure-sortie/",
-   "visual": null,
-   "work": "Les carnets de l'apothicaire",
-   "media_id": "18172123261482541",
-   "ts": 1793956139.366731,
-   "card": null
-  },
   {
    "id": "a13fb44dddb6",
    "type": "reel",
@@ -2934,7 +2901,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796548493.6495395,
+ "ig_pause_until": 1796550314.9233634,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
