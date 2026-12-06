@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a13fb44dddb6": 1793957807.11334,
   "8e19be86c595": 1793958722.939307,
   "914b2bc10364": 1793962367.990033,
   "556d1456a5e5": 1793962386.604496,
@@ -687,41 +686,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "a13fb44dddb6",
-   "type": "reel",
-   "headline": "Expelled from Paradise x Girls Band Cry : Une collaboration entre les…",
-   "key": [
-    "band",
-    "collaboration",
-    "cry",
-    "entre",
-    "expelled",
-    "films",
-    "from",
-    "girls",
-    "nouveaux",
-    "paradise"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/6/expelled-from-paradise-resonance-of-the-heart-girls-band-cry-the-movie-video-visuels-collab",
-   "visual": "visuals/20261106-a13fb44dddb6.jpg",
-   "work": "Expelled from Paradise x Girls Band Cry",
-   "media_id": "17889610008486775",
-   "ts": 1793957937.986951,
-   "card": "posts/20261106-a13fb44dddb6.jpg"
-  },
-  {
-   "id": "a13fb44dddb6",
-   "type": "story",
-   "headline": "Expelled from Paradise x Girls Band Cry : Une collaboration entre les…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/6/expelled-from-paradise-resonance-of-the-heart-girls-band-cry-the-movie-video-visuels-collab",
-   "visual": null,
-   "work": "Expelled from Paradise x Girls Band Cry",
-   "media_id": "18102125891185131",
-   "ts": 1793957951.210363,
-   "card": null
-  },
   {
    "id": "8e19be86c595",
    "type": "reel",
@@ -2901,7 +2865,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796550314.9233634,
+ "ig_pause_until": 1796552142.564886,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
