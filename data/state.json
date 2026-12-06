@@ -1,6 +1,5 @@
 {
  "seen": {
-  "f01dbc56855f": 1793954154.392239,
   "d08b2f067b47": 1793955976.93806,
   "a13fb44dddb6": 1793957807.11334,
   "8e19be86c595": 1793958722.939307,
@@ -689,39 +688,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "f01dbc56855f",
-   "type": "post",
-   "headline": "Les Carnets de l'apothicaire collabore avec Real Escape Games en…",
-   "key": [
-    "2027",
-    "apothicaire",
-    "carnets",
-    "collabore",
-    "escape",
-    "games",
-    "janvier",
-    "real"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/6/les-carnets-de-l-apothicaire-real-escape-game-collaboration-janvier-2027",
-   "visual": "visuals/20261106-f01dbc56855f.jpg",
-   "work": "",
-   "media_id": "18470734957142425",
-   "ts": 1793954206.140246,
-   "card": "posts/20261106-f01dbc56855f.jpg"
-  },
-  {
-   "id": "f01dbc56855f",
-   "type": "story",
-   "headline": "Les Carnets de l'apothicaire collabore avec Real Escape Games en…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/6/les-carnets-de-l-apothicaire-real-escape-game-collaboration-janvier-2027",
-   "visual": null,
-   "work": "",
-   "media_id": "18116872547031271",
-   "ts": 1793954219.240634,
-   "card": null
-  },
   {
    "id": "d08b2f067b47",
    "type": "reel",
@@ -2968,7 +2934,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796546665.8030624,
+ "ig_pause_until": 1796548493.6495395,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
