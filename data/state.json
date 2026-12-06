@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2adf8ae68f86": 1793963278.771788,
   "ea6d90dc0ca3": 1793964193.632812,
   "fc93789abcf9": 1793966014.693146,
   "24ef5efb6ca9": 1793966944.486884,
@@ -683,34 +682,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "2adf8ae68f86",
-   "type": "post",
-   "headline": "L’anime Demons’ Crest, en Opening Vidéo",
-   "key": [
-    "crest",
-    "demons",
-    "opening"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-demons-crest-en-opening-video/",
-   "visual": "visuals/20261106-2adf8ae68f86.jpg",
-   "work": "",
-   "media_id": "18116316218067282",
-   "ts": 1793963327.71098,
-   "card": "posts/20261106-2adf8ae68f86.jpg"
-  },
-  {
-   "id": "2adf8ae68f86",
-   "type": "story",
-   "headline": "L’anime Demons’ Crest, en Opening Vidéo",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-demons-crest-en-opening-video/",
-   "visual": null,
-   "work": "",
-   "media_id": "17912357571589592",
-   "ts": 1793963342.327183,
-   "card": null
-  },
   {
    "id": "ea6d90dc0ca3",
    "type": "post",
@@ -2776,7 +2747,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796555790.853475,
+ "ig_pause_until": 1796557611.9636774,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
