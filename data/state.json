@@ -1,6 +1,5 @@
 {
  "seen": {
-  "052d4319bf07": 1793967846.069254,
   "0791f882513e": 1794031689.983686,
   "8001c5e908d6": 1794031689.983687,
   "184939007d74": 1794031689.983689,
@@ -679,34 +678,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "052d4319bf07",
-   "type": "post",
-   "headline": "Kizuguchi to Hotai : nouveau trailer",
-   "key": [
-    "hotai",
-    "kizuguchi",
-    "to"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-kizuguchi-to-hotai-en-trailer/",
-   "visual": "visuals/20261106-052d4319bf07.jpg",
-   "work": "Kizuguchi to Hotai",
-   "media_id": "17999749205830511",
-   "ts": 1793967916.689257,
-   "card": "posts/20261106-052d4319bf07.jpg"
-  },
-  {
-   "id": "052d4319bf07",
-   "type": "story",
-   "headline": "Kizuguchi to Hotai : nouveau trailer",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-kizuguchi-to-hotai-en-trailer/",
-   "visual": null,
-   "work": "Kizuguchi to Hotai",
-   "media_id": "18095380109165797",
-   "ts": 1793967929.857771,
-   "card": null
-  },
   {
    "id": "car-movies-2026-W45",
    "type": "carousel",
