@@ -1,8 +1,5 @@
 {
  "seen": {
-  "7014c604b0d5": 1793945040.613135,
-  "91418c3d9ced": 1793945040.613138,
-  "a8d7d3c9a731": 1793945040.61314,
   "93866b17eb9d": 1793952331.941952,
   "f01dbc56855f": 1793954154.392239,
   "d08b2f067b47": 1793955976.93806,
@@ -345,7 +342,13 @@
   "5e2473f2ea6a": 1796471019.696071,
   "aabe8e8bc18e": 1796471019.696071,
   "f9da7717e5ae": 1796471019.696072,
-  "bd6eaddc0161": 1796471021.057435
+  "bd6eaddc0161": 1796471021.057435,
+  "cb1255ee8dce": 1796537574.986981,
+  "e227435b439a": 1796537574.986983,
+  "c89180cf3a78": 1796537574.986984,
+  "8f52252c3508": 1796537574.986986,
+  "62834029efcf": 1796537574.986987,
+  "bacd13a5013f": 1796537576.396449
  },
  "queue": [
   {
@@ -616,6 +619,73 @@
     "carousels/20261204-2026-W49-movies-7.jpg",
     "carousels/20261204-2026-W49-movies-8.jpg",
     "carousels/20261204-2026-W49-movies-9.jpg"
+   ]
+  },
+  {
+   "id": "62834029efcf",
+   "headline": "Murciélago : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-informations-sur-lanime-murcielago/",
+   "work": "Murciélago",
+   "key": [
+    "murcielago"
+   ],
+   "ts": 1796537576.123189,
+   "type": "post",
+   "files": [
+    "posts/20261206-62834029efcf.jpg"
+   ],
+   "caption": "🎬 MURCIÉLAGO : TOUTES LES NOUVELLES INFOS\n\nGenre : Seinen, Action, Comédie, Violence, Science-Fiction Dans une ville en proie aux crimes les plus odieux et à une violence omniprésente, le gouvernement a instauré une unité spéciale composée de meurtrières condamnées à mort pour traiter des affaires jugées trop périlleuses pour la police. (via Adala News)\n\n📅 Date : 9 janvier 2027\n🎥 Réalisation : Takashi Naoya\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : Murciélago\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Murciélago et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#Murcielago #anime #animefr #japanime #manga",
+   "alt": "ANIME — Murciélago : toutes les nouvelles infos",
+   "visual": "visuals/20261206-62834029efcf.jpg"
+  },
+  {
+   "id": "62834029efcf",
+   "headline": "Murciélago : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-informations-sur-lanime-murcielago/",
+   "work": "Murciélago",
+   "key": null,
+   "ts": 1796537576.123189,
+   "type": "story",
+   "files": [
+    "stories/20261206-62834029efcf.jpg"
+   ]
+  },
+  {
+   "id": "bacd13a5013f",
+   "headline": "L’anime MURCIÉLAGO sortira le 9 janvier 2027 et dévoile son trailer…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-murcielago-date-sortie-trailer/",
+   "work": "anime MURCIÉLAGO",
+   "key": [
+    "2027",
+    "devoile",
+    "janvier",
+    "murcielago",
+    "principal",
+    "sortira"
+   ],
+   "ts": 1796537577.698153,
+   "type": "post",
+   "files": [
+    "posts/20261206-bacd13a5013f.jpg"
+   ],
+   "caption": "🎬 L’ANIME MURCIÉLAGO SORTIRA LE 9 JANVIER 2027 ET DÉVOILE SON TRAILER…\n\nEn parallèle, un premier trailer principal et un nouveau visuel ont aussi été dévoilés. De plus, nous apprenons que le groupe japonais ALI interprétera la chanson d’ouverture, tandis que le groupe EMNW interprétera la chanson de fin. (via Animotaku)\n\n📅 Date : 9 janvier 2027\n🎬 Studio : SATELIGHT\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : anime MURCIÉLAGO\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’anime MURCIÉLAGO et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#AnimeMURCIELAGO #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime MURCIÉLAGO sortira le 9 janvier 2027 et dévoile son trailer…",
+   "visual": "visuals/20261206-bacd13a5013f.jpg"
+  },
+  {
+   "id": "bacd13a5013f",
+   "headline": "L’anime MURCIÉLAGO sortira le 9 janvier 2027 et dévoile son trailer…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-murcielago-date-sortie-trailer/",
+   "work": "anime MURCIÉLAGO",
+   "key": null,
+   "ts": 1796537577.698153,
+   "type": "story",
+   "files": [
+    "stories/20261206-bacd13a5013f.jpg"
    ]
   }
  ],
@@ -2899,7 +2969,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796516588.6866376,
+ "ig_pause_until": 1796539390.0175092,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
