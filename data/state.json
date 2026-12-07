@@ -1,6 +1,5 @@
 {
  "seen": {
-  "bb52d7327c10": 1794045354.061978,
   "baa4ca5b4eb1": 1794048996.713274,
   "f3ba34fa9c01": 1794057198.131712,
   "542858799780": 1794065406.509957,
@@ -705,36 +704,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "bb52d7327c10",
-   "type": "reel",
-   "headline": "L’anime Gacha Girls Corps révèle sa Date de Sortie sur Crunchyroll",
-   "key": [
-    "corps",
-    "crunchyroll",
-    "gacha",
-    "girls",
-    "revele"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-gacha-girls-corps-date-sortie-crunchyroll/",
-   "visual": "visuals/20261107-bb52d7327c10.jpg",
-   "work": "anime Gacha Girls Corps",
-   "media_id": "18132714733894366",
-   "ts": 1794045458.468934,
-   "card": "posts/20261107-bb52d7327c10.jpg"
-  },
-  {
-   "id": "bb52d7327c10",
-   "type": "story",
-   "headline": "L’anime Gacha Girls Corps révèle sa Date de Sortie sur Crunchyroll",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-gacha-girls-corps-date-sortie-crunchyroll/",
-   "visual": null,
-   "work": "anime Gacha Girls Corps",
-   "media_id": "18653302246026082",
-   "ts": 1794045471.323456,
-   "card": null
-  },
   {
    "id": "baa4ca5b4eb1",
    "type": "reel",
@@ -2666,7 +2635,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796637863.0640256,
+ "ig_pause_until": 1796639674.1379669,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
