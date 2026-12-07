@@ -333,7 +333,16 @@
   "62834029efcf": 1796537574.986987,
   "bacd13a5013f": 1796537576.396449,
   "63f4e456c9b0": 1796582264.194629,
-  "070974f52af9": 1796582266.204953
+  "070974f52af9": 1796582266.204953,
+  "b4674282ed0f": 1796626932.781026,
+  "79a8acf3e7a2": 1796626932.781028,
+  "aebd2624c9cb": 1796626932.781031,
+  "e14729142535": 1796626932.781032,
+  "2720ea4a55de": 1796626932.781033,
+  "624691ccf3d3": 1796626932.781035,
+  "bf975130b68e": 1796626932.781036,
+  "21cbf16f2cbe": 1796626932.781037,
+  "f531136f12e7": 1796626932.781047
  },
  "queue": [
   {
@@ -604,6 +613,38 @@
     "carousels/20261204-2026-W49-movies-7.jpg",
     "carousels/20261204-2026-W49-movies-8.jpg",
     "carousels/20261204-2026-W49-movies-9.jpg"
+   ]
+  },
+  {
+   "id": "f531136f12e7",
+   "headline": "Lord of Mysteries Saison 2 : date de sortie, trailer et toutes les infos",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/lord-of-mysteries-saison-2-date-sortie/",
+   "work": "Lord of Mysteries Saison 2",
+   "key": [
+    "lord",
+    "mysteries"
+   ],
+   "ts": 1796626934.585368,
+   "type": "post",
+   "files": [
+    "posts/20261207-f531136f12e7.jpg"
+   ],
+   "caption": "🎬 LORD OF MYSTERIES SAISON 2 : DATE DE SORTIE, TRAILER ET TOUTES LES INFOS\n\nIntitulée « Faceless », cette deuxième saison s’annonce particulièrement ambitieuse, avec un nombre d’épisodes nettement supérieur à celui de la première. Date de sortie, nombre d’épisodes, bande-annonce officielle et intrigue : on fait le point sur toutes les informations connues à ce jour concernant la suite du donghua phénomène. (via Animotaku)\n\n📅 Date : Janvier 2027\n🎥 Réalisation : Ke Xiong\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 13\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : Lord of Mysteries Saison 2\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Lord of Mysteries Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#LordOfMysteriesSaison2 #anime #animefr #japanime #manga",
+   "alt": "ANIME — Lord of Mysteries Saison 2 : date de sortie, trailer et toutes les infos",
+   "visual": "visuals/20261207-f531136f12e7.jpg"
+  },
+  {
+   "id": "f531136f12e7",
+   "headline": "Lord of Mysteries Saison 2 : date de sortie, trailer et toutes les infos",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/lord-of-mysteries-saison-2-date-sortie/",
+   "work": "Lord of Mysteries Saison 2",
+   "key": null,
+   "ts": 1796626934.585368,
+   "type": "story",
+   "files": [
+    "stories/20261207-f531136f12e7.jpg"
    ]
   }
  ],
@@ -2569,7 +2610,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796626910.5428786,
+ "ig_pause_until": 1796628749.7692988,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
