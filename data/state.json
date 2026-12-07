@@ -1,6 +1,5 @@
 {
  "seen": {
-  "baa4ca5b4eb1": 1794048996.713274,
   "f3ba34fa9c01": 1794057198.131712,
   "542858799780": 1794065406.509957,
   "3234565a1cf1": 1794068141.186782,
@@ -704,35 +703,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "baa4ca5b4eb1",
-   "type": "reel",
-   "headline": "L’anime Bless révèle sa Date de Sortie sur Crunchyroll et s’offre un…",
-   "key": [
-    "bless",
-    "crunchyroll",
-    "offre",
-    "revele"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-bless-date-sortie-crunchyroll-trailer/",
-   "visual": "visuals/20261107-baa4ca5b4eb1.jpg",
-   "work": "anime Bless",
-   "media_id": "18117625883028753",
-   "ts": 1794049499.768372,
-   "card": "posts/20261107-baa4ca5b4eb1.jpg"
-  },
-  {
-   "id": "baa4ca5b4eb1",
-   "type": "story",
-   "headline": "L’anime Bless révèle sa Date de Sortie sur Crunchyroll et s’offre un…",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-bless-date-sortie-crunchyroll-trailer/",
-   "visual": null,
-   "work": "anime Bless",
-   "media_id": "17883861558534309",
-   "ts": 1794049512.996631,
-   "card": null
-  },
   {
    "id": "f3ba34fa9c01",
    "type": "reel",
@@ -2635,7 +2605,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796641498.907462,
+ "ig_pause_until": 1796643319.6975334,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
