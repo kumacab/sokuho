@@ -342,7 +342,8 @@
   "624691ccf3d3": 1796626932.781035,
   "bf975130b68e": 1796626932.781036,
   "21cbf16f2cbe": 1796626932.781037,
-  "f531136f12e7": 1796626932.781047
+  "f531136f12e7": 1796626932.781047,
+  "4ae330ca8ed3": 1796636049.496201
  },
  "queue": [
   {
@@ -663,6 +664,43 @@
     "carousels/20261207-2026-W50-week-5.jpg",
     "carousels/20261207-2026-W50-week-6.jpg",
     "carousels/20261207-2026-W50-week-7.jpg"
+   ]
+  },
+  {
+   "id": "4ae330ca8ed3",
+   "headline": "Les Carnets de l'apothicaire : The Late Lady’s Treasure publie son…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/7/les-carnets-de-l-apothicaire-the-late-ladys-treasure-film-trailer-final",
+   "work": "Les Carnets de l'apothicaire",
+   "key": [
+    "apothicaire",
+    "carnets",
+    "final",
+    "lady",
+    "late",
+    "publie",
+    "treasure"
+   ],
+   "ts": 1796636050.251561,
+   "type": "post",
+   "files": [
+    "posts/20261207-4ae330ca8ed3.jpg"
+   ],
+   "caption": "🎬 LES CARNETS DE L'APOTHICAIRE : THE LATE LADY’S TREASURE PUBLIE SON…\n\nLe site web du prochain film anime Les Carnets de l'apothicaire : The Late Lady's Treasure a publié sa bande-annonce finale, accompagnée de la chanson Haru ga Tomori (« Le printemps s'est révélé »), interprétée par Kenshi Yonezu, en amont de la sortie en salles au Japon. (via Crunchyroll News)\n\n🎬 Studio : TOHO Animation STUDIO\n🎥 Réalisation : Gosho Aoyama\n📺 Diffusion : Crunchyroll\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : Les Carnets de l'apothicaire\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan des Carnets de l'apothicaire et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#LesCarnetsDeLapothicaire #anime #animefr #japanime #manga",
+   "alt": "ANIME — Les Carnets de l'apothicaire : The Late Lady’s Treasure publie son…",
+   "visual": "visuals/20261207-4ae330ca8ed3.jpg"
+  },
+  {
+   "id": "4ae330ca8ed3",
+   "headline": "Les Carnets de l'apothicaire : The Late Lady’s Treasure publie son…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/7/les-carnets-de-l-apothicaire-the-late-ladys-treasure-film-trailer-final",
+   "work": "Les Carnets de l'apothicaire",
+   "key": null,
+   "ts": 1796636050.251561,
+   "type": "story",
+   "files": [
+    "stories/20261207-4ae330ca8ed3.jpg"
    ]
   }
  ],
@@ -2628,7 +2666,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796636031.1054063,
+ "ig_pause_until": 1796637863.0640256,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
