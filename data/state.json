@@ -1,7 +1,5 @@
 {
  "seen": {
-  "b62a42c3bddc": 1794137401.959735,
-  "b46034716f0a": 1794137420.865112,
   "193cc49800cf": 1794142867.831856,
   "e9fca0204183": 1794154708.905123,
   "db42a7358ce5": 1794212120.471244,
@@ -709,62 +707,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "b62a42c3bddc",
-   "type": "reel",
-   "headline": "L’anime Minami-ke Korekara, en Teaser Vidéo et Date de sortie",
-   "key": [
-    "ke",
-    "korekara",
-    "minami"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-minami-ke-korekara-en-teaser-video-et-date-de-sortie/",
-   "visual": "visuals/20261108-b62a42c3bddc.jpg",
-   "work": "Minami-ke Korekara",
-   "media_id": "17991679878074664",
-   "ts": 1794137538.107183,
-   "card": "posts/20261108-b62a42c3bddc.jpg"
-  },
-  {
-   "id": "b46034716f0a",
-   "type": "reel",
-   "headline": "L’anime SPY x FAMILY Saison 4, annoncé pour 2027",
-   "key": [
-    "2027",
-    "family",
-    "spy"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-spy-x-family-saison-4-annonce-pour-2027/",
-   "visual": "visuals/20261108-b46034716f0a.jpg",
-   "work": "SPY x FAMILY Saison 4",
-   "media_id": "18114724895593210",
-   "ts": 1794137606.415456,
-   "card": "posts/20261108-b46034716f0a.jpg"
-  },
-  {
-   "id": "b62a42c3bddc",
-   "type": "story",
-   "headline": "L’anime Minami-ke Korekara, en Teaser Vidéo et Date de sortie",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-minami-ke-korekara-en-teaser-video-et-date-de-sortie/",
-   "visual": null,
-   "work": "Minami-ke Korekara",
-   "media_id": "18399282448203234",
-   "ts": 1794137620.360519,
-   "card": null
-  },
-  {
-   "id": "b46034716f0a",
-   "type": "story",
-   "headline": "L’anime SPY x FAMILY Saison 4, annoncé pour 2027",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-spy-x-family-saison-4-annonce-pour-2027/",
-   "visual": null,
-   "work": "SPY x FAMILY Saison 4",
-   "media_id": "18417227926085053",
-   "ts": 1794137632.867733,
-   "card": null
-  },
   {
    "id": "e9fca0204183",
    "type": "reel",
@@ -2515,7 +2457,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796729765.2117856,
+ "ig_pause_until": 1796731586.9970012,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
