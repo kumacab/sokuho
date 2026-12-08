@@ -1,6 +1,5 @@
 {
  "seen": {
-  "4ec59e0b25e8": 1794131936.681501,
   "01a86acca521": 1794136493.963096,
   "b62a42c3bddc": 1794137401.959735,
   "b46034716f0a": 1794137420.865112,
@@ -711,39 +710,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "4ec59e0b25e8",
-   "type": "reel",
-   "headline": "L’anime Minami-ke Saison 5 sortira en avril 2027",
-   "key": [
-    "2027",
-    "avril",
-    "devoiles",
-    "ke",
-    "minami",
-    "premier",
-    "sortira",
-    "visuel"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-minami-ke-saison-5-avril-2027/",
-   "visual": "visuals/20261108-4ec59e0b25e8.jpg",
-   "work": "anime Minami-ke saison 5",
-   "media_id": "18645719026058619",
-   "ts": 1794132101.967925,
-   "card": "posts/20261108-4ec59e0b25e8.jpg"
-  },
-  {
-   "id": "4ec59e0b25e8",
-   "type": "story",
-   "headline": "L’anime Minami-ke Saison 5 sortira en avril 2027",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-minami-ke-saison-5-avril-2027/",
-   "visual": null,
-   "work": "anime Minami-ke saison 5",
-   "media_id": "18081145562753772",
-   "ts": 1794132115.240106,
-   "card": null
-  },
   {
    "id": "01a86acca521",
    "type": "post",
@@ -2579,7 +2545,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796724294.18157,
+ "ig_pause_until": 1796726119.1139338,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
