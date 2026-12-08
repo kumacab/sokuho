@@ -341,7 +341,16 @@
   "995a38c47433": 1796686895.463648,
   "64203a66bdb7": 1796686895.46365,
   "f5dc18cdc2cd": 1796686895.46365,
-  "0323f7b9c389": 1796686898.495925
+  "0323f7b9c389": 1796686898.495925,
+  "1e4008ef9bf2": 1796731607.942528,
+  "7c4775f845ad": 1796731607.942529,
+  "27355efa10f9": 1796731607.942531,
+  "cd6fe5d8b926": 1796731607.942532,
+  "2a191397f799": 1796731607.942532,
+  "f366cb3ef163": 1796731607.942533,
+  "d9d2e98b6961": 1796731607.942534,
+  "ff4d5b681355": 1796731607.942534,
+  "170bc20ea0af": 1796731609.396929
  },
  "queue": [
   {
@@ -630,6 +639,83 @@
     "carousels/20261207-2026-W50-week-5.jpg",
     "carousels/20261207-2026-W50-week-6.jpg",
     "carousels/20261207-2026-W50-week-7.jpg"
+   ]
+  },
+  {
+   "id": "ff4d5b681355",
+   "headline": "Gachiakuta Saison 2 : sortie en 2027 sur Crunchyroll et Premier Teaser",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-gachiakuta-saison-2-2027-teaser/",
+   "work": "Gachiakuta Saison 2",
+   "key": [
+    "2027",
+    "crunchyroll",
+    "gachiakuta",
+    "premier"
+   ],
+   "ts": 1796731609.192402,
+   "type": "post",
+   "files": [
+    "posts/20261208-ff4d5b681355.jpg"
+   ],
+   "caption": "🎬 GACHIAKUTA SAISON 2 : SORTIE EN 2027 SUR CRUNCHYROLL ET PREMIER TEASER\n\nUne première bande-annonce de 30 secondes a également été présentée. En France, comme cela avait été confirmé précédemment, c’est Crunchyroll qui proposera cette suite en simulcast sur sa plateforme. Fumihiko Suganuma, le réalisateur de la saison 1, dirige également cette suite au studio Bones Film. (via Animotaku)\n\n📅 Date : Hiver 2027\n🎬 Studio : Bones Film\n📺 Diffusion : Crunchyroll\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Gachiakuta Saison 2\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Gachiakuta Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#GachiakutaSaison2 #anime #animefr #japanime #manga",
+   "alt": "ANIME — Gachiakuta Saison 2 : sortie en 2027 sur Crunchyroll et Premier Teaser",
+   "visual": "visuals/20261208-ff4d5b681355.jpg"
+  },
+  {
+   "id": "ff4d5b681355",
+   "headline": "Gachiakuta Saison 2 : sortie en 2027 sur Crunchyroll et Premier Teaser",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-gachiakuta-saison-2-2027-teaser/",
+   "work": "Gachiakuta Saison 2",
+   "key": null,
+   "ts": 1796731609.192402,
+   "type": "story",
+   "files": [
+    "stories/20261208-ff4d5b681355.jpg"
+   ]
+  },
+  {
+   "id": "170bc20ea0af",
+   "headline": "Jun Maeda, créateur de Clannad et Angel Beats!, cofondateur de Key, est…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/mort-jun-maeda-51-ans/",
+   "work": "",
+   "key": [
+    "51",
+    "age",
+    "angel",
+    "ans",
+    "beats",
+    "clannad",
+    "cofondateur",
+    "createur",
+    "est",
+    "jun",
+    "key",
+    "maeda",
+    "mort"
+   ],
+   "ts": 1796731610.652498,
+   "type": "post",
+   "files": [
+    "posts/20261208-170bc20ea0af.jpg"
+   ],
+   "caption": "🎬 JUN MAEDA, CRÉATEUR DE CLANNAD ET ANGEL BEATS!, COFONDATEUR DE KEY, EST…\n\nScénariste, compositeur et cofondateur du studio Key, l’artiste japonais était notamment connu pour son travail sur des œuvres emblématiques telles que CLANNAD et Angel Beats!. Il nous a quittés le 28 novembre 2026, alors qu’il souffrait d’un cancer du pharynx. (via Animotaku)\n\n📅 Date : Hiver 2027\n🎬 Studio : Key\n\n💬 Tu attendais cette annonce ?\n\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Jun Maeda, créateur de Clannad et Angel Beats!, cofondateur de Key, est…",
+   "visual": "visuals/20261208-170bc20ea0af.jpg"
+  },
+  {
+   "id": "170bc20ea0af",
+   "headline": "Jun Maeda, créateur de Clannad et Angel Beats!, cofondateur de Key, est…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/mort-jun-maeda-51-ans/",
+   "work": "",
+   "key": null,
+   "ts": 1796731610.652498,
+   "type": "story",
+   "files": [
+    "stories/20261208-170bc20ea0af.jpg"
    ]
   }
  ],
@@ -2384,7 +2470,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796731586.9970012,
+ "ig_pause_until": 1796733422.7352726,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
