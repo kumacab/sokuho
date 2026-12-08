@@ -1,6 +1,5 @@
 {
  "seen": {
-  "01a86acca521": 1794136493.963096,
   "b62a42c3bddc": 1794137401.959735,
   "b46034716f0a": 1794137420.865112,
   "193cc49800cf": 1794142867.831856,
@@ -710,35 +709,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "01a86acca521",
-   "type": "post",
-   "headline": "L’anime Bride of the Barrier Master, en Character Vidéo",
-   "key": [
-    "barrier",
-    "bride",
-    "character",
-    "master"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-bride-of-the-barrier-master-en-character-video/",
-   "visual": "visuals/20261108-01a86acca521.jpg",
-   "work": "Bride of the Barrier Master",
-   "media_id": "17949919476069199",
-   "ts": 1794136547.754963,
-   "card": "posts/20261108-01a86acca521.jpg"
-  },
-  {
-   "id": "01a86acca521",
-   "type": "story",
-   "headline": "L’anime Bride of the Barrier Master, en Character Vidéo",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-bride-of-the-barrier-master-en-character-video/",
-   "visual": null,
-   "work": "Bride of the Barrier Master",
-   "media_id": "18119848874009408",
-   "ts": 1794136560.643606,
-   "card": null
-  },
   {
    "id": "b62a42c3bddc",
    "type": "reel",
