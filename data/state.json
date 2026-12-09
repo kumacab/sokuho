@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e74e1c8b491c": 1794222137.414794,
   "542ecf88c07c": 1794224873.722523,
   "4ea2cb1abe32": 1794225784.492166,
   "29581c8b0a90": 1794226699.158856,
@@ -722,66 +721,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "9fd989202165",
-   "type": "post",
-   "headline": "My Crush's Crush : L'anime commencera en avril 2027",
-   "key": [
-    "2027",
-    "avril",
-    "commencera",
-    "crush",
-    "my"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/my-crushs-crush-avril-2027-trailer-visuel-casting-staff",
-   "visual": "visuals/20261109-9fd989202165.jpg",
-   "work": "My Crush's Crush",
-   "media_id": "18121594199048486",
-   "ts": 1794222200.678674,
-   "card": "posts/20261109-9fd989202165.jpg"
-  },
-  {
-   "id": "e74e1c8b491c",
-   "type": "post",
-   "headline": "Hirayasumi : Quel artiste interprétera l'opening ?",
-   "key": [
-    "artiste",
-    "hirayasumi",
-    "interpretera",
-    "opening",
-    "quel"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/hirayasumi-opening-artiste-gen-hoshino",
-   "visual": "visuals/20261109-e74e1c8b491c.jpg",
-   "work": "Hirayasumi",
-   "media_id": "18113485886178161",
-   "ts": 1794222214.418453,
-   "card": "posts/20261109-e74e1c8b491c.jpg"
-  },
-  {
-   "id": "9fd989202165",
-   "type": "story",
-   "headline": "My Crush's Crush : L'anime commencera en avril 2027",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/my-crushs-crush-avril-2027-trailer-visuel-casting-staff",
-   "visual": null,
-   "work": "My Crush's Crush",
-   "media_id": "18115082819144723",
-   "ts": 1794222228.09761,
-   "card": null
-  },
-  {
-   "id": "e74e1c8b491c",
-   "type": "story",
-   "headline": "Hirayasumi : Quel artiste interprétera l'opening ?",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/hirayasumi-opening-artiste-gen-hoshino",
-   "visual": null,
-   "work": "Hirayasumi",
-   "media_id": "18499315237106300",
-   "ts": 1794222241.148732,
-   "card": null
-  },
   {
    "id": "542ecf88c07c",
    "type": "reel",
@@ -2306,7 +2245,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796814657.4511328,
+ "ig_pause_until": 1796816482.859855,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
