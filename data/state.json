@@ -1,6 +1,5 @@
 {
  "seen": {
-  "5df8ac515893": 1794214859.0041,
   "85e48a665685": 1794216677.094503,
   "9e3c42d667ec": 1794217594.018982,
   "9fd989202165": 1794221228.626055,
@@ -690,40 +689,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "5df8ac515893",
-   "type": "reel",
-   "headline": "One-Punch Man Saison 3 Partie 2 dévoile des Visuels de personnages et…",
-   "key": [
-    "devoile",
-    "ending",
-    "interprete",
-    "man",
-    "one",
-    "partie",
-    "personnages",
-    "punch",
-    "visuels"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/one-punch-man-saison-3-partie-2-visuels-artiste-ending",
-   "visual": "visuals/20261109-5df8ac515893.jpg",
-   "work": "",
-   "media_id": "18117109427163990",
-   "ts": 1794214976.256069,
-   "card": "posts/20261109-5df8ac515893.jpg"
-  },
-  {
-   "id": "5df8ac515893",
-   "type": "story",
-   "headline": "One-Punch Man Saison 3 Partie 2 dévoile des Visuels de personnages et…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/one-punch-man-saison-3-partie-2-visuels-artiste-ending",
-   "visual": null,
-   "work": "",
-   "media_id": "17979980970136642",
-   "ts": 1794214988.833734,
-   "card": null
-  },
   {
    "id": "85e48a665685",
    "type": "post",
@@ -2371,7 +2336,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796807359.1735258,
+ "ig_pause_until": 1796809181.2198792,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
