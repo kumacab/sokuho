@@ -356,7 +356,8 @@
   "2f71361d547d": 1796796436.07246,
   "20fcf0b9a706": 1796796436.072461,
   "357b9512fb82": 1796796436.072461,
-  "fb420cc3d2db": 1796811944.041545
+  "fb420cc3d2db": 1796811944.041545,
+  "ec5fc155d035": 1796841167.317386
  },
  "queue": [
   {
@@ -697,6 +698,41 @@
     "carousels/20261209-2026-W50-upcoming-4.jpg",
     "carousels/20261209-2026-W50-upcoming-5.jpg",
     "carousels/20261209-2026-W50-upcoming-6.jpg"
+   ]
+  },
+  {
+   "id": "ec5fc155d035",
+   "headline": "MARRIAGETOXIN Saison 2 : Un Visuel et un Trailer pour l'arc de la…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/9/marriagetoxin-saison-2-trailer-visuel-gero-family-arc",
+   "work": "MARRIAGETOXIN Saison 2",
+   "key": [
+    "arc",
+    "famille",
+    "gero",
+    "marriagetoxin",
+    "visuel"
+   ],
+   "ts": 1796841168.289944,
+   "type": "post",
+   "files": [
+    "posts/20261209-ec5fc155d035.jpg"
+   ],
+   "caption": "🎬 MARRIAGETOXIN SAISON 2 : UN VISUEL ET UN TRAILER POUR L'ARC DE LA…\n\nLa saison 2 de MARRIAGETOXIN débutera le 5 janvier, et la première mission sera entièrement consacrée à la famille ! La série a dévoilé un nouveau visuel et une bande-annonce pour le prochain arc consacré à la famille Gero, mettant en scène d’autres membres du clan du Poison. (via Crunchyroll News)\n\n🎬 Studio : Bones Film\n📺 Diffusion : Crunchyroll, YouTube\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : MARRIAGETOXIN Saison 2\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de MARRIAGETOXIN Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#MARRIAGETOXINSaison2 #anime #animefr #japanime #manga",
+   "alt": "ANIME — MARRIAGETOXIN Saison 2 : Un Visuel et un Trailer pour l'arc de la…",
+   "visual": "visuals/20261209-ec5fc155d035.jpg"
+  },
+  {
+   "id": "ec5fc155d035",
+   "headline": "MARRIAGETOXIN Saison 2 : Un Visuel et un Trailer pour l'arc de la…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/9/marriagetoxin-saison-2-trailer-visuel-gero-family-arc",
+   "work": "MARRIAGETOXIN Saison 2",
+   "key": null,
+   "ts": 1796841168.289944,
+   "type": "story",
+   "files": [
+    "stories/20261209-ec5fc155d035.jpg"
    ]
   }
  ],
