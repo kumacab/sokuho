@@ -1,6 +1,5 @@
 {
  "seen": {
-  "85e48a665685": 1794216677.094503,
   "9e3c42d667ec": 1794217594.018982,
   "9fd989202165": 1794221228.626055,
   "e74e1c8b491c": 1794222137.414794,
@@ -689,37 +688,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "85e48a665685",
-   "type": "post",
-   "headline": "Netflix diffusera l’anime Hirayasumi à partir de janvier 2027",
-   "key": [
-    "2027",
-    "diffusera",
-    "hirayasumi",
-    "janvier",
-    "netflix",
-    "partir"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-hirayasumi-netflix/",
-   "visual": "visuals/20261109-85e48a665685.jpg",
-   "work": "anime Hirayasumi",
-   "media_id": "18239442787321627",
-   "ts": 1794216733.470463,
-   "card": "posts/20261109-85e48a665685.jpg"
-  },
-  {
-   "id": "85e48a665685",
-   "type": "story",
-   "headline": "Netflix diffusera l’anime Hirayasumi à partir de janvier 2027",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-hirayasumi-netflix/",
-   "visual": null,
-   "work": "anime Hirayasumi",
-   "media_id": "17915248152507647",
-   "ts": 1794216746.092034,
-   "card": null
-  },
   {
    "id": "9e3c42d667ec",
    "type": "reel",
@@ -2336,7 +2304,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796809181.2198792,
+ "ig_pause_until": 1796811005.5418484,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
