@@ -357,7 +357,9 @@
   "20fcf0b9a706": 1796796436.072461,
   "357b9512fb82": 1796796436.072461,
   "fb420cc3d2db": 1796811944.041545,
-  "ec5fc155d035": 1796841167.317386
+  "ec5fc155d035": 1796841167.317386,
+  "fff3d6f5fa0b": 1796856706.270979,
+  "395c31607c96": 1796856706.54973
  },
  "queue": [
   {
@@ -698,6 +700,44 @@
    "type": "story",
    "files": [
     "stories/20261209-ec5fc155d035.jpg"
+   ]
+  },
+  {
+   "id": "395c31607c96",
+   "headline": "The Fledgling Demon Lord's Starter Shop : Date de diffusion et…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/9/the-fledgling-demon-lords-starter-shop-date-diffusion-trailer-generiques-casting",
+   "work": "The Fledgling Demon Lord's Starter Shop",
+   "key": [
+    "dans",
+    "demon",
+    "diffusion",
+    "fledgling",
+    "generiques",
+    "lord",
+    "shop",
+    "starter"
+   ],
+   "ts": 1796856707.021426,
+   "type": "post",
+   "files": [
+    "posts/20261209-395c31607c96.jpg"
+   ],
+   "caption": "🎬 THE FLEDGLING DEMON LORD'S STARTER SHOP : DATE DE DIFFUSION ET…\n\nUne nouvelle bande-annonce de l'anime The Fledgling Demon Lord's Starter Shop a été dévoilée, annonçant une diffusion à la télévision japonaise à partir du 4 janvier 2027, ainsi que les génériques de la série et le nom d'un nouveau membre du casting vocal. (via Crunchyroll News)\n\n📅 Date : 4 janvier 2027\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : The Fledgling Demon Lord's Starter Shop\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de The Fledgling Demon Lord's Starter Shop et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — The Fledgling Demon Lord's Starter Shop : Date de diffusion et…",
+   "visual": "visuals/20261209-395c31607c96.jpg"
+  },
+  {
+   "id": "395c31607c96",
+   "headline": "The Fledgling Demon Lord's Starter Shop : Date de diffusion et…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/9/the-fledgling-demon-lords-starter-shop-date-diffusion-trailer-generiques-casting",
+   "work": "The Fledgling Demon Lord's Starter Shop",
+   "key": null,
+   "ts": 1796856707.021426,
+   "type": "story",
+   "files": [
+    "stories/20261209-395c31607c96.jpg"
    ]
   }
  ],
@@ -2103,7 +2143,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796856686.003195,
+ "ig_pause_until": 1796858521.7158694,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W49",
