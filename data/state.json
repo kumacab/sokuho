@@ -688,38 +688,6 @@
  ],
  "posted": [
   {
-   "id": "9e3c42d667ec",
-   "type": "reel",
-   "headline": "Rascal Does Not Dream of a Dear Friend : Nouvel extrait vidéo du film",
-   "key": [
-    "dear",
-    "does",
-    "dream",
-    "extrait",
-    "friend",
-    "not",
-    "rascal"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/rascal-does-not-dream-of-a-dear-friend-extrait-video-kaede",
-   "visual": "visuals/20261109-9e3c42d667ec.jpg",
-   "work": "Rascal Does Not Dream of a Dear Friend",
-   "media_id": "18129414092311371",
-   "ts": 1794218289.818862,
-   "card": "posts/20261109-9e3c42d667ec.jpg"
-  },
-  {
-   "id": "9e3c42d667ec",
-   "type": "story",
-   "headline": "Rascal Does Not Dream of a Dear Friend : Nouvel extrait vidéo du film",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/rascal-does-not-dream-of-a-dear-friend-extrait-video-kaede",
-   "visual": null,
-   "work": "Rascal Does Not Dream of a Dear Friend",
-   "media_id": "18639580903031701",
-   "ts": 1794218303.677076,
-   "card": null
-  },
-  {
    "id": "9fd989202165",
    "type": "post",
    "headline": "My Crush's Crush : L'anime commencera en avril 2027",
@@ -2303,7 +2271,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796811005.5418484,
+ "ig_pause_until": 1796812835.4518626,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
