@@ -348,7 +348,24 @@
   "f366cb3ef163": 1796731607.942533,
   "d9d2e98b6961": 1796731607.942534,
   "ff4d5b681355": 1796731607.942534,
-  "170bc20ea0af": 1796731609.396929
+  "170bc20ea0af": 1796731609.396929,
+  "7b8d7663a461": 1796796436.07245,
+  "f8abcf04f64c": 1796796436.072451,
+  "c0c524b8909a": 1796796436.072453,
+  "57352e9fc7e8": 1796796436.072454,
+  "0fb95cc3c37b": 1796796436.072454,
+  "40dcafa0f15f": 1796796436.072455,
+  "3181d534d09e": 1796796436.072456,
+  "f6101a2f5ca1": 1796796436.072456,
+  "33ffa261f2aa": 1796796436.072457,
+  "e5e0b047f1d0": 1796796436.072457,
+  "a5c1d9ca58ae": 1796796436.072458,
+  "08e9fff3cfaf": 1796796436.072459,
+  "6616f59ec2db": 1796796436.072459,
+  "7017f630b94f": 1796796436.07246,
+  "2f71361d547d": 1796796436.07246,
+  "20fcf0b9a706": 1796796436.072461,
+  "357b9512fb82": 1796796436.072461
  },
  "queue": [
   {
@@ -637,6 +654,39 @@
     "carousels/20261207-2026-W50-week-5.jpg",
     "carousels/20261207-2026-W50-week-6.jpg",
     "carousels/20261207-2026-W50-week-7.jpg"
+   ]
+  },
+  {
+   "id": "357b9512fb82",
+   "headline": "Le jeu Ghost of Tsushima adapté en anime + Annonce Vidéo",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/le-jeu-ghost-of-tsushima-adapte-en-anime-annonce-video/",
+   "work": "Ghost of Tsushima",
+   "key": [
+    "ghost",
+    "jeu",
+    "tsushima"
+   ],
+   "ts": 1796796437.497474,
+   "type": "post",
+   "files": [
+    "posts/20261209-357b9512fb82.jpg"
+   ],
+   "caption": "🎬 LE JEU GHOST OF TSUSHIMA ADAPTÉ EN ANIME + ANNONCE VIDÉO\n\nLa série animée Ghost of Tsushima est prévue pour 2028. Plus d’informations prochainement. Les samouraïs sont les défenseurs légendaires du Japon jusqu’à ce que le redoutable Empire mongol envahisse l’île de Tsushima, faisant des ravages et conquérant la population. (via Adala News)\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : Ghost of Tsushima\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Ghost of Tsushima et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#GhostOfTsushima #anime #animefr #japanime #manga",
+   "alt": "ANIME — Le jeu Ghost of Tsushima adapté en anime + Annonce Vidéo",
+   "visual": "visuals/20261209-357b9512fb82.jpg"
+  },
+  {
+   "id": "357b9512fb82",
+   "headline": "Le jeu Ghost of Tsushima adapté en anime + Annonce Vidéo",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/le-jeu-ghost-of-tsushima-adapte-en-anime-annonce-video/",
+   "work": "Ghost of Tsushima",
+   "key": null,
+   "ts": 1796796437.497474,
+   "type": "story",
+   "files": [
+    "stories/20261209-357b9512fb82.jpg"
    ]
   }
  ],
@@ -2334,7 +2384,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796775420.1856914,
+ "ig_pause_until": 1796798250.042783,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
