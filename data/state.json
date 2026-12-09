@@ -1,6 +1,5 @@
 {
  "seen": {
-  "4ea2cb1abe32": 1794225784.492166,
   "29581c8b0a90": 1794226699.158856,
   "1ac78e9bc451": 1794231258.055321,
   "2ab6decee625": 1794290616.662035,
@@ -720,38 +719,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "4ea2cb1abe32",
-   "type": "reel",
-   "headline": "Bride of the Barrier Master partage deux Trailers de personnages",
-   "key": [
-    "barrier",
-    "bride",
-    "deux",
-    "master",
-    "partage",
-    "personnages",
-    "trailers"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/bride-of-the-barrier-master-trailers-personnages-hana-saku",
-   "visual": "visuals/20261109-4ea2cb1abe32.jpg",
-   "work": "",
-   "media_id": "18107111720006018",
-   "ts": 1794225907.702709,
-   "card": "posts/20261109-4ea2cb1abe32.jpg"
-  },
-  {
-   "id": "4ea2cb1abe32",
-   "type": "story",
-   "headline": "Bride of the Barrier Master partage deux Trailers de personnages",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/bride-of-the-barrier-master-trailers-personnages-hana-saku",
-   "visual": null,
-   "work": "",
-   "media_id": "18015335457004122",
-   "ts": 1794225920.697972,
-   "card": null
-  },
   {
    "id": "29581c8b0a90",
    "type": "post",
@@ -2215,7 +2182,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796818303.369584,
+ "ig_pause_until": 1796820132.7344892,
  "carousels_done": {
   "upcoming": "2026-W49",
   "movies": "2026-W49",
