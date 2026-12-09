@@ -1,6 +1,5 @@
 {
  "seen": {
-  "542ecf88c07c": 1794224873.722523,
   "4ea2cb1abe32": 1794225784.492166,
   "29581c8b0a90": 1794226699.158856,
   "1ac78e9bc451": 1794231258.055321,
@@ -721,35 +720,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "542ecf88c07c",
-   "type": "reel",
-   "headline": "BLESS : Le Trailer dévoile l'ending et la date de diffusion",
-   "key": [
-    "bless",
-    "devoile",
-    "diffusion",
-    "ending"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/bless-date-diffusion-trailer-visuel-ending",
-   "visual": "visuals/20261109-542ecf88c07c.jpg",
-   "work": "BLESS",
-   "media_id": "18134880352790623",
-   "ts": 1794224983.528992,
-   "card": "posts/20261109-542ecf88c07c.jpg"
-  },
-  {
-   "id": "542ecf88c07c",
-   "type": "story",
-   "headline": "BLESS : Le Trailer dévoile l'ending et la date de diffusion",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/9/bless-date-diffusion-trailer-visuel-ending",
-   "visual": null,
-   "work": "BLESS",
-   "media_id": "18146451379610516",
-   "ts": 1794224997.941676,
-   "card": null
-  },
   {
    "id": "4ea2cb1abe32",
    "type": "reel",
