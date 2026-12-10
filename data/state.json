@@ -359,7 +359,11 @@
   "de05cdd0ff48": 1796885880.402817,
   "323efc89c1b9": 1796885880.402817,
   "6028100f5faa": 1796901393.374727,
-  "0364f551bc85": 1796930443.142756
+  "0364f551bc85": 1796930443.142756,
+  "61abbc94d23d": 1796945987.114905,
+  "31439edeecfa": 1796945987.114907,
+  "937bd02ce955": 1796945987.11491,
+  "9200c3680d20": 1796945987.114911
  },
  "queue": [
   {
@@ -701,6 +705,45 @@
    "type": "story",
    "files": [
     "stories/20261210-0364f551bc85.jpg"
+   ]
+  },
+  {
+   "id": "9200c3680d20",
+   "headline": "Tales of Reincarnation in Maydare: This World's Worst Witch sera adapté…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/10/tales-of-reincarnation-in-maydare-this-worlds-worst-witch-annonce-adaptation",
+   "work": "Tales of Reincarnation in Maydare",
+   "key": [
+    "in",
+    "maydare",
+    "reincarnation",
+    "sera",
+    "tales",
+    "this",
+    "witch",
+    "world",
+    "worst"
+   ],
+   "ts": 1796945987.651284,
+   "type": "post",
+   "files": [
+    "posts/20261210-9200c3680d20.jpg"
+   ],
+   "caption": "🎬 TALES OF REINCARNATION IN MAYDARE: THIS WORLD'S WORST WITCH SERA ADAPTÉ…\n\nLa collection Fujimi L Bunko de Kadokawa a révélé sur son compte X qu’une adaptation animée des light novels Tales of Reincarnation in Maydare: This World’s Worst Witch de Midori Yuma était en cours de développement. Aucun autre détail, tel que l’équipe de production, le casting vocal ou la date de sortie, n’a encore été confirmé pour le moment. (via Crunchyroll News)\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : Tales of Reincarnation in Maydare\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Tales of Reincarnation in Maydare et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Tales of Reincarnation in Maydare: This World's Worst Witch sera adapté…",
+   "visual": "visuals/20261210-9200c3680d20.jpg"
+  },
+  {
+   "id": "9200c3680d20",
+   "headline": "Tales of Reincarnation in Maydare: This World's Worst Witch sera adapté…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/10/tales-of-reincarnation-in-maydare-this-worlds-worst-witch-annonce-adaptation",
+   "work": "Tales of Reincarnation in Maydare",
+   "key": null,
+   "ts": 1796945987.651284,
+   "type": "story",
+   "files": [
+    "stories/20261210-9200c3680d20.jpg"
    ]
   }
  ],
@@ -1785,7 +1828,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796945946.2187657,
+ "ig_pause_until": 1796947801.9136677,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W49",
