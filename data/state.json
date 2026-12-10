@@ -1,6 +1,5 @@
 {
  "seen": {
-  "69b59a7767af": 1794304362.975748,
   "c5fd322646b3": 1794306195.125189,
   "6f94c02ef629": 1794307107.60942,
   "a2c0de5b9e97": 1794308017.546967,
@@ -754,36 +753,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "69b59a7767af",
-   "type": "reel",
-   "headline": "Harajuku Himegoto House : Annonce d'un projet multimédia",
-   "key": [
-    "harajuku",
-    "himegoto",
-    "house",
-    "multimedia",
-    "projet"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/harajuku-himegoto-house-annonce-projet-multimedia",
-   "visual": "visuals/20261110-69b59a7767af.jpg",
-   "work": "Harajuku Himegoto House",
-   "media_id": "18007046766007498",
-   "ts": 1794304487.96516,
-   "card": "posts/20261110-69b59a7767af.jpg"
-  },
-  {
-   "id": "69b59a7767af",
-   "type": "story",
-   "headline": "Harajuku Himegoto House : Annonce d'un projet multimédia",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/harajuku-himegoto-house-annonce-projet-multimedia",
-   "visual": null,
-   "work": "Harajuku Himegoto House",
-   "media_id": "17918895684541281",
-   "ts": 1794304502.11124,
-   "card": null
-  },
   {
    "id": "c5fd322646b3",
    "type": "post",
