@@ -358,7 +358,8 @@
   "f42616b3b2d7": 1796885880.402816,
   "de05cdd0ff48": 1796885880.402817,
   "323efc89c1b9": 1796885880.402817,
-  "6028100f5faa": 1796901393.374727
+  "6028100f5faa": 1796901393.374727,
+  "0364f551bc85": 1796930443.142756
  },
  "queue": [
   {
@@ -702,6 +703,42 @@
    "type": "story",
    "files": [
     "stories/20261210-6028100f5faa.jpg"
+   ]
+  },
+  {
+   "id": "0364f551bc85",
+   "headline": "JoJo’s Bizarre Adventure prépare son 15e anniversaire",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/10/jojos-bizarre-adventure-projet-15-ans-anime-trailer",
+   "work": "",
+   "key": [
+    "15e",
+    "adventure",
+    "anniversaire",
+    "bizarre",
+    "jojo",
+    "prepare"
+   ],
+   "ts": 1796930443.668856,
+   "type": "post",
+   "files": [
+    "posts/20261210-0364f551bc85.jpg"
+   ],
+   "caption": "🎬 JOJO’S BIZARRE ADVENTURE PRÉPARE SON 15E ANNIVERSAIRE\n\nL'anime JoJo's Bizarre Adventure, adapté du manga à succès de Hirohiko Araki, fêtera son 15e anniversaire en 2027. Japan a annoncé que divers projets étaient actuellement en cours de préparation pour cette année marquante. (via Crunchyroll News)\n\n📅 Date : 19 mars 2026\n📺 Diffusion : Crunchyroll, Netflix\n\n💬 Tu vas le regarder ? 👀\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — JoJo’s Bizarre Adventure prépare son 15e anniversaire",
+   "visual": "visuals/20261210-0364f551bc85.jpg"
+  },
+  {
+   "id": "0364f551bc85",
+   "headline": "JoJo’s Bizarre Adventure prépare son 15e anniversaire",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/10/jojos-bizarre-adventure-projet-15-ans-anime-trailer",
+   "work": "",
+   "key": null,
+   "ts": 1796930443.668856,
+   "type": "story",
+   "files": [
+    "stories/20261210-0364f551bc85.jpg"
    ]
   }
  ],
