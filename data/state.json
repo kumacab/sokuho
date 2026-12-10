@@ -1,6 +1,5 @@
 {
  "seen": {
-  "20cb6e849a87": 1794308933.454413,
   "ba41487d6e54": 1794318059.703245,
   "2f0b6af0003a": 1794319882.491503,
   "73d29c1b6bf3": 1794320798.030797,
@@ -363,7 +362,8 @@
   "27eda3ee122c": 1796885880.402815,
   "f42616b3b2d7": 1796885880.402816,
   "de05cdd0ff48": 1796885880.402817,
-  "323efc89c1b9": 1796885880.402817
+  "323efc89c1b9": 1796885880.402817,
+  "6028100f5faa": 1796901393.374727
  },
  "queue": [
   {
@@ -709,40 +709,47 @@
    "files": [
     "stories/20261210-323efc89c1b9.jpg"
    ]
+  },
+  {
+   "id": "6028100f5faa",
+   "headline": "Black Clover Saison 2 Épisode 11 : Date et Heure de Sortie",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-black-clover-saison-2-episode-11-date-heure-sortie/",
+   "work": "Black Clover Saison 2 Épisode 11",
+   "key": [
+    "11",
+    "black",
+    "clover",
+    "episode",
+    "heure",
+    "images",
+    "premieres",
+    "resume"
+   ],
+   "ts": 1796901395.135907,
+   "type": "post",
+   "files": [
+    "posts/20261210-6028100f5faa.jpg"
+   ],
+   "caption": "🎬 BLACK CLOVER SAISON 2 ÉPISODE 11 : DATE ET HEURE DE SORTIE\n\nPremières images, résumé, heure de sortie précise et plus encore : cet article réunit tous les détails à connaître sur ce onzième épisode, juste avant sa sortie. En France, l’épisode 11 de l’anime Black Clover saison 2 sortira le samedi 12 décembre 2026 à 16 h sur Crunchyroll, en streaming VOSTFR. (via Animotaku)\n\n📅 Date : 12 décembre 2026\n📺 Diffusion : Crunchyroll\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : Black Clover Saison 2 Épisode 11\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Black Clover Saison 2 Épisode 11 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#BlackCloverSaison2Episode11 #anime #animefr #japanime #manga",
+   "alt": "ANIME — Black Clover Saison 2 Épisode 11 : Date et Heure de Sortie",
+   "visual": "visuals/20261210-6028100f5faa.jpg"
+  },
+  {
+   "id": "6028100f5faa",
+   "headline": "Black Clover Saison 2 Épisode 11 : Date et Heure de Sortie",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-black-clover-saison-2-episode-11-date-heure-sortie/",
+   "work": "Black Clover Saison 2 Épisode 11",
+   "key": null,
+   "ts": 1796901395.135907,
+   "type": "story",
+   "files": [
+    "stories/20261210-6028100f5faa.jpg"
+   ]
   }
  ],
  "posted": [
-  {
-   "id": "20cb6e849a87",
-   "type": "reel",
-   "headline": "Le film ghost – end of night dévoile son Trailer Principal et un…",
-   "key": [
-    "devoile",
-    "end",
-    "ghost",
-    "night",
-    "principal",
-    "visuel"
-   ],
-   "link": "https://animotaku.fr/actualite/film-ghost-end-of-night-premier-trailer/",
-   "visual": "visuals/20261110-20cb6e849a87.jpg",
-   "work": "film ghost",
-   "media_id": "18135837865667724",
-   "ts": 1794309092.196797,
-   "card": "posts/20261110-20cb6e849a87.jpg"
-  },
-  {
-   "id": "20cb6e849a87",
-   "type": "story",
-   "headline": "Le film ghost – end of night dévoile son Trailer Principal et un…",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/film-ghost-end-of-night-premier-trailer/",
-   "visual": null,
-   "work": "film ghost",
-   "media_id": "18131454844794232",
-   "ts": 1794309105.959909,
-   "card": null
-  },
   {
    "id": "73d29c1b6bf3",
    "type": "post",
@@ -1913,7 +1920,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796901367.5261688,
+ "ig_pause_until": 1796903210.1105125,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W49",
