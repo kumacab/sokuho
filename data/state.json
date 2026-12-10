@@ -1,6 +1,5 @@
 {
  "seen": {
-  "fef440d479d5": 1794301621.795023,
   "69b59a7767af": 1794304362.975748,
   "c5fd322646b3": 1794306195.125189,
   "6f94c02ef629": 1794307107.60942,
@@ -755,40 +754,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "fef440d479d5",
-   "type": "post",
-   "headline": "AiNA THE END et ONE PIECE collaborent sur un clip musical de l'arc Erbaf",
-   "key": [
-    "aina",
-    "arc",
-    "clip",
-    "collaborent",
-    "end",
-    "erbaf",
-    "musical",
-    "one",
-    "piece"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/one-piece-arc-erbaf-opening-video-collab-aina-the-end",
-   "visual": "visuals/20261110-fef440d479d5.jpg",
-   "work": "",
-   "media_id": "17893734870621672",
-   "ts": 1794301668.03177,
-   "card": "posts/20261110-fef440d479d5.jpg"
-  },
-  {
-   "id": "fef440d479d5",
-   "type": "story",
-   "headline": "AiNA THE END et ONE PIECE collaborent sur un clip musical de l'arc Erbaf",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/one-piece-arc-erbaf-opening-video-collab-aina-the-end",
-   "visual": null,
-   "work": "",
-   "media_id": "18153808597557351",
-   "ts": 1794301680.561326,
-   "card": null
-  },
   {
    "id": "69b59a7767af",
    "type": "reel",
@@ -2116,7 +2081,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796894069.4359329,
+ "ig_pause_until": 1796895890.540303,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W49",
