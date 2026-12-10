@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c5fd322646b3": 1794306195.125189,
   "6f94c02ef629": 1794307107.60942,
   "a2c0de5b9e97": 1794308017.546967,
   "20cb6e849a87": 1794308933.454413,
@@ -753,40 +752,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "c5fd322646b3",
-   "type": "post",
-   "headline": "STEEL BALL RUN JoJo's Bizarre Adventure publie une vidéo spéciale sur…",
-   "key": [
-    "adventure",
-    "ball",
-    "bizarre",
-    "jojo",
-    "publie",
-    "run",
-    "speciale",
-    "stands",
-    "steel"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/steel-ball-run-jojos-bizarre-adventure-video-speciale-stands",
-   "visual": "visuals/20261110-c5fd322646b3.jpg",
-   "work": "",
-   "media_id": "18134331814752921",
-   "ts": 1794306268.82934,
-   "card": "posts/20261110-c5fd322646b3.jpg"
-  },
-  {
-   "id": "c5fd322646b3",
-   "type": "story",
-   "headline": "STEEL BALL RUN JoJo's Bizarre Adventure publie une vidéo spéciale sur…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/steel-ball-run-jojos-bizarre-adventure-video-speciale-stands",
-   "visual": null,
-   "work": "",
-   "media_id": "18113739182237243",
-   "ts": 1794306283.378906,
-   "card": null
-  },
   {
    "id": "6f94c02ef629",
    "type": "reel",
