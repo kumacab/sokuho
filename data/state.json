@@ -1,6 +1,5 @@
 {
  "seen": {
-  "43ad2dff30eb": 1794322630.529528,
   "c972b4118fac": 1794331767.126068,
   "866a31640ebf": 1794388369.772502,
   "8ba878938973": 1794392023.455677,
@@ -747,37 +746,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "43ad2dff30eb",
-   "type": "post",
-   "headline": "My Hero Ultra Rumble arrive sur mobile",
-   "key": [
-    "arrive",
-    "hero",
-    "mobile",
-    "my",
-    "rumble",
-    "ultra"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/my-hero-ultra-rumble-version-mobile-trailer",
-   "visual": "visuals/20261110-43ad2dff30eb.jpg",
-   "work": "",
-   "media_id": "18650905615002259",
-   "ts": 1794322716.96676,
-   "card": "posts/20261110-43ad2dff30eb.jpg"
-  },
-  {
-   "id": "43ad2dff30eb",
-   "type": "story",
-   "headline": "My Hero Ultra Rumble arrive sur mobile",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/my-hero-ultra-rumble-version-mobile-trailer",
-   "visual": null,
-   "work": "",
-   "media_id": "18121417391601862",
-   "ts": 1794322731.046964,
-   "card": null
-  },
   {
    "id": "c972b4118fac",
    "type": "post",
