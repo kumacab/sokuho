@@ -358,7 +358,17 @@
   "fb420cc3d2db": 1796811944.041545,
   "ec5fc155d035": 1796841167.317386,
   "fff3d6f5fa0b": 1796856706.270979,
-  "395c31607c96": 1796856706.54973
+  "395c31607c96": 1796856706.54973,
+  "20e6f43a546a": 1796885880.402809,
+  "6f49f01474c1": 1796885880.402811,
+  "1f356d6877d9": 1796885880.402812,
+  "7702dc0b428e": 1796885880.402813,
+  "be25b7dd25e0": 1796885880.402814,
+  "171730198eb0": 1796885880.402815,
+  "27eda3ee122c": 1796885880.402815,
+  "f42616b3b2d7": 1796885880.402816,
+  "de05cdd0ff48": 1796885880.402817,
+  "323efc89c1b9": 1796885880.402817
  },
  "queue": [
   {
@@ -702,6 +712,45 @@
    "type": "story",
    "files": [
     "stories/20261209-395c31607c96.jpg"
+   ]
+  },
+  {
+   "id": "323efc89c1b9",
+   "headline": "L’anime Tsumiki Ogami’s Not-So-Ordinary Life annoncé pour 2027 au…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-tsumiki-ogamis-not-so-ordinary-life-annonce-2027/",
+   "work": "",
+   "key": [
+    "2027",
+    "life",
+    "not",
+    "ogami",
+    "ordinary",
+    "pictures",
+    "so",
+    "studio",
+    "tsumiki"
+   ],
+   "ts": 1796885882.652205,
+   "type": "post",
+   "files": [
+    "posts/20261210-323efc89c1b9.jpg"
+   ],
+   "caption": "🎬 L’ANIME TSUMIKI OGAMI’S NOT-SO-ORDINARY LIFE ANNONCÉ POUR 2027 AU…\n\nCe jeudi 10 décembre 2026, la société de production Aniplex a annoncé une adaptation en anime du manga Tsumiki Ogami’s Not-So-Ordinary Life (Ogami Tsumiki to Kinichijou) de Miyu Morishita. Prévue pour 2027 au Japon, la série sera produite par le studio d’animation A-1 Pictures. (via Animotaku)\n\n📅 Date : Hiver 2027\n🎬 Studio : A-1 Pictures Facebook\n\n💬 Note ta hype sur 10 👇\n\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — L’anime Tsumiki Ogami’s Not-So-Ordinary Life annoncé pour 2027 au…",
+   "visual": "visuals/20261210-323efc89c1b9.jpg"
+  },
+  {
+   "id": "323efc89c1b9",
+   "headline": "L’anime Tsumiki Ogami’s Not-So-Ordinary Life annoncé pour 2027 au…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-tsumiki-ogamis-not-so-ordinary-life-annonce-2027/",
+   "work": "",
+   "key": null,
+   "ts": 1796885882.652205,
+   "type": "story",
+   "files": [
+    "stories/20261210-323efc89c1b9.jpg"
    ]
   }
  ],
