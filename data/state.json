@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a2c0de5b9e97": 1794308017.546967,
   "20cb6e849a87": 1794308933.454413,
   "ba41487d6e54": 1794318059.703245,
   "2f0b6af0003a": 1794319882.491503,
@@ -673,44 +672,6 @@
    ]
   },
   {
-   "id": "395c31607c96",
-   "headline": "The Fledgling Demon Lord's Starter Shop : Date de diffusion et…",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/9/the-fledgling-demon-lords-starter-shop-date-diffusion-trailer-generiques-casting",
-   "work": "The Fledgling Demon Lord's Starter Shop",
-   "key": [
-    "dans",
-    "demon",
-    "diffusion",
-    "fledgling",
-    "generiques",
-    "lord",
-    "shop",
-    "starter"
-   ],
-   "ts": 1796856707.021426,
-   "type": "post",
-   "files": [
-    "posts/20261209-395c31607c96.jpg"
-   ],
-   "caption": "🎬 THE FLEDGLING DEMON LORD'S STARTER SHOP : DATE DE DIFFUSION ET…\n\nUne nouvelle bande-annonce de l'anime The Fledgling Demon Lord's Starter Shop a été dévoilée, annonçant une diffusion à la télévision japonaise à partir du 4 janvier 2027, ainsi que les génériques de la série et le nom d'un nouveau membre du casting vocal. (via Crunchyroll News)\n\n📅 Date : 4 janvier 2027\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : The Fledgling Demon Lord's Starter Shop\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de The Fledgling Demon Lord's Starter Shop et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — The Fledgling Demon Lord's Starter Shop : Date de diffusion et…",
-   "visual": "visuals/20261209-395c31607c96.jpg"
-  },
-  {
-   "id": "395c31607c96",
-   "headline": "The Fledgling Demon Lord's Starter Shop : Date de diffusion et…",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/9/the-fledgling-demon-lords-starter-shop-date-diffusion-trailer-generiques-casting",
-   "work": "The Fledgling Demon Lord's Starter Shop",
-   "key": null,
-   "ts": 1796856707.021426,
-   "type": "story",
-   "files": [
-    "stories/20261209-395c31607c96.jpg"
-   ]
-  },
-  {
    "id": "323efc89c1b9",
    "headline": "L’anime Tsumiki Ogami’s Not-So-Ordinary Life annoncé pour 2027 au…",
    "category": "ANIME",
@@ -751,68 +712,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "6f94c02ef629",
-   "type": "reel",
-   "headline": "L’anime My Death Flags Show No Sign of Ending annoncé pour 2027",
-   "key": [
-    "2027",
-    "death",
-    "ending",
-    "flags",
-    "my",
-    "no",
-    "show",
-    "sign"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-my-death-flags-show-no-sign-of-ending-annonce-2027/",
-   "visual": "visuals/20261110-6f94c02ef629.jpg",
-   "work": "",
-   "media_id": "18142188877722281",
-   "ts": 1794308139.701667,
-   "card": "posts/20261110-6f94c02ef629.jpg"
-  },
-  {
-   "id": "a2c0de5b9e97",
-   "type": "reel",
-   "headline": "Fool Night : Un nouveau Trailer sur Toshiro Kamiya",
-   "key": [
-    "fool",
-    "kamiya",
-    "night",
-    "toshiro"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/fool-night-trailer-personnage-toshiro-kamiya",
-   "visual": "visuals/20261110-a2c0de5b9e97.jpg",
-   "work": "Fool Night",
-   "media_id": "18139643485648490",
-   "ts": 1794308210.63783,
-   "card": "posts/20261110-a2c0de5b9e97.jpg"
-  },
-  {
-   "id": "6f94c02ef629",
-   "type": "story",
-   "headline": "L’anime My Death Flags Show No Sign of Ending annoncé pour 2027",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-my-death-flags-show-no-sign-of-ending-annonce-2027/",
-   "visual": null,
-   "work": "",
-   "media_id": "18138769054630423",
-   "ts": 1794308224.73396,
-   "card": null
-  },
-  {
-   "id": "a2c0de5b9e97",
-   "type": "story",
-   "headline": "Fool Night : Un nouveau Trailer sur Toshiro Kamiya",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/10/fool-night-trailer-personnage-toshiro-kamiya",
-   "visual": null,
-   "work": "Fool Night",
-   "media_id": "18350333485252146",
-   "ts": 1794308239.165519,
-   "card": null
-  },
   {
    "id": "20cb6e849a87",
    "type": "reel",
