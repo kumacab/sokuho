@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2412313db3d5": 1794398412.58737,
   "2dd8ae03f316": 1794399331.615163,
   "5e194541a9be": 1794416678.273087,
   "8fdfd3b3d273": 1794417595.388789,
@@ -367,7 +366,11 @@
   "db7ae5a0a70e": 1796975158.573059,
   "329b49a0f933": 1796975158.57306,
   "cba138f6ad07": 1796975158.573061,
-  "0e0ccfe4dfe6": 1796975158.573062
+  "0e0ccfe4dfe6": 1796975158.573062,
+  "154d56151eb0": 1796990661.269777,
+  "709c4562dbd5": 1796990661.26978,
+  "933616e00048": 1796990661.269782,
+  "608772076de6": 1796990661.269783
  },
  "queue": [
   {
@@ -704,6 +707,44 @@
    "type": "story",
    "files": [
     "stories/20261211-0e0ccfe4dfe6.jpg"
+   ]
+  },
+  {
+   "id": "608772076de6",
+   "headline": "Crunchyroll Game Vault s'étend sur l'Epic Games Store en 2027",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/announcements/2026/12/11/crunchyroll-game-vault-epic-games-store-pc-denshattack-vivarium",
+   "work": "",
+   "key": [
+    "2027",
+    "crunchyroll",
+    "epic",
+    "etend",
+    "game",
+    "games",
+    "store",
+    "vault"
+   ],
+   "ts": 1796990661.917903,
+   "type": "post",
+   "files": [
+    "posts/20261211-608772076de6.jpg"
+   ],
+   "caption": "🎬 CRUNCHYROLL GAME VAULT S'ÉTEND SUR L'EPIC GAMES STORE EN 2027\n\nLors de la cérémonie The Game Awards qui s'est déroulée hier soir, Crunchyroll et Epic Games ont annoncé un nouveau partenariat visant à rapprocher davantage les univers du jeu vidéo et de l'anime. (via Crunchyroll News)\n\n📺 Diffusion : Crunchyroll\n\n💬 Hype ou pas hype ? 🔥\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Crunchyroll Game Vault s'étend sur l'Epic Games Store en 2027",
+   "visual": "visuals/20261211-608772076de6.jpg"
+  },
+  {
+   "id": "608772076de6",
+   "headline": "Crunchyroll Game Vault s'étend sur l'Epic Games Store en 2027",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/announcements/2026/12/11/crunchyroll-game-vault-epic-games-store-pc-denshattack-vivarium",
+   "work": "",
+   "key": null,
+   "ts": 1796990661.917903,
+   "type": "story",
+   "files": [
+    "stories/20261211-608772076de6.jpg"
    ]
   }
  ],
