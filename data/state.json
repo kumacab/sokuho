@@ -1,6 +1,5 @@
 {
  "seen": {
-  "46f923107ce6": 1794397501.068118,
   "2412313db3d5": 1794398412.58737,
   "2dd8ae03f316": 1794399331.615163,
   "5e194541a9be": 1794416678.273087,
@@ -677,45 +676,6 @@
    ]
   },
   {
-   "id": "9200c3680d20",
-   "headline": "Tales of Reincarnation in Maydare: This World's Worst Witch sera adapté…",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/10/tales-of-reincarnation-in-maydare-this-worlds-worst-witch-annonce-adaptation",
-   "work": "Tales of Reincarnation in Maydare",
-   "key": [
-    "in",
-    "maydare",
-    "reincarnation",
-    "sera",
-    "tales",
-    "this",
-    "witch",
-    "world",
-    "worst"
-   ],
-   "ts": 1796945987.651284,
-   "type": "post",
-   "files": [
-    "posts/20261210-9200c3680d20.jpg"
-   ],
-   "caption": "🎬 TALES OF REINCARNATION IN MAYDARE: THIS WORLD'S WORST WITCH SERA ADAPTÉ…\n\nLa collection Fujimi L Bunko de Kadokawa a révélé sur son compte X qu’une adaptation animée des light novels Tales of Reincarnation in Maydare: This World’s Worst Witch de Midori Yuma était en cours de développement. Aucun autre détail, tel que l’équipe de production, le casting vocal ou la date de sortie, n’a encore été confirmé pour le moment. (via Crunchyroll News)\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : Tales of Reincarnation in Maydare\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Tales of Reincarnation in Maydare et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — Tales of Reincarnation in Maydare: This World's Worst Witch sera adapté…",
-   "visual": "visuals/20261210-9200c3680d20.jpg"
-  },
-  {
-   "id": "9200c3680d20",
-   "headline": "Tales of Reincarnation in Maydare: This World's Worst Witch sera adapté…",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/10/tales-of-reincarnation-in-maydare-this-worlds-worst-witch-annonce-adaptation",
-   "work": "Tales of Reincarnation in Maydare",
-   "key": null,
-   "ts": 1796945987.651284,
-   "type": "story",
-   "files": [
-    "stories/20261210-9200c3680d20.jpg"
-   ]
-  },
-  {
    "id": "0e0ccfe4dfe6",
    "headline": "The Fable Saison 2 : toutes les nouvelles infos",
    "category": "ANIME",
@@ -748,32 +708,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "46f923107ce6",
-   "type": "reel",
-   "headline": "Mashle Saison 3 : nouveau trailer",
-   "key": [
-    "mashle"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-mashle-saison-3-en-trailer/",
-   "visual": "visuals/20261111-46f923107ce6.jpg",
-   "work": "Mashle Saison 3",
-   "media_id": "17885360277529811",
-   "ts": 1794397630.905925,
-   "card": "posts/20261111-46f923107ce6.jpg"
-  },
-  {
-   "id": "46f923107ce6",
-   "type": "story",
-   "headline": "Mashle Saison 3 : nouveau trailer",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-mashle-saison-3-en-trailer/",
-   "visual": null,
-   "work": "Mashle Saison 3",
-   "media_id": "17950446114356916",
-   "ts": 1794397644.906626,
-   "card": null
-  },
   {
    "id": "5e194541a9be",
    "type": "post",
@@ -1734,7 +1668,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796989725.4876015,
+ "ig_pause_until": 1796991547.126384,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W49",
