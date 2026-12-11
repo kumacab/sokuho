@@ -1,6 +1,5 @@
 {
  "seen": {
-  "5e194541a9be": 1794416678.273087,
   "8fdfd3b3d273": 1794417595.388789,
   "c62693e13d12": 1794419418.123403,
   "02d416baeff0": 1794469853.921237,
@@ -745,56 +744,29 @@
    "files": [
     "stories/20261211-608772076de6.jpg"
    ]
+  },
+  {
+   "id": "car-movies-2026-W50",
+   "type": "carousel",
+   "headline": "🎬 LES PROCHAINS FILMS D'ANIMATION À NE PAS RATER !",
+   "key": null,
+   "ts": 1797008906.460054,
+   "caption": "🎬 LES PROCHAINS FILMS D'ANIMATION À NE PAS RATER !\n\nLes films d'animation japonais les plus attendus, avec leur date de sortie au Japon. Les sorties françaises sont annoncées plus tard : on vous tient au courant.\n\n📌 Enregistre le post\n💬 Tu vas voir lequel au cinéma ?\n\nDonnées : AniList · Visuels © leurs ayants droit\n\n#filmanime #animefr #anime #cinema #manga",
+   "files": [
+    "carousels/20261211-2026-W50-movies-0.jpg",
+    "carousels/20261211-2026-W50-movies-1.jpg",
+    "carousels/20261211-2026-W50-movies-2.jpg",
+    "carousels/20261211-2026-W50-movies-3.jpg",
+    "carousels/20261211-2026-W50-movies-4.jpg",
+    "carousels/20261211-2026-W50-movies-5.jpg",
+    "carousels/20261211-2026-W50-movies-6.jpg",
+    "carousels/20261211-2026-W50-movies-7.jpg",
+    "carousels/20261211-2026-W50-movies-8.jpg",
+    "carousels/20261211-2026-W50-movies-9.jpg"
+   ]
   }
  ],
  "posted": [
-  {
-   "id": "5e194541a9be",
-   "type": "post",
-   "headline": "Medaka Kuroiwa is Impervious to My Charms Saison 2 sera disponible sur…",
-   "key": [
-    "charms",
-    "crunchyroll",
-    "disponible",
-    "impervious",
-    "is",
-    "kuroiwa",
-    "medaka",
-    "my",
-    "sera",
-    "to"
-   ],
-   "link": "https://crunchyroll.com/fr/news/announcements/2026/11/11/medaka-kuroiwa-is-impervious-to-my-charms-saison-2-streaming-crunchyroll",
-   "visual": "visuals/20261111-5e194541a9be.jpg",
-   "work": "",
-   "media_id": "18128060707903212",
-   "ts": 1794416738.237826,
-   "card": "posts/20261111-5e194541a9be.jpg"
-  },
-  {
-   "id": "car-upcoming-2026-W46",
-   "type": "carousel",
-   "headline": "🔥 ON VA PAS S'ENNUYER CET HIVER 2027 !",
-   "key": null,
-   "link": null,
-   "visual": null,
-   "work": null,
-   "media_id": "17961323559014817",
-   "ts": 1794416836.499265,
-   "card": null
-  },
-  {
-   "id": "5e194541a9be",
-   "type": "story",
-   "headline": "Medaka Kuroiwa is Impervious to My Charms Saison 2 sera disponible sur…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/announcements/2026/11/11/medaka-kuroiwa-is-impervious-to-my-charms-saison-2-streaming-crunchyroll",
-   "visual": null,
-   "work": "",
-   "media_id": "17901237405610771",
-   "ts": 1794416849.759357,
-   "card": null
-  },
   {
    "id": "8fdfd3b3d273",
    "type": "post",
@@ -1711,7 +1683,7 @@
  "ig_pause_until": 1797009795.036662,
  "carousels_done": {
   "upcoming": "2026-W50",
-  "movies": "2026-W49",
+  "movies": "2026-W50",
   "countdown": "2026-W49",
   "week": "2026-W50"
  },
