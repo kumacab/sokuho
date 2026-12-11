@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8ba878938973": 1794392023.455677,
   "0dec2e635c40": 1794394760.079481,
   "b6d9ad3fe8eb": 1794396584.083494,
   "46f923107ce6": 1794397501.068118,
@@ -751,39 +750,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "8ba878938973",
-   "type": "reel",
-   "headline": "L’anime Nanatsu-ya : Shinobu and Her Jewelry Box, annoncé pour 2027",
-   "key": [
-    "2027",
-    "and",
-    "box",
-    "her",
-    "jewelry",
-    "nanatsu",
-    "shinobu",
-    "ya"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-nanatsu-ya-shinobu-and-her-jewelry-box-annonce-2027/",
-   "visual": "visuals/20261111-8ba878938973.jpg",
-   "work": "Nanatsu-ya",
-   "media_id": "18114665036140916",
-   "ts": 1794392140.388088,
-   "card": "posts/20261111-8ba878938973.jpg"
-  },
-  {
-   "id": "8ba878938973",
-   "type": "story",
-   "headline": "L’anime Nanatsu-ya : Shinobu and Her Jewelry Box, annoncé pour 2027",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-nanatsu-ya-shinobu-and-her-jewelry-box-annonce-2027/",
-   "visual": null,
-   "work": "Nanatsu-ya",
-   "media_id": "18030961007860187",
-   "ts": 1794392153.950344,
-   "card": null
-  },
   {
    "id": "b6d9ad3fe8eb",
    "type": "reel",
@@ -1799,7 +1765,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796984254.5715585,
+ "ig_pause_until": 1796986077.778659,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W49",
