@@ -366,7 +366,8 @@
   "154d56151eb0": 1796990661.269777,
   "709c4562dbd5": 1796990661.26978,
   "933616e00048": 1796990661.269782,
-  "608772076de6": 1796990661.269783
+  "608772076de6": 1796990661.269783,
+  "f8aa10f81108": 1797019855.153388
  },
  "queue": [
   {
@@ -730,6 +731,39 @@
     "carousels/20261211-2026-W50-movies-7.jpg",
     "carousels/20261211-2026-W50-movies-8.jpg",
     "carousels/20261211-2026-W50-movies-9.jpg"
+   ]
+  },
+  {
+   "id": "f8aa10f81108",
+   "headline": "Resident Evil Fragments : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-resident-evil-fragments/",
+   "work": "Resident Evil Fragments",
+   "key": [
+    "evil",
+    "fragments",
+    "resident"
+   ],
+   "ts": 1797019857.144264,
+   "type": "post",
+   "files": [
+    "posts/20261211-f8aa10f81108.jpg"
+   ],
+   "caption": "🎬 RESIDENT EVIL FRAGMENTS : TOUTES LES NOUVELLES INFOS\n\nLa série animée Resident Evil Fragments est prévue pour 2027. Les trois premiers épisodes (épisodes 0, 1 et 2) seront accessibles en avant-première dès le 19 mars 2027 via le jeu Resident Evil Requiem avec son premier DLC Echoes of Spencer (et le Kit Anniversary), tandis que le calendrier de diffusion global des neuf épisodes sera précisé prochainement. (via Adala News)\n\n📅 Date : 19 mars 2027\n🎬 Studio : MAPPA\n🔢 Épisodes : 9\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : Resident Evil Fragments\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Resident Evil Fragments et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#ResidentEvilFragments #anime #animefr #japanime #manga",
+   "alt": "ANIME — Resident Evil Fragments : toutes les nouvelles infos",
+   "visual": "visuals/20261211-f8aa10f81108.jpg"
+  },
+  {
+   "id": "f8aa10f81108",
+   "headline": "Resident Evil Fragments : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-resident-evil-fragments/",
+   "work": "Resident Evil Fragments",
+   "key": null,
+   "ts": 1797019857.144264,
+   "type": "story",
+   "files": [
+    "stories/20261211-f8aa10f81108.jpg"
    ]
   }
  ],
