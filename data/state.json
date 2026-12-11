@@ -363,7 +363,16 @@
   "61abbc94d23d": 1796945987.114905,
   "31439edeecfa": 1796945987.114907,
   "937bd02ce955": 1796945987.11491,
-  "9200c3680d20": 1796945987.114911
+  "9200c3680d20": 1796945987.114911,
+  "bbac1177b0ee": 1796975158.573048,
+  "cc258ecd3d38": 1796975158.573051,
+  "ef2ea703b423": 1796975158.573053,
+  "647bfa57b64b": 1796975158.573055,
+  "4c77a3590cf2": 1796975158.573057,
+  "db7ae5a0a70e": 1796975158.573059,
+  "329b49a0f933": 1796975158.57306,
+  "cba138f6ad07": 1796975158.573061,
+  "0e0ccfe4dfe6": 1796975158.573062
  },
  "queue": [
   {
@@ -708,6 +717,37 @@
    "type": "story",
    "files": [
     "stories/20261210-9200c3680d20.jpg"
+   ]
+  },
+  {
+   "id": "0e0ccfe4dfe6",
+   "headline": "The Fable Saison 2 : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-the-fable-saison-2/",
+   "work": "The Fable Saison 2",
+   "key": [
+    "fable"
+   ],
+   "ts": 1796975161.353349,
+   "type": "post",
+   "files": [
+    "posts/20261211-0e0ccfe4dfe6.jpg"
+   ],
+   "caption": "🎬 THE FABLE SAISON 2 : TOUTES LES NOUVELLES INFOS\n\nLa série animée The Fable Saison 2 débute le 10 Janvier 2027 en streaming sur Disney+. The Fable plonge dans l’univers sombre et impitoyable du crime organisé au Japon à travers le regard de son protagoniste, un assassin redouté connu sous le nom de Fable. (via Adala News)\n\n📅 Date : 10 Janvier 2027\n🎬 Studio : Tezuka Productions\n🎥 Réalisation : Ryousuke Takahashi\n📺 Diffusion : Disney+\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : The Fable Saison 2\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de The Fable Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#TheFableSaison2 #anime #animefr #japanime #manga",
+   "alt": "ANIME — The Fable Saison 2 : toutes les nouvelles infos",
+   "visual": "visuals/20261211-0e0ccfe4dfe6.jpg"
+  },
+  {
+   "id": "0e0ccfe4dfe6",
+   "headline": "The Fable Saison 2 : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-the-fable-saison-2/",
+   "work": "The Fable Saison 2",
+   "key": null,
+   "ts": 1796975161.353349,
+   "type": "story",
+   "files": [
+    "stories/20261211-0e0ccfe4dfe6.jpg"
    ]
   }
  ],
@@ -1792,7 +1832,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796975133.1166162,
+ "ig_pause_until": 1796976975.3479488,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W49",
