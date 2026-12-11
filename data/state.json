@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8fdfd3b3d273": 1794417595.388789,
   "c62693e13d12": 1794419418.123403,
   "02d416baeff0": 1794469853.921237,
   "945bd18260d6": 1794471677.931029,
@@ -767,33 +766,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "8fdfd3b3d273",
-   "type": "post",
-   "headline": "L’Oxalis et l’Or adapté en anime",
-   "key": [
-    "or",
-    "oxalis"
-   ],
-   "link": "https://adala-news.fr/2026/11/le-manga-loxalis-et-lor-adapte-en-anime/",
-   "visual": "visuals/20261111-8fdfd3b3d273.jpg",
-   "work": "L'Oxalis et l'Or",
-   "media_id": "18027291329925956",
-   "ts": 1794417646.846747,
-   "card": "posts/20261111-8fdfd3b3d273.jpg"
-  },
-  {
-   "id": "8fdfd3b3d273",
-   "type": "story",
-   "headline": "L’Oxalis et l’Or adapté en anime",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/le-manga-loxalis-et-lor-adapte-en-anime/",
-   "visual": null,
-   "work": "L'Oxalis et l'Or",
-   "media_id": "17915247357487284",
-   "ts": 1794417660.562167,
-   "card": null
-  },
   {
    "id": "c62693e13d12",
    "type": "post",
@@ -1680,7 +1652,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797009795.036662,
+ "ig_pause_until": 1797011617.2811584,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
