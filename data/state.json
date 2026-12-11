@@ -1,6 +1,5 @@
 {
  "seen": {
-  "866a31640ebf": 1794388369.772502,
   "8ba878938973": 1794392023.455677,
   "0dec2e635c40": 1794394760.079481,
   "b6d9ad3fe8eb": 1794396584.083494,
@@ -752,38 +751,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "866a31640ebf",
-   "type": "reel",
-   "headline": "L’anime Berserk of Gluttony Saison 2 sortira en avril 2027 sur…",
-   "key": [
-    "2027",
-    "avril",
-    "berserk",
-    "crunchyroll",
-    "gluttony",
-    "sortira",
-    "visuel"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-berserk-of-gluttony-saison-2-avril-2027-crunchyroll/",
-   "visual": "visuals/20261111-866a31640ebf.jpg",
-   "work": "anime Berserk of Gluttony Saison 2",
-   "media_id": "18100182098423211",
-   "ts": 1794388483.794801,
-   "card": "posts/20261111-866a31640ebf.jpg"
-  },
-  {
-   "id": "866a31640ebf",
-   "type": "story",
-   "headline": "L’anime Berserk of Gluttony Saison 2 sortira en avril 2027 sur…",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-berserk-of-gluttony-saison-2-avril-2027-crunchyroll/",
-   "visual": null,
-   "work": "anime Berserk of Gluttony Saison 2",
-   "media_id": "18096471374676785",
-   "ts": 1794388497.472192,
-   "card": null
-  },
   {
    "id": "8ba878938973",
    "type": "reel",
@@ -1832,7 +1799,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1796980607.976339,
+ "ig_pause_until": 1796982434.0724936,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W49",
