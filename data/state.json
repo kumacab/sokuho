@@ -1,6 +1,5 @@
 {
  "seen": {
-  "7086c9533aef": 1794473499.522008,
   "e8260f35f555": 1794475328.524949,
   "2bf974fef8bc": 1794479890.464631,
   "18783617a50d": 1794482627.318791,
@@ -382,7 +381,8 @@
   "7c8dcd57fa68": 1797055419.476351,
   "0e21807d191c": 1797055419.476351,
   "a6289dd7ad78": 1797055419.476351,
-  "2229a16bd029": 1797055419.476352
+  "2229a16bd029": 1797055419.476352,
+  "60a09ea8d62f": 1797066380.228025
  },
  "queue": [
   {
@@ -708,6 +708,39 @@
     "carousels/20261211-2026-W50-movies-7.jpg",
     "carousels/20261211-2026-W50-movies-8.jpg",
     "carousels/20261211-2026-W50-movies-9.jpg"
+   ]
+  },
+  {
+   "id": "60a09ea8d62f",
+   "headline": "YAIBA: Samurai Legend Saison 2 : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-yaiba-samurai-legend-saison-2/",
+   "work": "Toutes les infos sur l’anime YAIBA",
+   "key": [
+    "legend",
+    "samurai",
+    "yaiba"
+   ],
+   "ts": 1797066382.102542,
+   "type": "post",
+   "files": [
+    "posts/20261212-60a09ea8d62f.jpg"
+   ],
+   "caption": "🎬 YAIBA: SAMURAI LEGEND SAISON 2 : TOUTES LES NOUVELLES INFOS\n\nLa série animée YAIBA: Samurai Legend Saison 2 débute le 9 janvier 2027 en streaming sur ADN. Attirée par l’aura de l’ Orbe du Dragon désormais détenu par Yaiba en tant que second Ryujin, la redoutable princesse lunaire Kaguya sort d’un sommeil millénaire. (via Adala News)\n\n📅 Date : 9 janvier 2027\n🎥 Réalisation : Takahiro Hasui\n📺 Diffusion : ADN\n🔢 Épisodes : 24\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : Toutes les infos sur l’anime YAIBA\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Toutes les infos sur l’anime YAIBA et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#ToutesLesInfosSurLanimeYAIBA #anime #animefr #japanime #manga",
+   "alt": "ANIME — YAIBA: Samurai Legend Saison 2 : toutes les nouvelles infos",
+   "visual": "visuals/20261212-60a09ea8d62f.jpg"
+  },
+  {
+   "id": "60a09ea8d62f",
+   "headline": "YAIBA: Samurai Legend Saison 2 : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-yaiba-samurai-legend-saison-2/",
+   "work": "Toutes les infos sur l’anime YAIBA",
+   "key": null,
+   "ts": 1797066382.102542,
+   "type": "story",
+   "files": [
+    "stories/20261212-60a09ea8d62f.jpg"
    ]
   }
  ],
@@ -1507,7 +1540,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797066365.493715,
+ "ig_pause_until": 1797068194.831646,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
