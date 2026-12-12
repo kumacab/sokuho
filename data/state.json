@@ -1,7 +1,5 @@
 {
  "seen": {
-  "18783617a50d": 1794482627.318791,
-  "9e755d4fd325": 1794482628.38515,
   "7020864e09ac": 1794489016.331475,
   "c84ce0a8cf5b": 1794490843.785655,
   "073d293e3865": 1794491752.259358,
@@ -797,70 +795,6 @@
  ],
  "posted": [
   {
-   "id": "18783617a50d",
-   "type": "post",
-   "headline": "Le Remake d'Ocarina of Time devient le jeu le plus rapidement vendu sur…",
-   "key": [
-    "devient",
-    "jeu",
-    "ocarina",
-    "plus",
-    "rapidement",
-    "remake",
-    "switch",
-    "time",
-    "vendu"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/the-legend-of-zelda-ocarina-of-time-remake-ventes-jeu-switch-2",
-   "visual": "visuals/20261112-18783617a50d.jpg",
-   "work": "",
-   "media_id": "18156027631551107",
-   "ts": 1794482678.439087,
-   "card": "posts/20261112-18783617a50d.jpg"
-  },
-  {
-   "id": "9e755d4fd325",
-   "type": "post",
-   "headline": "Nabe ni Tama wo Ukenagara adapté en anime · teaser vidéo",
-   "key": [
-    "nabe",
-    "ni",
-    "tama",
-    "ukenagara",
-    "wo"
-   ],
-   "link": "https://adala-news.fr/2026/11/le-manga-nabe-ni-tama-wo-ukenagara-adapte-en-anime-teaser-video/",
-   "visual": "visuals/20261112-9e755d4fd325.jpg",
-   "work": "Nabe ni Tama wo Ukenagara",
-   "media_id": "18358308610168409",
-   "ts": 1794482692.353921,
-   "card": "posts/20261112-9e755d4fd325.jpg"
-  },
-  {
-   "id": "18783617a50d",
-   "type": "story",
-   "headline": "Le Remake d'Ocarina of Time devient le jeu le plus rapidement vendu sur…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/the-legend-of-zelda-ocarina-of-time-remake-ventes-jeu-switch-2",
-   "visual": null,
-   "work": "",
-   "media_id": "18201305164387108",
-   "ts": 1794482705.794325,
-   "card": null
-  },
-  {
-   "id": "9e755d4fd325",
-   "type": "story",
-   "headline": "Nabe ni Tama wo Ukenagara adapté en anime · teaser vidéo",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/le-manga-nabe-ni-tama-wo-ukenagara-adapte-en-anime-teaser-video/",
-   "visual": null,
-   "work": "Nabe ni Tama wo Ukenagara",
-   "media_id": "18075613736764539",
-   "ts": 1794482719.266643,
-   "card": null
-  },
-  {
    "id": "7020864e09ac",
    "type": "post",
    "headline": "Aoharu Once More sera adapté en light anime en janvier 2027",
@@ -1527,7 +1461,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797075483.1011124,
+ "ig_pause_until": 1797077297.020088,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
