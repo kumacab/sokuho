@@ -1,6 +1,5 @@
 {
  "seen": {
-  "fd13bee6a835": 1794492663.556626,
   "e880c6d6a399": 1794549733.469636,
   "de26c132df7c": 1794549733.469637,
   "f147b3e2a6c9": 1794549750.087458,
@@ -791,40 +790,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "fd13bee6a835",
-   "type": "post",
-   "headline": "Dragon Ball DAIMA : pourquoi la VF diffusée sur Gulli fait polémique ?",
-   "key": [
-    "ball",
-    "daima",
-    "diffusee",
-    "dragon",
-    "fait",
-    "gulli",
-    "polemique",
-    "pourquoi",
-    "vf"
-   ],
-   "link": "https://animotaku.fr/actualite/dragon-ball-daima-vf-gulli-polemique/",
-   "visual": "visuals/20261112-fd13bee6a835.jpg",
-   "work": "Gulli",
-   "media_id": "17942364696400081",
-   "ts": 1794492712.892194,
-   "card": "posts/20261112-fd13bee6a835.jpg"
-  },
-  {
-   "id": "fd13bee6a835",
-   "type": "story",
-   "headline": "Dragon Ball DAIMA : pourquoi la VF diffusée sur Gulli fait polémique ?",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/dragon-ball-daima-vf-gulli-polemique/",
-   "visual": null,
-   "work": "Gulli",
-   "media_id": "18356980111264906",
-   "ts": 1794492726.798509,
-   "card": null
-  },
   {
    "id": "de26c132df7c",
    "type": "reel",
