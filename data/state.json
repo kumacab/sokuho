@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2bf974fef8bc": 1794479890.464631,
   "18783617a50d": 1794482627.318791,
   "9e755d4fd325": 1794482628.38515,
   "7020864e09ac": 1794489016.331475,
@@ -782,39 +781,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "2bf974fef8bc",
-   "type": "reel",
-   "headline": "Red Riding Hood: A Detective Story dévoile un Trailer et des Visuels de…",
-   "key": [
-    "detective",
-    "devoile",
-    "hood",
-    "personnages",
-    "red",
-    "riding",
-    "story",
-    "visuels"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/red-riding-hood-a-detective-story-trailers-visuels-personnages",
-   "visual": "visuals/20261112-2bf974fef8bc.jpg",
-   "work": "Red Riding Hood",
-   "media_id": "18501411409110134",
-   "ts": 1794480009.262964,
-   "card": "posts/20261112-2bf974fef8bc.jpg"
-  },
-  {
-   "id": "2bf974fef8bc",
-   "type": "story",
-   "headline": "Red Riding Hood: A Detective Story dévoile un Trailer et des Visuels de…",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/red-riding-hood-a-detective-story-trailers-visuels-personnages",
-   "visual": null,
-   "work": "Red Riding Hood",
-   "media_id": "17979434871142747",
-   "ts": 1794480022.528718,
-   "card": null
-  },
   {
    "id": "18783617a50d",
    "type": "post",
