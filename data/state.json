@@ -778,6 +778,21 @@
    "files": [
     "stories/20261212-21058e27211a.jpg"
    ]
+  },
+  {
+   "id": "car-countdown-2026-W50",
+   "type": "carousel",
+   "headline": "⏳ LE DÉCOMPTE EST LANCÉ !",
+   "key": null,
+   "ts": 1797073670.786341,
+   "caption": "⏳ LE DÉCOMPTE EST LANCÉ !\n\nLes animes qui démarrent dans les prochaines semaines, du plus proche au plus lointain.\n\n📌 Enregistre pour suivre le décompte\n💬 Lequel tu attends le plus ?\n\nDonnées : AniList · Visuels © leurs ayants droit\n\n#anime #animefr #nouvelanime #manga #otaku",
+   "files": [
+    "carousels/20261212-2026-W50-countdown-0.jpg",
+    "carousels/20261212-2026-W50-countdown-1.jpg",
+    "carousels/20261212-2026-W50-countdown-2.jpg",
+    "carousels/20261212-2026-W50-countdown-3.jpg",
+    "carousels/20261212-2026-W50-countdown-4.jpg"
+   ]
   }
  ],
  "posted": [
@@ -1512,11 +1527,11 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797073649.1124725,
+ "ig_pause_until": 1797075483.1011124,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
-  "countdown": "2026-W49",
+  "countdown": "2026-W50",
   "week": "2026-W50"
  },
  "ig_user_id": "17841459944087335"
