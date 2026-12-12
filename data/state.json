@@ -375,7 +375,8 @@
   "a6289dd7ad78": 1797055419.476351,
   "2229a16bd029": 1797055419.476352,
   "60a09ea8d62f": 1797066380.228025,
-  "21058e27211a": 1797070031.7716
+  "21058e27211a": 1797070031.7716,
+  "564929db287e": 1797111071.760859
  },
  "queue": [
   {
@@ -753,6 +754,39 @@
     "carousels/20261212-2026-W50-countdown-2.jpg",
     "carousels/20261212-2026-W50-countdown-3.jpg",
     "carousels/20261212-2026-W50-countdown-4.jpg"
+   ]
+  },
+  {
+   "id": "564929db287e",
+   "headline": "The Unwanted Undead Adventurer Saison 2 : Date de sortie & Annonce Vidéo",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/the-unwanted-undead-adventurer-saison-2-date-de-sortie-annonce-video/",
+   "work": "The Unwanted Undead Adventurer Saison 2",
+   "key": [
+    "adventurer",
+    "undead",
+    "unwanted"
+   ],
+   "ts": 1797111073.111717,
+   "type": "post",
+   "files": [
+    "posts/20261212-564929db287e.jpg"
+   ],
+   "caption": "🎬 THE UNWANTED UNDEAD ADVENTURER SAISON 2 : DATE DE SORTIE & ANNONCE VIDÉO\n\nLa série animée The Unwanted Undead Adventurer Saison 2 débutera en avril 2027. À vingt-cinq ans, Rentt Faina arpente les donjons depuis une décennie sans jamais dépasser le modeste rang de bronze, cantonné à traquer slimes et gobelins pour survivre. (via Adala News)\n\n📅 Date : avril 2027\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : The Unwanted Undead Adventurer Saison 2\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de The Unwanted Undead Adventurer Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — The Unwanted Undead Adventurer Saison 2 : Date de sortie & Annonce Vidéo",
+   "visual": "visuals/20261212-564929db287e.jpg"
+  },
+  {
+   "id": "564929db287e",
+   "headline": "The Unwanted Undead Adventurer Saison 2 : Date de sortie & Annonce Vidéo",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/the-unwanted-undead-adventurer-saison-2-date-de-sortie-annonce-video/",
+   "work": "The Unwanted Undead Adventurer Saison 2",
+   "key": null,
+   "ts": 1797111073.111717,
+   "type": "story",
+   "files": [
+    "stories/20261212-564929db287e.jpg"
    ]
   }
  ],
