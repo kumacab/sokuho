@@ -1,6 +1,5 @@
 {
  "seen": {
-  "02d416baeff0": 1794469853.921237,
   "945bd18260d6": 1794471677.931029,
   "7086c9533aef": 1794473499.522008,
   "e8260f35f555": 1794475328.524949,
@@ -747,37 +746,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "02d416baeff0",
-   "type": "reel",
-   "headline": "Berserk of Gluttony Saison 2 confirme sa diffusion en avril 2027",
-   "key": [
-    "2027",
-    "avril",
-    "berserk",
-    "confirme",
-    "diffusion",
-    "gluttony"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/berserk-of-gluttony-saison-2-avril-2027",
-   "visual": "visuals/20261112-02d416baeff0.jpg",
-   "work": "",
-   "media_id": "18025951154710713",
-   "ts": 1794469976.599889,
-   "card": "posts/20261112-02d416baeff0.jpg"
-  },
-  {
-   "id": "02d416baeff0",
-   "type": "story",
-   "headline": "Berserk of Gluttony Saison 2 confirme sa diffusion en avril 2027",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/berserk-of-gluttony-saison-2-avril-2027",
-   "visual": null,
-   "work": "",
-   "media_id": "17981298405067429",
-   "ts": 1794469991.157049,
-   "card": null
-  },
   {
    "id": "945bd18260d6",
    "type": "reel",
@@ -1605,7 +1573,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797062706.6188745,
+ "ig_pause_until": 1797064529.3115864,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
