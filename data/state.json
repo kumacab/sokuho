@@ -381,7 +381,8 @@
   "0e21807d191c": 1797055419.476351,
   "a6289dd7ad78": 1797055419.476351,
   "2229a16bd029": 1797055419.476352,
-  "60a09ea8d62f": 1797066380.228025
+  "60a09ea8d62f": 1797066380.228025,
+  "21058e27211a": 1797070031.7716
  },
  "queue": [
   {
@@ -740,6 +741,43 @@
    "type": "story",
    "files": [
     "stories/20261212-60a09ea8d62f.jpg"
+   ]
+  },
+  {
+   "id": "21058e27211a",
+   "headline": "L’anime YAIBA : Samurai Legend Saison 2 révèle son Trailer Principal…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-yaiba-samurai-legend-saison-2-trailer-principal-opening/",
+   "work": "YAIBA",
+   "key": [
+    "extrait",
+    "legend",
+    "opening",
+    "principal",
+    "revele",
+    "samurai",
+    "yaiba"
+   ],
+   "ts": 1797070034.158467,
+   "type": "post",
+   "files": [
+    "posts/20261212-21058e27211a.jpg"
+   ],
+   "caption": "🎬 L’ANIME YAIBA : SAMURAI LEGEND SAISON 2 RÉVÈLE SON TRAILER PRINCIPAL…\n\nIntitulée CHASE!, celle-ci sera interprétée par CHiCO with HoneyWorks. En outre, il a été annoncé que HoneyWorks meets Usada Pekora interprétera la chanson de fin, intitulée Hana mo Dango mo Atomawashi. La vidéo ci-dessous présente un aperçu de l’opening CHASE!, interprété par CHiCO with HoneyWorks. (via Animotaku)\n\n📅 Date : Hiver 2027\n🎬 Studio : Kurm\n📺 Diffusion : ADN\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : YAIBA\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’YAIBA et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#YAIBA #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime YAIBA : Samurai Legend Saison 2 révèle son Trailer Principal…",
+   "visual": "visuals/20261212-21058e27211a.jpg"
+  },
+  {
+   "id": "21058e27211a",
+   "headline": "L’anime YAIBA : Samurai Legend Saison 2 révèle son Trailer Principal…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-yaiba-samurai-legend-saison-2-trailer-principal-opening/",
+   "work": "YAIBA",
+   "key": null,
+   "ts": 1797070034.158467,
+   "type": "story",
+   "files": [
+    "stories/20261212-21058e27211a.jpg"
    ]
   }
  ],
@@ -1508,7 +1546,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797069999.5124989,
+ "ig_pause_until": 1797071848.0688279,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
