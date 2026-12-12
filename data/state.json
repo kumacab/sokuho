@@ -1,6 +1,5 @@
 {
  "seen": {
-  "945bd18260d6": 1794471677.931029,
   "7086c9533aef": 1794473499.522008,
   "e8260f35f555": 1794475328.524949,
   "2bf974fef8bc": 1794479890.464631,
@@ -713,38 +712,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "945bd18260d6",
-   "type": "reel",
-   "headline": "SSS-Class Revival Hunter : L'ending présenté dans le nouveau Trailer",
-   "key": [
-    "class",
-    "dans",
-    "ending",
-    "hunter",
-    "presente",
-    "revival",
-    "sss"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/sss-class-revival-hunter-trailer-ending",
-   "visual": "visuals/20261112-945bd18260d6.jpg",
-   "work": "SSS-Class Revival Hunter",
-   "media_id": "17871500748660396",
-   "ts": 1794471799.688299,
-   "card": "posts/20261112-945bd18260d6.jpg"
-  },
-  {
-   "id": "945bd18260d6",
-   "type": "story",
-   "headline": "SSS-Class Revival Hunter : L'ending présenté dans le nouveau Trailer",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/sss-class-revival-hunter-trailer-ending",
-   "visual": null,
-   "work": "SSS-Class Revival Hunter",
-   "media_id": "18119022098328587",
-   "ts": 1794471813.10402,
-   "card": null
-  },
   {
    "id": "e8260f35f555",
    "type": "reel",
@@ -1540,7 +1507,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797064529.3115864,
+ "ig_pause_until": 1797066365.493715,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
