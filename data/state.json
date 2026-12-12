@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e8260f35f555": 1794475328.524949,
   "2bf974fef8bc": 1794479890.464631,
   "18783617a50d": 1794482627.318791,
   "9e755d4fd325": 1794482628.38515,
@@ -745,37 +744,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "e8260f35f555",
-   "type": "reel",
-   "headline": "Tsugumi Project : Diffusion en janvier 2027 et nouveau Visuel",
-   "key": [
-    "2027",
-    "diffusion",
-    "janvier",
-    "project",
-    "tsugumi",
-    "visuel"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/tsugumi-project-janvier-2027-visuel",
-   "visual": "visuals/20261112-e8260f35f555.jpg",
-   "work": "Tsugumi Project",
-   "media_id": "18126370354914180",
-   "ts": 1794475446.669108,
-   "card": "posts/20261112-e8260f35f555.jpg"
-  },
-  {
-   "id": "e8260f35f555",
-   "type": "story",
-   "headline": "Tsugumi Project : Diffusion en janvier 2027 et nouveau Visuel",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/12/tsugumi-project-janvier-2027-visuel",
-   "visual": null,
-   "work": "Tsugumi Project",
-   "media_id": "18124306912943906",
-   "ts": 1794475461.580279,
-   "card": null
-  },
   {
    "id": "2bf974fef8bc",
    "type": "reel",
@@ -1540,7 +1508,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797068194.831646,
+ "ig_pause_until": 1797069999.5124989,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
