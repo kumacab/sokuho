@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a384b1e8c0a9": 1794575292.769191,
   "0acd37141331": 1794581700.62213,
   "41d9a1f75389": 1794583531.369586,
   "2814a8f5c247": 1794593590.956245,
@@ -749,40 +748,6 @@
  ],
  "posted": [
   {
-   "id": "a384b1e8c0a9",
-   "type": "post",
-   "headline": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle annoncé sur mobile",
-   "key": [
-    "and",
-    "chosen",
-    "cursed",
-    "dragon",
-    "isle",
-    "mobile",
-    "quest",
-    "rpg",
-    "tree"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle-announced-annonce-sortie-mobile",
-   "visual": "visuals/20261113-a384b1e8c0a9.jpg",
-   "work": "Dragon Quest RPG",
-   "media_id": "18166293889430469",
-   "ts": 1794575348.669351,
-   "card": "posts/20261113-a384b1e8c0a9.jpg"
-  },
-  {
-   "id": "a384b1e8c0a9",
-   "type": "story",
-   "headline": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle annoncé sur mobile",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle-announced-annonce-sortie-mobile",
-   "visual": null,
-   "work": "Dragon Quest RPG",
-   "media_id": "18065346263717217",
-   "ts": 1794575363.976862,
-   "card": null
-  },
-  {
    "id": "0acd37141331",
    "type": "post",
    "headline": "OROCHI -Seventh Echoes- : Le film anime dévoile son pilote",
@@ -1094,7 +1059,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797167549.638413,
+ "ig_pause_until": 1797169370.0634553,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
