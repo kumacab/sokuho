@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8f1ebe052bf1": 1794567987.970113,
   "9e9377fb1d28": 1794571636.52711,
   "a384b1e8c0a9": 1794575292.769191,
   "0acd37141331": 1794581700.62213,
@@ -751,37 +750,6 @@
  ],
  "posted": [
   {
-   "id": "8f1ebe052bf1",
-   "type": "reel",
-   "headline": "L’anime Multi-Mind Mayhem révèle sa Date de Sortie et dévoile son…",
-   "key": [
-    "devoile",
-    "mayhem",
-    "mind",
-    "multi",
-    "principal",
-    "revele"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-multi-mind-mayhem-date-sortie-trailer/",
-   "visual": "visuals/20261113-8f1ebe052bf1.jpg",
-   "work": "",
-   "media_id": "17913488859483601",
-   "ts": 1794568108.633878,
-   "card": "posts/20261113-8f1ebe052bf1.jpg"
-  },
-  {
-   "id": "8f1ebe052bf1",
-   "type": "story",
-   "headline": "L’anime Multi-Mind Mayhem révèle sa Date de Sortie et dévoile son…",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-multi-mind-mayhem-date-sortie-trailer/",
-   "visual": null,
-   "work": "",
-   "media_id": "17967659568196571",
-   "ts": 1794568123.392656,
-   "card": null
-  },
-  {
    "id": "9e9377fb1d28",
    "type": "reel",
    "headline": "Inherit the Winds : Un nouveau Visuel à l'occasion de l'avant-première",
@@ -1157,7 +1125,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797160264.6337624,
+ "ig_pause_until": 1797162077.0897634,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
