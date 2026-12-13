@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a62c6410eae0": 1794560684.457804,
   "c570d80e3f57": 1794562507.331164,
   "6d6dd7727c32": 1794565257.841634,
   "8f1ebe052bf1": 1794567987.970113,
@@ -785,36 +784,6 @@
  ],
  "posted": [
   {
-   "id": "a62c6410eae0",
-   "type": "reel",
-   "headline": "Charisma présente Amahiko Tendo dans un nouveau Trailer",
-   "key": [
-    "amahiko",
-    "charisma",
-    "dans",
-    "presente",
-    "tendo"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/charisma-trailer-personnage-amahiko-tendo",
-   "visual": "visuals/20261113-a62c6410eae0.jpg",
-   "work": "",
-   "media_id": "18132354811691876",
-   "ts": 1794560807.119928,
-   "card": "posts/20261113-a62c6410eae0.jpg"
-  },
-  {
-   "id": "a62c6410eae0",
-   "type": "story",
-   "headline": "Charisma présente Amahiko Tendo dans un nouveau Trailer",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/charisma-trailer-personnage-amahiko-tendo",
-   "visual": null,
-   "work": "",
-   "media_id": "17911855668659957",
-   "ts": 1794560822.725953,
-   "card": null
-  },
-  {
    "id": "6d6dd7727c32",
    "type": "post",
    "headline": "Sonic the Hedgehog affronte Metal Sonic pour les 35 ans de la franchise",
@@ -1253,7 +1222,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797152979.627524,
+ "ig_pause_until": 1797154792.670369,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
