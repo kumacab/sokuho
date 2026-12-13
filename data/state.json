@@ -1,6 +1,5 @@
 {
  "seen": {
-  "5823c04bf669": 1794558857.336852,
   "a62c6410eae0": 1794560684.457804,
   "c570d80e3f57": 1794562507.331164,
   "6d6dd7727c32": 1794565257.841634,
@@ -786,38 +785,6 @@
  ],
  "posted": [
   {
-   "id": "5823c04bf669",
-   "type": "post",
-   "headline": "Devils’ Crest sera diffusé sur deux Cours consécutives",
-   "key": [
-    "consecutives",
-    "cours",
-    "crest",
-    "deux",
-    "devils",
-    "diffuse",
-    "sera"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/devils-crest-diffusion-deux-cours-consecutives",
-   "visual": "visuals/20261113-5823c04bf669.jpg",
-   "work": "",
-   "media_id": "18117959678008916",
-   "ts": 1794558903.60516,
-   "card": "posts/20261113-5823c04bf669.jpg"
-  },
-  {
-   "id": "5823c04bf669",
-   "type": "story",
-   "headline": "Devils’ Crest sera diffusé sur deux Cours consécutives",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/devils-crest-diffusion-deux-cours-consecutives",
-   "visual": null,
-   "work": "",
-   "media_id": "18471407608189697",
-   "ts": 1794558916.438931,
-   "card": null
-  },
-  {
    "id": "a62c6410eae0",
    "type": "reel",
    "headline": "Charisma présente Amahiko Tendo dans un nouveau Trailer",
@@ -1286,7 +1253,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797151148.0469413,
+ "ig_pause_until": 1797152979.627524,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
