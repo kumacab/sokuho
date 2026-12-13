@@ -371,7 +371,9 @@
   "60a09ea8d62f": 1797066380.228025,
   "21058e27211a": 1797070031.7716,
   "564929db287e": 1797111071.760859,
-  "c31ebb535478": 1797114716.087395
+  "c31ebb535478": 1797114716.087395,
+  "f23e4364dd15": 1797155725.496847,
+  "e443767cd507": 1797155725.496849
  },
  "queue": [
   {
@@ -745,6 +747,39 @@
    "type": "story",
    "files": [
     "stories/20261212-c31ebb535478.jpg"
+   ]
+  },
+  {
+   "id": "e443767cd507",
+   "headline": "Tales of Matsurika (Matsurika Kanriden) : date de sortie",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-tales-of-matsurika-date-sortie/",
+   "work": "Tales of Matsurika (Matsurika Kanriden)",
+   "key": [
+    "kanriden",
+    "matsurika",
+    "tales"
+   ],
+   "ts": 1797155727.383082,
+   "type": "post",
+   "files": [
+    "posts/20261213-e443767cd507.jpg"
+   ],
+   "caption": "🎬 TALES OF MATSURIKA (MATSURIKA KANRIDEN) : DATE DE SORTIE\n\nSusceptible de séduire celles et ceux qui apprécient Les Carnets de l’Apothicaire, ce nouveau shojo mêlant romance et intrigues politiques nous plongera au coeur d’une cour impériale d’inspiration chinoise, aux côtés d’une jeune femme dotée d’une mémoire exceptionnelle. (via Animotaku)\n\n📅 Date : 5 janvier 2027\n🔢 Épisodes : 13\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : Tales of Matsurika (Matsurika Kanriden)\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Tales of Matsurika (Matsurika Kanriden) et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Tales of Matsurika (Matsurika Kanriden) : date de sortie",
+   "visual": "visuals/20261213-e443767cd507.jpg"
+  },
+  {
+   "id": "e443767cd507",
+   "headline": "Tales of Matsurika (Matsurika Kanriden) : date de sortie",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-tales-of-matsurika-date-sortie/",
+   "work": "Tales of Matsurika (Matsurika Kanriden)",
+   "key": null,
+   "ts": 1797155727.383082,
+   "type": "story",
+   "files": [
+    "stories/20261213-e443767cd507.jpg"
    ]
   }
  ],
