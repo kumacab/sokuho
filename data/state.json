@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9e9377fb1d28": 1794571636.52711,
   "a384b1e8c0a9": 1794575292.769191,
   "0acd37141331": 1794581700.62213,
   "41d9a1f75389": 1794583531.369586,
@@ -750,36 +749,6 @@
  ],
  "posted": [
   {
-   "id": "9e9377fb1d28",
-   "type": "reel",
-   "headline": "Inherit the Winds : Un nouveau Visuel à l'occasion de l'avant-première",
-   "key": [
-    "avant",
-    "inherit",
-    "occasion",
-    "visuel",
-    "winds"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/inherit-the-winds-visuel-avant-premiere",
-   "visual": "visuals/20261113-9e9377fb1d28.jpg",
-   "work": "Inherit the Winds",
-   "media_id": "18129285475908182",
-   "ts": 1794571762.173369,
-   "card": "posts/20261113-9e9377fb1d28.jpg"
-  },
-  {
-   "id": "9e9377fb1d28",
-   "type": "story",
-   "headline": "Inherit the Winds : Un nouveau Visuel à l'occasion de l'avant-première",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/inherit-the-winds-visuel-avant-premiere",
-   "visual": null,
-   "work": "Inherit the Winds",
-   "media_id": "17904916716655885",
-   "ts": 1794571775.968185,
-   "card": null
-  },
-  {
    "id": "a384b1e8c0a9",
    "type": "post",
    "headline": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle annoncé sur mobile",
@@ -1125,7 +1094,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797163900.2977662,
+ "ig_pause_until": 1797165727.0413501,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
