@@ -1,6 +1,5 @@
 {
  "seen": {
-  "41d9a1f75389": 1794583531.369586,
   "2814a8f5c247": 1794593590.956245,
   "d0a75dc47f57": 1794636484.132774,
   "228e1543e056": 1794649260.585248,
@@ -747,37 +746,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "41d9a1f75389",
-   "type": "post",
-   "headline": "Multi-Mind Mayhem : Date de diffusion et génériques dans le Trailer",
-   "key": [
-    "dans",
-    "diffusion",
-    "generiques",
-    "mayhem",
-    "mind",
-    "multi"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/multi-mind-mayhem-date-diffusion-trailer-visuel-casting-staff-generiques",
-   "visual": "visuals/20261113-41d9a1f75389.jpg",
-   "work": "Multi-Mind Mayhem",
-   "media_id": "17968660173212170",
-   "ts": 1794583595.066252,
-   "card": "posts/20261113-41d9a1f75389.jpg"
-  },
-  {
-   "id": "41d9a1f75389",
-   "type": "story",
-   "headline": "Multi-Mind Mayhem : Date de diffusion et génériques dans le Trailer",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/multi-mind-mayhem-date-diffusion-trailer-visuel-casting-staff-generiques",
-   "visual": null,
-   "work": "Multi-Mind Mayhem",
-   "media_id": "18075124001766934",
-   "ts": 1794583609.360875,
-   "card": null
-  },
   {
    "id": "car-movies-2026-W46",
    "type": "carousel",
