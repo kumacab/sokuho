@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6d6dd7727c32": 1794565257.841634,
   "8f1ebe052bf1": 1794567987.970113,
   "9e9377fb1d28": 1794571636.52711,
   "a384b1e8c0a9": 1794575292.769191,
@@ -784,38 +783,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "6d6dd7727c32",
-   "type": "post",
-   "headline": "Sonic the Hedgehog affronte Metal Sonic pour les 35 ans de la franchise",
-   "key": [
-    "35",
-    "affronte",
-    "ans",
-    "franchise",
-    "hedgehog",
-    "metal",
-    "sonic"
-   ],
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/sonic-the-hedgehog-35-ans-video-animation",
-   "visual": "visuals/20261113-6d6dd7727c32.jpg",
-   "work": "",
-   "media_id": "18103593023678685",
-   "ts": 1794565308.47341,
-   "card": "posts/20261113-6d6dd7727c32.jpg"
-  },
-  {
-   "id": "6d6dd7727c32",
-   "type": "story",
-   "headline": "Sonic the Hedgehog affronte Metal Sonic pour les 35 ans de la franchise",
-   "key": null,
-   "link": "https://crunchyroll.com/fr/news/latest/2026/11/13/sonic-the-hedgehog-35-ans-video-animation",
-   "visual": null,
-   "work": "",
-   "media_id": "18139110574652048",
-   "ts": 1794565322.463391,
-   "card": null
-  },
   {
    "id": "8f1ebe052bf1",
    "type": "reel",
