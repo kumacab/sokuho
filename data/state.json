@@ -1,6 +1,5 @@
 {
  "seen": {
-  "111838ace42c": 1794656573.836838,
   "4593a9b0776d": 1794658398.230091,
   "240666647453": 1794659311.517446,
   "21d51cadeebf": 1794723182.846091,
@@ -805,39 +804,6 @@
  ],
  "posted": [
   {
-   "id": "111838ace42c",
-   "type": "reel",
-   "headline": "L’anime Looking Up to Magical Girls Saison 2 sortira en 2027",
-   "key": [
-    "2027",
-    "girls",
-    "looking",
-    "magical",
-    "premier",
-    "sortira",
-    "to",
-    "up"
-   ],
-   "link": "https://animotaku.fr/actualite/anime-looking-up-to-magical-girls-saison-2-2027-teaser/",
-   "visual": "visuals/20261114-111838ace42c.jpg",
-   "work": "anime Looking Up To Magical Girls Saison 2",
-   "media_id": "18000361644041207",
-   "ts": 1794656683.169894,
-   "card": "posts/20261114-111838ace42c.jpg"
-  },
-  {
-   "id": "111838ace42c",
-   "type": "story",
-   "headline": "L’anime Looking Up to Magical Girls Saison 2 sortira en 2027",
-   "key": null,
-   "link": "https://animotaku.fr/actualite/anime-looking-up-to-magical-girls-saison-2-2027-teaser/",
-   "visual": null,
-   "work": "anime Looking Up To Magical Girls Saison 2",
-   "media_id": "18154599604535578",
-   "ts": 1794656695.000646,
-   "card": null
-  },
-  {
    "id": "4593a9b0776d",
    "type": "reel",
    "headline": "L’anime Re:ZERO Saison 5 officiellement en production avec un premier…",
@@ -955,7 +921,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797248681.9623773,
+ "ig_pause_until": 1797250510.9629679,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
