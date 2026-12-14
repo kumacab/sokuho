@@ -1,6 +1,5 @@
 {
  "seen": {
-  "228e1543e056": 1794649260.585248,
   "37161eb7350e": 1794650181.146784,
   "111838ace42c": 1794656573.836838,
   "4593a9b0776d": 1794658398.230091,
@@ -802,35 +801,6 @@
  ],
  "posted": [
   {
-   "id": "228e1543e056",
-   "type": "reel",
-   "headline": "L’anime Gushing over Magical Girls Saison 2, en Annonce Vidéo 2",
-   "key": [
-    "girls",
-    "gushing",
-    "magical",
-    "over"
-   ],
-   "link": "https://adala-news.fr/2026/11/lanime-gushing-over-magical-girls-saison-2-en-annonce-video-2/",
-   "visual": "visuals/20261114-228e1543e056.jpg",
-   "work": "Gushing over Magical Girls Saison 2",
-   "media_id": "17955600816335104",
-   "ts": 1794649335.371354,
-   "card": "posts/20261114-228e1543e056.jpg"
-  },
-  {
-   "id": "228e1543e056",
-   "type": "story",
-   "headline": "L’anime Gushing over Magical Girls Saison 2, en Annonce Vidéo 2",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/lanime-gushing-over-magical-girls-saison-2-en-annonce-video-2/",
-   "visual": null,
-   "work": "Gushing over Magical Girls Saison 2",
-   "media_id": "17922811347241373",
-   "ts": 1794649348.285178,
-   "card": null
-  },
-  {
    "id": "37161eb7350e",
    "type": "reel",
    "headline": "L’anime A Certain Dark Item, en Trailer 2",
@@ -1009,7 +979,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797241378.3723946,
+ "ig_pause_until": 1797243207.6833746,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
