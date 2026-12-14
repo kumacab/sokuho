@@ -1,6 +1,5 @@
 {
  "seen": {
-  "d0a75dc47f57": 1794636484.132774,
   "228e1543e056": 1794649260.585248,
   "37161eb7350e": 1794650181.146784,
   "111838ace42c": 1794656573.836838,
@@ -369,7 +368,8 @@
   "e443767cd507": 1797155725.496849,
   "2f30053192d4": 1797169392.660583,
   "e238e3446253": 1797179415.456483,
-  "e92845800c04": 1797200373.633547
+  "e92845800c04": 1797200373.633547,
+  "77eaf851f3e3": 1797228645.839204
  },
  "queue": [
   {
@@ -747,6 +747,39 @@
    "files": [
     "stories/20261213-e92845800c04.jpg"
    ]
+  },
+  {
+   "id": "77eaf851f3e3",
+   "headline": "L’anime Zeikin de Katta Hon, en Teaser Vidéo + Date de sortie",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/lanime-zeikin-de-katta-hon-en-teaser-video-date-de-sortie/",
+   "work": "Zeikin de Katta Hon",
+   "key": [
+    "hon",
+    "katta",
+    "zeikin"
+   ],
+   "ts": 1797228648.802007,
+   "type": "post",
+   "files": [
+    "posts/20261214-77eaf851f3e3.jpg"
+   ],
+   "caption": "🎬 L’ANIME ZEIKIN DE KATTA HON, EN TEASER VIDÉO + DATE DE SORTIE\n\nLa série animée Zeikin de Katta Hon débutera en avril 2027. De plus, une série live-action de 32 épisodes a été diffusée en août 2026. Lycéen à l’allure de mauvais garçon, Ishidaira pousse les portes d’une bibliothèque publique pour la première fois depuis l’école primaire. (via Adala News)\n\n📅 Date : avril 2027\n🎥 Réalisation : Kazuhiro Yoneda\n🔢 Épisodes : 32\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : Zeikin de Katta Hon\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Zeikin de Katta Hon et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#ZeikinDeKattaHon #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime Zeikin de Katta Hon, en Teaser Vidéo + Date de sortie",
+   "visual": "visuals/20261214-77eaf851f3e3.jpg"
+  },
+  {
+   "id": "77eaf851f3e3",
+   "headline": "L’anime Zeikin de Katta Hon, en Teaser Vidéo + Date de sortie",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/lanime-zeikin-de-katta-hon-en-teaser-video-date-de-sortie/",
+   "work": "Zeikin de Katta Hon",
+   "key": null,
+   "ts": 1797228648.802007,
+   "type": "story",
+   "files": [
+    "stories/20261214-77eaf851f3e3.jpg"
+   ]
   }
  ],
  "posted": [
@@ -958,7 +991,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797207634.3103316,
+ "ig_pause_until": 1797230462.5015416,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
