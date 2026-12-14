@@ -366,7 +366,9 @@
   "e92845800c04": 1797200373.633547,
   "77eaf851f3e3": 1797228645.839204,
   "0e38c5eceb18": 1797245063.694136,
-  "6b323a1d5b14": 1797273384.480163
+  "6b323a1d5b14": 1797273384.480163,
+  "71e3e49aa5e8": 1797289838.791281,
+  "c43ffbe9972a": 1797289838.791282
  },
  "queue": [
   {
@@ -760,6 +762,43 @@
    "type": "story",
    "files": [
     "stories/20261214-6b323a1d5b14.jpg"
+   ]
+  },
+  {
+   "id": "c43ffbe9972a",
+   "headline": "Houkago Kitaku Biyori (Walking Home with You) : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-houkago-kitaku-biyori-walking-home-with-you/",
+   "work": "Houkago Kitaku Biyori",
+   "key": [
+    "biyori",
+    "home",
+    "houkago",
+    "kitaku",
+    "walking",
+    "with",
+    "you"
+   ],
+   "ts": 1797289840.741247,
+   "type": "post",
+   "files": [
+    "posts/20261214-c43ffbe9972a.jpg"
+   ],
+   "caption": "🎬 HOUKAGO KITAKU BIYORI (WALKING HOME WITH YOU) : TOUTES LES NOUVELLES INFOS\n\nLa série animée Hokago Kitaku Biyori est prévue en avril 2027. Genres : Seinen, Comédie, Romance, Tranche de vie, School Life Élève de première année au lycée Wasibiyama, Shun Sato n’a qu’une envie : rentrer tranquillement chez lui dès la fin des cours. (via Adala News)\n\n📅 Date : avril 2027\n🎥 Réalisation : Yu Kou\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Houkago Kitaku Biyori\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Houkago Kitaku Biyori et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#HoukagoKitakuBiyori #anime #animefr #japanime #manga",
+   "alt": "ANIME — Houkago Kitaku Biyori (Walking Home with You) : toutes les nouvelles infos",
+   "visual": "visuals/20261214-c43ffbe9972a.jpg"
+  },
+  {
+   "id": "c43ffbe9972a",
+   "headline": "Houkago Kitaku Biyori (Walking Home with You) : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/toutes-les-infos-sur-lanime-houkago-kitaku-biyori-walking-home-with-you/",
+   "work": "Houkago Kitaku Biyori",
+   "key": null,
+   "ts": 1797289840.741247,
+   "type": "story",
+   "files": [
+    "stories/20261214-c43ffbe9972a.jpg"
    ]
   }
  ],
