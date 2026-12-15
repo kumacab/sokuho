@@ -376,7 +376,8 @@
   "d900a2071460": 1797318117.621322,
   "21dc0f644961": 1797318117.621323,
   "007ac8aef40b": 1797318117.621324,
-  "8f8c4a2e98f9": 1797318117.621325
+  "8f8c4a2e98f9": 1797318117.621325,
+  "ba22df71dc3d": 1797334541.632926
  },
  "queue": [
   {
@@ -776,13 +777,49 @@
    "files": [
     "stories/20261215-8f8c4a2e98f9.jpg"
    ]
+  },
+  {
+   "id": "ba22df71dc3d",
+   "headline": "Racaille de bibliothèque annonce une diffusion en avril 2027 dans son…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/15/racaille-de-bibliotheque-avril-2027-trailer-visuel",
+   "work": "",
+   "key": [
+    "2027",
+    "avril",
+    "bibliotheque",
+    "dans",
+    "diffusion",
+    "racaille"
+   ],
+   "ts": 1797334542.400204,
+   "type": "post",
+   "files": [
+    "posts/20261215-ba22df71dc3d.jpg"
+   ],
+   "caption": "🎬 RACAILLE DE BIBLIOTHÈQUE ANNONCE UNE DIFFUSION EN AVRIL 2027 DANS SON…\n\nL'anime à venir Zeikin de Katta Hon (pouvant se traduire par « Des livres achetés avec l'argent des contribuables » et connu en France sous le titre Racaille de bibliothèque ) a dévoilé une bande-annonce et un nouveau visuel, ainsi que des informations sur le staff et les principaux membres du casting. (via Crunchyroll News)\n\n📅 Date : avril 2027\n\n💬 Tu attendais cette annonce ?\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Racaille de bibliothèque annonce une diffusion en avril 2027 dans son…",
+   "visual": "visuals/20261215-ba22df71dc3d.jpg"
+  },
+  {
+   "id": "ba22df71dc3d",
+   "headline": "Racaille de bibliothèque annonce une diffusion en avril 2027 dans son…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/15/racaille-de-bibliotheque-avril-2027-trailer-visuel",
+   "work": "",
+   "key": null,
+   "ts": 1797334542.400204,
+   "type": "story",
+   "files": [
+    "stories/20261215-ba22df71dc3d.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797334515.1322918,
+ "ig_pause_until": 1797336356.5867105,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
