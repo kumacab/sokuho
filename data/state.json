@@ -1,7 +1,5 @@
 {
  "seen": {
-  "21d51cadeebf": 1794723182.846091,
-  "8e95c4ca0fe2": 1794723198.589851,
   "189de1e47561": 1794758768.580447,
   "83beee05f38b": 1794819939.006051,
   "42492683a88f": 1794823599.718054,
@@ -803,21 +801,6 @@
   }
  ],
  "posted": [
-  {
-   "id": "21d51cadeebf",
-   "type": "reel",
-   "headline": "Veritas Oculis adapté en anime",
-   "key": [
-    "oculis",
-    "veritas"
-   ],
-   "link": "https://adala-news.fr/2026/11/le-manga-veritas-oculis-adapte-en-anime/",
-   "visual": "visuals/20261115-21d51cadeebf.jpg",
-   "work": "Veritas Oculis",
-   "media_id": "17954807544339803",
-   "ts": 1794723311.243481,
-   "card": "posts/20261115-21d51cadeebf.jpg"
-  },
   {
    "id": "8e95c4ca0fe2",
    "type": "reel",
