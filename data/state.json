@@ -800,53 +800,11 @@
    ]
   }
  ],
- "posted": [
-  {
-   "id": "8e95c4ca0fe2",
-   "type": "reel",
-   "headline": "Jimoto no Ijimekko-tachi adapté en anime",
-   "key": [
-    "ijimekko",
-    "jimoto",
-    "no",
-    "tachi"
-   ],
-   "link": "https://adala-news.fr/2026/11/le-manga-jimoto-no-ijimekko-tachi-adapte-en-anime/",
-   "visual": "visuals/20261115-8e95c4ca0fe2.jpg",
-   "work": "",
-   "media_id": "18397860163166276",
-   "ts": 1794723379.773338,
-   "card": "posts/20261115-8e95c4ca0fe2.jpg"
-  },
-  {
-   "id": "21d51cadeebf",
-   "type": "story",
-   "headline": "Veritas Oculis adapté en anime",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/le-manga-veritas-oculis-adapte-en-anime/",
-   "visual": null,
-   "work": "Veritas Oculis",
-   "media_id": "18133800832696085",
-   "ts": 1794723394.025812,
-   "card": null
-  },
-  {
-   "id": "8e95c4ca0fe2",
-   "type": "story",
-   "headline": "Jimoto no Ijimekko-tachi adapté en anime",
-   "key": null,
-   "link": "https://adala-news.fr/2026/11/le-manga-jimoto-no-ijimekko-tachi-adapte-en-anime/",
-   "visual": null,
-   "work": "",
-   "media_id": "18067268747546649",
-   "ts": 1794723408.478813,
-   "card": null
-  }
- ],
+ "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797316258.807173,
+ "ig_pause_until": 1797318088.0503948,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
