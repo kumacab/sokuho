@@ -366,7 +366,17 @@
   "0e38c5eceb18": 1797245063.694136,
   "6b323a1d5b14": 1797273384.480163,
   "71e3e49aa5e8": 1797289838.791281,
-  "c43ffbe9972a": 1797289838.791282
+  "c43ffbe9972a": 1797289838.791282,
+  "d7723db51cd5": 1797318117.621314,
+  "af9962e49980": 1797318117.621317,
+  "17ddfa73a96f": 1797318117.621318,
+  "e10db746702b": 1797318117.621319,
+  "3d390f8210da": 1797318117.62132,
+  "662343bc7b34": 1797318117.621321,
+  "d900a2071460": 1797318117.621322,
+  "21dc0f644961": 1797318117.621323,
+  "007ac8aef40b": 1797318117.621324,
+  "8f8c4a2e98f9": 1797318117.621325
  },
  "queue": [
   {
@@ -763,13 +773,53 @@
    "files": [
     "stories/20261214-c43ffbe9972a.jpg"
    ]
+  },
+  {
+   "id": "8f8c4a2e98f9",
+   "headline": "Les clips de JUJUTSU KAISEN",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-clips-musique-crunchyroll",
+   "work": "",
+   "key": [
+    "bien",
+    "clips",
+    "crunchyroll",
+    "disponibles",
+    "jujutsu",
+    "kaisen",
+    "mask",
+    "plus",
+    "sont",
+    "vermilion"
+   ],
+   "ts": 1797318118.23427,
+   "type": "post",
+   "files": [
+    "posts/20261215-8f8c4a2e98f9.jpg"
+   ],
+   "caption": "🎬 LES CLIPS DE JUJUTSU KAISEN\n\nUne nouvelle série de clips musicaux arrive aujourd’hui sur Crunchyroll ! Parmi les artistes listés, on retrouve des chanteur-euses et des groupes à l’origine des génériques de JUJUTSU KAISEN, Bleach: Thousand-Year Blood War, The Vermilion Mask et bien d'autres encore. (via Crunchyroll News)\n\n📅 Date : 14 décembre 2026\n📺 Diffusion : Crunchyroll\n\n💬 Note ta hype sur 10 👇\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Les clips de JUJUTSU KAISEN",
+   "visual": "visuals/20261215-8f8c4a2e98f9.jpg"
+  },
+  {
+   "id": "8f8c4a2e98f9",
+   "headline": "Les clips de JUJUTSU KAISEN",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-clips-musique-crunchyroll",
+   "work": "",
+   "key": null,
+   "ts": 1797318118.23427,
+   "type": "story",
+   "files": [
+    "stories/20261215-8f8c4a2e98f9.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797318088.0503948,
+ "ig_pause_until": 1797319932.2141867,
  "carousels_done": {
   "upcoming": "2026-W50",
   "movies": "2026-W50",
