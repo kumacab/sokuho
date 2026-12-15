@@ -376,7 +376,8 @@
   "21dc0f644961": 1797318117.621323,
   "007ac8aef40b": 1797318117.621324,
   "8f8c4a2e98f9": 1797318117.621325,
-  "ba22df71dc3d": 1797334541.632926
+  "ba22df71dc3d": 1797334541.632926,
+  "361837c09f4f": 1797362865.035846
  },
  "queue": [
   {
@@ -771,6 +772,40 @@
    "type": "story",
    "files": [
     "stories/20261215-ba22df71dc3d.jpg"
+   ]
+  },
+  {
+   "id": "361837c09f4f",
+   "headline": "Anjo the Mischievous Gal sera adapté en anime",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/15/anjo-the-mischievous-gal-annonce-adaptation",
+   "work": "",
+   "key": [
+    "anjo",
+    "gal",
+    "mischievous",
+    "sera"
+   ],
+   "ts": 1797362865.457802,
+   "type": "post",
+   "files": [
+    "posts/20261215-361837c09f4f.jpg"
+   ],
+   "caption": "🎬 ANJO THE MISCHIEVOUS GAL SERA ADAPTÉ EN ANIME\n\nImage via le compte X de Yuichi Kato Suite à l' annonce faite la semaine dernière par l'auteur Yuichi Kato sur son compte X, la couverture du numéro de janvier 2027 du magazine Young King a officiellement confirmé qu'une adaptation animée du manga Anjo the Mischievous Gal est actuellement en cours de développement. (via Crunchyroll News)\n\n📅 Date : janvier 2027\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Anjo the Mischievous Gal sera adapté en anime",
+   "visual": "visuals/20261215-361837c09f4f.jpg"
+  },
+  {
+   "id": "361837c09f4f",
+   "headline": "Anjo the Mischievous Gal sera adapté en anime",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/15/anjo-the-mischievous-gal-annonce-adaptation",
+   "work": "",
+   "key": null,
+   "ts": 1797362865.457802,
+   "type": "story",
+   "files": [
+    "stories/20261215-361837c09f4f.jpg"
    ]
   }
  ],
