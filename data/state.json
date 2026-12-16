@@ -387,7 +387,8 @@
   "7e636e498708": 1797401180.315537,
   "fef31bebee17": 1797401180.315538,
   "669f47096755": 1797411211.878348,
-  "89cbeda08157": 1797412124.509533
+  "89cbeda08157": 1797412124.509533,
+  "ec15aba06b2a": 1797455980.400591
  },
  "queue": [
   {
@@ -749,41 +750,6 @@
    ]
   },
   {
-   "id": "89cbeda08157",
-   "headline": "Ochikobore Eji Minarai no Shounen adapté en anime",
-   "category": "ANIME",
-   "link": "https://adala-news.fr/2026/12/le-manga-ochikobore-eji-minarai-no-shounen-adapte-en-anime/",
-   "work": "",
-   "key": [
-    "eji",
-    "minarai",
-    "no",
-    "ochikobore",
-    "shounen"
-   ],
-   "ts": 1797412126.091141,
-   "type": "post",
-   "files": [
-    "posts/20261216-89cbeda08157.jpg"
-   ],
-   "caption": "🎬 OCHIKOBORE EJI MINARAI NO SHOUNEN ADAPTÉ EN ANIME\n\nIl s’agit d’une série animée. Plus d’informations prochainement. Alors que la guerre menace d’embraser la capitale du royaume, le jeune Il traîne une réputation désastreuse : simple apprenti garde jugé totalement incompétent et paresseux, il est la risée de ses pairs et s’en remet constamment à sa demi-sœur pour couvrir ses échecs au quotidien. (via Adala News)\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — Ochikobore Eji Minarai no Shounen adapté en anime",
-   "visual": "visuals/20261216-89cbeda08157.jpg"
-  },
-  {
-   "id": "89cbeda08157",
-   "headline": "Ochikobore Eji Minarai no Shounen adapté en anime",
-   "category": "ANIME",
-   "link": "https://adala-news.fr/2026/12/le-manga-ochikobore-eji-minarai-no-shounen-adapte-en-anime/",
-   "work": "",
-   "key": null,
-   "ts": 1797412126.091141,
-   "type": "story",
-   "files": [
-    "stories/20261216-89cbeda08157.jpg"
-   ]
-  },
-  {
    "id": "car-upcoming-2026-W51",
    "type": "carousel",
    "headline": "🔥 ON VA PAS S'ENNUYER CET HIVER 2027 !",
@@ -798,6 +764,44 @@
     "carousels/20261216-2026-W51-upcoming-4.jpg",
     "carousels/20261216-2026-W51-upcoming-5.jpg",
     "carousels/20261216-2026-W51-upcoming-6.jpg"
+   ]
+  },
+  {
+   "id": "ec15aba06b2a",
+   "headline": "Expelled from Paradise: Resonance of the Heart poste son clip musical",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/16/expelled-from-paradise-resonance-of-the-heart-film-clip-video-musique",
+   "work": "Expelled from Paradise",
+   "key": [
+    "clip",
+    "expelled",
+    "from",
+    "heart",
+    "musical",
+    "paradise",
+    "poste",
+    "resonance"
+   ],
+   "ts": 1797455981.256864,
+   "type": "post",
+   "files": [
+    "posts/20261216-ec15aba06b2a.jpg"
+   ],
+   "caption": "🎬 EXPELLED FROM PARADISE: RESONANCE OF THE HEART POSTE SON CLIP MUSICAL\n\nLe site web du film anime Expelled from Paradise: Resonance of the Heart a dévoilé le clip vidéo de sa chanson Beyond the Night. La chanson a été écrite, composée et arrangée par le producteur musical japonais TeddyLoid, et interprétée par Ayane Sakura, qui prête sa voix au personnage principal Gabriel, ainsi que par Nagi Inoue, membre du groupe d'idoles Nogizaka46. (via Crunchyroll News)\n\n📅 Date : 13 novembre 2026\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : Expelled from Paradise\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’Expelled from Paradise et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#ExpelledFromParadise #anime #animefr #japanime #manga",
+   "alt": "ANIME — Expelled from Paradise: Resonance of the Heart poste son clip musical",
+   "visual": "visuals/20261216-ec15aba06b2a.jpg"
+  },
+  {
+   "id": "ec15aba06b2a",
+   "headline": "Expelled from Paradise: Resonance of the Heart poste son clip musical",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/16/expelled-from-paradise-resonance-of-the-heart-film-clip-video-musique",
+   "work": "Expelled from Paradise",
+   "key": null,
+   "ts": 1797455981.256864,
+   "type": "story",
+   "files": [
+    "stories/20261216-ec15aba06b2a.jpg"
    ]
   }
  ],
