@@ -388,7 +388,8 @@
   "fef31bebee17": 1797401180.315538,
   "669f47096755": 1797411211.878348,
   "89cbeda08157": 1797412124.509533,
-  "ec15aba06b2a": 1797455980.400591
+  "ec15aba06b2a": 1797455980.400591,
+  "bf421138cdd5": 1797456893.527742
  },
  "queue": [
   {
@@ -803,13 +804,48 @@
    "files": [
     "stories/20261216-ec15aba06b2a.jpg"
    ]
+  },
+  {
+   "id": "bf421138cdd5",
+   "headline": "Code Geass Star Chaser Aspal : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/code-geass-star-chaser-aspal-hoshi-oi-no-aspal-teaser-trailer-dates-sortie-2027-anime/",
+   "work": "Code Geass Star Chaser Aspal",
+   "key": [
+    "aspal",
+    "chaser",
+    "code",
+    "geass",
+    "star"
+   ],
+   "ts": 1797456895.516058,
+   "type": "post",
+   "files": [
+    "posts/20261216-bf421138cdd5.jpg"
+   ],
+   "caption": "🎬 CODE GEASS STAR CHASER ASPAL : TOUTES LES NOUVELLES INFOS\n\nEt une diffusion en série animée est également prévue en 2027. L’anime est produit par Bandai Namco Filmworks et animé par le studio Sunrise sous la réalisation de Kazuya Nomura ( Moriarty the Patriot ), avec Mado Nozaki au scénario, Rolua au character design et Yoshi au mecha design des unités Agarmatha. (via Adala News)\n\n📅 Date : mars 2027\n🎬 Studio : Sunrise\n🎥 Réalisation : Kazuya Nomura\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : Code Geass Star Chaser Aspal\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Code Geass Star Chaser Aspal et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#CodeGeassStarChaserAspal #anime #animefr #japanime #manga",
+   "alt": "ANIME — Code Geass Star Chaser Aspal : toutes les nouvelles infos",
+   "visual": "visuals/20261216-bf421138cdd5.jpg"
+  },
+  {
+   "id": "bf421138cdd5",
+   "headline": "Code Geass Star Chaser Aspal : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/code-geass-star-chaser-aspal-hoshi-oi-no-aspal-teaser-trailer-dates-sortie-2027-anime/",
+   "work": "Code Geass Star Chaser Aspal",
+   "key": null,
+   "ts": 1797456895.516058,
+   "type": "story",
+   "files": [
+    "stories/20261216-bf421138cdd5.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797456869.4249854,
+ "ig_pause_until": 1797458715.459185,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W50",
