@@ -390,7 +390,8 @@
   "82c4b8ad6b9f": 1797401180.315535,
   "2a34382699b2": 1797401180.315536,
   "7e636e498708": 1797401180.315537,
-  "fef31bebee17": 1797401180.315538
+  "fef31bebee17": 1797401180.315538,
+  "669f47096755": 1797411211.878348
  },
  "queue": [
   {
@@ -749,6 +750,40 @@
     "carousels/20261214-2026-W51-week-5.jpg",
     "carousels/20261214-2026-W51-week-6.jpg",
     "carousels/20261214-2026-W51-week-7.jpg"
+   ]
+  },
+  {
+   "id": "669f47096755",
+   "headline": "Crowned in a Hundred Days : nouveau trailer",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/crowned-in-a-hundred-days-bai-ri-cheng-wang-ore-ga-100-nichi-de-ou-ni-naru-trailer-infos-anime/",
+   "work": "Crowned in a Hundred Days",
+   "key": [
+    "crowned",
+    "days",
+    "hundred",
+    "in"
+   ],
+   "ts": 1797411214.811981,
+   "type": "post",
+   "files": [
+    "posts/20261216-669f47096755.jpg"
+   ],
+   "caption": "🎬 CROWNED IN A HUNDRED DAYS : NOUVEAU TRAILER\n\nSa version doublée en japonais (Ore ga 100-nichi de Ou ni Naru) débutera le 6 janvier 2027 sur Fuji TV.\" } }, { \"@type\": \"Question\", \"name\": \"De quoi parle l'histoire de Crowned in a Hundred Days ?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Après qu'un souverain jadis aimé a déclenché un massacre sanglant, le jeune Ming perd tout et jure de se venger. (via Adala News)\n\n📅 Date : 6 janvier 2027\n🎥 Réalisation : Li Haoling\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 25\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : Crowned in a Hundred Days\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Crowned in a Hundred Days et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#CrownedInAHundredDays #anime #animefr #japanime #manga",
+   "alt": "ANIME — Crowned in a Hundred Days : nouveau trailer",
+   "visual": "visuals/20261216-669f47096755.jpg"
+  },
+  {
+   "id": "669f47096755",
+   "headline": "Crowned in a Hundred Days : nouveau trailer",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/crowned-in-a-hundred-days-bai-ri-cheng-wang-ore-ga-100-nichi-de-ou-ni-naru-trailer-infos-anime/",
+   "work": "Crowned in a Hundred Days",
+   "key": null,
+   "ts": 1797411214.811981,
+   "type": "story",
+   "files": [
+    "stories/20261216-669f47096755.jpg"
    ]
   }
  ],
