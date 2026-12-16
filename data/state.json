@@ -1,6 +1,5 @@
 {
  "seen": {
-  "83beee05f38b": 1794819939.006051,
   "42492683a88f": 1794823599.718054,
   "1c69a9a9d2d9": 1794826339.576089,
   "0ddb7a9db8dc": 1794831696.306231,
@@ -391,7 +390,8 @@
   "2a34382699b2": 1797401180.315536,
   "7e636e498708": 1797401180.315537,
   "fef31bebee17": 1797401180.315538,
-  "669f47096755": 1797411211.878348
+  "669f47096755": 1797411211.878348,
+  "89cbeda08157": 1797412124.509533
  },
  "queue": [
   {
@@ -784,6 +784,41 @@
    "type": "story",
    "files": [
     "stories/20261216-669f47096755.jpg"
+   ]
+  },
+  {
+   "id": "89cbeda08157",
+   "headline": "Ochikobore Eji Minarai no Shounen adapté en anime",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/le-manga-ochikobore-eji-minarai-no-shounen-adapte-en-anime/",
+   "work": "",
+   "key": [
+    "eji",
+    "minarai",
+    "no",
+    "ochikobore",
+    "shounen"
+   ],
+   "ts": 1797412126.091141,
+   "type": "post",
+   "files": [
+    "posts/20261216-89cbeda08157.jpg"
+   ],
+   "caption": "🎬 OCHIKOBORE EJI MINARAI NO SHOUNEN ADAPTÉ EN ANIME\n\nIl s’agit d’une série animée. Plus d’informations prochainement. Alors que la guerre menace d’embraser la capitale du royaume, le jeune Il traîne une réputation désastreuse : simple apprenti garde jugé totalement incompétent et paresseux, il est la risée de ses pairs et s’en remet constamment à sa demi-sœur pour couvrir ses échecs au quotidien. (via Adala News)\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Ochikobore Eji Minarai no Shounen adapté en anime",
+   "visual": "visuals/20261216-89cbeda08157.jpg"
+  },
+  {
+   "id": "89cbeda08157",
+   "headline": "Ochikobore Eji Minarai no Shounen adapté en anime",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/le-manga-ochikobore-eji-minarai-no-shounen-adapte-en-anime/",
+   "work": "",
+   "key": null,
+   "ts": 1797412126.091141,
+   "type": "story",
+   "files": [
+    "stories/20261216-89cbeda08157.jpg"
    ]
   }
  ],
