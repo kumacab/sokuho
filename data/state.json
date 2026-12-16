@@ -816,15 +816,32 @@
    "files": [
     "stories/20261216-89cbeda08157.jpg"
    ]
+  },
+  {
+   "id": "car-upcoming-2026-W51",
+   "type": "carousel",
+   "headline": "🔥 ON VA PAS S'ENNUYER CET HIVER 2027 !",
+   "key": null,
+   "ts": 1797440439.817324,
+   "caption": "🔥 ON VA PAS S'ENNUYER CET HIVER 2027 !\n\nLes animes les plus attendus de la saison prochaine : MASHLE, Shangri-La Frontier, Ki ni Natteru Hito ga Otoko…, SAKAMOTO DAYS, THE ONE PIECE, Sekai Saikou no Ansatsusha… et d'autres à découvrir dans le carrousel.\n\n📌 Enregistre pour ne rien oublier\n💬 Lequel tu attends le plus ?\n\nDonnées : AniList · Visuels © leurs ayants droit\n\n#animehiver2027 #animefr #animes #manga #otaku",
+   "files": [
+    "carousels/20261216-2026-W51-upcoming-0.jpg",
+    "carousels/20261216-2026-W51-upcoming-1.jpg",
+    "carousels/20261216-2026-W51-upcoming-2.jpg",
+    "carousels/20261216-2026-W51-upcoming-3.jpg",
+    "carousels/20261216-2026-W51-upcoming-4.jpg",
+    "carousels/20261216-2026-W51-upcoming-5.jpg",
+    "carousels/20261216-2026-W51-upcoming-6.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797440402.7395504,
+ "ig_pause_until": 1797442254.1545877,
  "carousels_done": {
-  "upcoming": "2026-W50",
+  "upcoming": "2026-W51",
   "movies": "2026-W50",
   "countdown": "2026-W50",
   "week": "2026-W51"
