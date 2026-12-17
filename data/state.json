@@ -389,7 +389,8 @@
   "6e92858c80a1": 1797500701.788452,
   "afed9798781a": 1797500701.788453,
   "5d28ce51fa2e": 1797500701.788453,
-  "2e3a6becb9ce": 1797500701.788454
+  "2e3a6becb9ce": 1797500701.788454,
+  "955939afe196": 1797502528.119541
  },
  "queue": [
   {
@@ -804,6 +805,46 @@
    "type": "story",
    "files": [
     "stories/20261217-2e3a6becb9ce.jpg"
+   ]
+  },
+  {
+   "id": "955939afe196",
+   "headline": "Omae, Tanuki ni Narane ka? : Diffusion en juillet 2027 et premier Visuel",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/17/omae-tanuki-ni-narane-ka-juillet-2027-visuel-casting",
+   "work": "Omae, Tanuki ni Narane ka?",
+   "key": [
+    "2027",
+    "diffusion",
+    "juillet",
+    "ka",
+    "narane",
+    "ni",
+    "omae",
+    "premier",
+    "tanuki",
+    "visuel"
+   ],
+   "ts": 1797502528.758476,
+   "type": "post",
+   "files": [
+    "posts/20261217-955939afe196.jpg"
+   ],
+   "caption": "🎬 OMAE, TANUKI NI NARANE KA? : DIFFUSION EN JUILLET 2027 ET PREMIER VISUEL\n\nLe site web de l'adaptation animée du manga de Tomo Nagawa, Omae, Tanuki ni Narane ka ? ( Voudrais-tu devenir un tanuki ? ), a annoncé que la diffusion au Japon débutera en juillet 2027, en même temps que la révélation d'un premier visuel et des deux voix principales. (via Crunchyroll News)\n\n📅 Date : juillet 2027\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : Omae, Tanuki ni Narane ka?\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’Omae, Tanuki ni Narane ka? et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#OmaeTanukiNiNaraneKa #anime #animefr #japanime #manga",
+   "alt": "ANIME — Omae, Tanuki ni Narane ka? : Diffusion en juillet 2027 et premier Visuel",
+   "visual": "visuals/20261217-955939afe196.jpg"
+  },
+  {
+   "id": "955939afe196",
+   "headline": "Omae, Tanuki ni Narane ka? : Diffusion en juillet 2027 et premier Visuel",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/17/omae-tanuki-ni-narane-ka-juillet-2027-visuel-casting",
+   "work": "Omae, Tanuki ni Narane ka?",
+   "key": null,
+   "ts": 1797502528.758476,
+   "type": "story",
+   "files": [
+    "stories/20261217-955939afe196.jpg"
    ]
   }
  ],
