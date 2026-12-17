@@ -390,7 +390,8 @@
   "2e3a6becb9ce": 1797500701.788454,
   "955939afe196": 1797502528.119541,
   "6c436daeaf3a": 1797545596.694187,
-  "86ef7d15d4bf": 1797545596.694189
+  "86ef7d15d4bf": 1797545596.694189,
+  "d01ddc1c8941": 1797547421.415875
  },
  "queue": [
   {
@@ -802,13 +803,52 @@
    "files": [
     "stories/20261217-86ef7d15d4bf.jpg"
    ]
+  },
+  {
+   "id": "d01ddc1c8941",
+   "headline": "The Wrong Way to Use Healing Magic : la saison 2 sortira en juillet 2027",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-the-wrong-way-to-use-healing-magic-saison-2-date-sortie/",
+   "work": "The Wrong Way to Use Healing Magic",
+   "key": [
+    "2027",
+    "healing",
+    "juillet",
+    "magic",
+    "sortira",
+    "to",
+    "use",
+    "way",
+    "wrong"
+   ],
+   "ts": 1797547422.926856,
+   "type": "post",
+   "files": [
+    "posts/20261217-d01ddc1c8941.jpg"
+   ],
+   "caption": "🎬 THE WRONG WAY TO USE HEALING MAGIC : LA SAISON 2 SORTIRA EN JUILLET 2027\n\nCette suite, toujours produite par les studios Add et Shin-Ei Animation, entraînera Usato dans une nouvelle aventure au-delà des frontières du royaume. Diffusion sur Crunchyroll, première bande-annonce, intrigue et changement de comédienne pour le personnage de Rose : découvrez les dernières informations officielles concernant cette deuxième saison. (via Animotaku)\n\n📅 Date : Juillet 2027\n🎬 Studio : Add\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 13\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : The Wrong Way to Use Healing Magic\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de The Wrong Way to Use Healing Magic et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#TheWrongWayToUseHealingMagic #anime #animefr #japanime #manga",
+   "alt": "ANIME — The Wrong Way to Use Healing Magic : la saison 2 sortira en juillet 2027",
+   "visual": "visuals/20261217-d01ddc1c8941.jpg"
+  },
+  {
+   "id": "d01ddc1c8941",
+   "headline": "The Wrong Way to Use Healing Magic : la saison 2 sortira en juillet 2027",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-the-wrong-way-to-use-healing-magic-saison-2-date-sortie/",
+   "work": "The Wrong Way to Use Healing Magic",
+   "key": null,
+   "ts": 1797547422.926856,
+   "type": "story",
+   "files": [
+    "stories/20261217-d01ddc1c8941.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797547410.2527375,
+ "ig_pause_until": 1797549235.3371253,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W50",
