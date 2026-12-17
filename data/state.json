@@ -379,7 +379,17 @@
   "669f47096755": 1797411211.878348,
   "89cbeda08157": 1797412124.509533,
   "ec15aba06b2a": 1797455980.400591,
-  "bf421138cdd5": 1797456893.527742
+  "bf421138cdd5": 1797456893.527742,
+  "c70f792c5c34": 1797500701.788446,
+  "f515f1c05b77": 1797500701.788448,
+  "a0fbaa7168f0": 1797500701.788449,
+  "9d0524a7d2bd": 1797500701.78845,
+  "6f30e94c9370": 1797500701.788451,
+  "c8dd5a24e89c": 1797500701.788451,
+  "6e92858c80a1": 1797500701.788452,
+  "afed9798781a": 1797500701.788453,
+  "5d28ce51fa2e": 1797500701.788453,
+  "2e3a6becb9ce": 1797500701.788454
  },
  "queue": [
   {
@@ -790,6 +800,45 @@
    "type": "story",
    "files": [
     "stories/20261216-bf421138cdd5.jpg"
+   ]
+  },
+  {
+   "id": "2e3a6becb9ce",
+   "headline": "Makoto Shinkai dévoile son prochain long-métrage Window between us",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/17/makoto-shinkai-film-window-between-us-visuel-casting",
+   "work": "",
+   "key": [
+    "between",
+    "devoile",
+    "long",
+    "makoto",
+    "metrage",
+    "prochain",
+    "shinkai",
+    "us",
+    "window"
+   ],
+   "ts": 1797500702.620805,
+   "type": "post",
+   "files": [
+    "posts/20261217-2e3a6becb9ce.jpg"
+   ],
+   "caption": "🎬 MAKOTO SHINKAI DÉVOILE SON PROCHAIN LONG-MÉTRAGE WINDOW BETWEEN US\n\nImage via le compte X de Window between us Le prochain long-métrage de Makoto Shinkai a dévoilé aujourd’hui son titre, un premier visuel et le casting vocal principal. Intitulé Window between us, le film sortira au Japon en 2027, avec Kurumi Inagaki dans le rôle de la protagoniste Inaho. (via Crunchyroll News)\n\n📺 Diffusion : Crunchyroll\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Makoto Shinkai dévoile son prochain long-métrage Window between us",
+   "visual": "visuals/20261217-2e3a6becb9ce.jpg"
+  },
+  {
+   "id": "2e3a6becb9ce",
+   "headline": "Makoto Shinkai dévoile son prochain long-métrage Window between us",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/17/makoto-shinkai-film-window-between-us-visuel-casting",
+   "work": "",
+   "key": null,
+   "ts": 1797500702.620805,
+   "type": "story",
+   "files": [
+    "stories/20261217-2e3a6becb9ce.jpg"
    ]
   }
  ],
