@@ -389,7 +389,13 @@
   "2f961702f847": 1797590450.554072,
   "cce5b46e8729": 1797590450.554073,
   "87b004b3c521": 1797590450.554073,
-  "62b2b86b3888": 1797592305.829904
+  "62b2b86b3888": 1797592305.829904,
+  "221c3deda0fc": 1797634638.698157,
+  "a67e74d1076c": 1797634638.698159,
+  "f1f4bb18aee5": 1797634638.698161,
+  "c0bbf4d7b225": 1797634638.698162,
+  "b8d4efbc2ddc": 1797634638.698163,
+  "252440ec0942": 1797634638.698165
  },
  "queue": [
   {
@@ -821,13 +827,50 @@
     "carousels/20261218-2026-W51-movies-8.jpg",
     "carousels/20261218-2026-W51-movies-9.jpg"
    ]
+  },
+  {
+   "id": "252440ec0942",
+   "headline": "L’anime La Fiancée du maître des portails s’offre un Nouveau Trailer et…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-la-fiancee-du-maitre-des-portails-nouveau-trailer/",
+   "work": "",
+   "key": [
+    "ending",
+    "fiancee",
+    "maisondes",
+    "maitre",
+    "offre",
+    "portails",
+    "revele"
+   ],
+   "ts": 1797634640.183397,
+   "type": "post",
+   "files": [
+    "posts/20261218-252440ec0942.jpg"
+   ],
+   "caption": "🎬 L’ANIME LA FIANCÉE DU MAÎTRE DES PORTAILS S’OFFRE UN NOUVEAU TRAILER ET…\n\nEn parallèle, une nouvelle affiche promotionnelle a également été dévoilée et l’identité des artistes en charge de l’ending a été révélée. C’est le groupe MAISONdes qui interprétera la chanson de fin, intitulée Koishiteru feat. (via Animotaku)\n\n📅 Date : 6 janvier 2027\n📺 Diffusion : Netflix\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — L’anime La Fiancée du maître des portails s’offre un Nouveau Trailer et…",
+   "visual": "visuals/20261218-252440ec0942.jpg"
+  },
+  {
+   "id": "252440ec0942",
+   "headline": "L’anime La Fiancée du maître des portails s’offre un Nouveau Trailer et…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-la-fiancee-du-maitre-des-portails-nouveau-trailer/",
+   "work": "",
+   "key": null,
+   "ts": 1797634640.183397,
+   "type": "story",
+   "files": [
+    "stories/20261218-252440ec0942.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797634608.5330462,
+ "ig_pause_until": 1797636452.6968732,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W51",
