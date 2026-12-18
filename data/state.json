@@ -382,7 +382,18 @@
   "955939afe196": 1797502528.119541,
   "6c436daeaf3a": 1797545596.694187,
   "86ef7d15d4bf": 1797545596.694189,
-  "d01ddc1c8941": 1797547421.415875
+  "d01ddc1c8941": 1797547421.415875,
+  "897ac55cdee4": 1797590450.554066,
+  "9930884ef85f": 1797590450.554068,
+  "b271f3f7b497": 1797590450.554069,
+  "7f7646a86dcb": 1797590450.55407,
+  "6dc691325c59": 1797590450.554071,
+  "208d62d60dfb": 1797590450.554071,
+  "e1394041d135": 1797590450.554072,
+  "7a12087bf1de": 1797590450.554072,
+  "2f961702f847": 1797590450.554072,
+  "cce5b46e8729": 1797590450.554073,
+  "87b004b3c521": 1797590450.554073
  },
  "queue": [
   {
@@ -798,13 +809,48 @@
    "files": [
     "stories/20261217-d01ddc1c8941.jpg"
    ]
+  },
+  {
+   "id": "87b004b3c521",
+   "headline": "Charisma présente Rikai Kusanagi dans un nouveau Trailer",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/18/charisma-trailer-personnage-rikai-kusanagi",
+   "work": "",
+   "key": [
+    "charisma",
+    "dans",
+    "kusanagi",
+    "presente",
+    "rikai"
+   ],
+   "ts": 1797590451.173416,
+   "type": "post",
+   "files": [
+    "posts/20261218-87b004b3c521.jpg"
+   ],
+   "caption": "🎬 CHARISMA PRÉSENTE RIKAI KUSANAGI DANS UN NOUVEAU TRAILER\n\nUn nouveau colocataire charismatique fait son apparition dans l'anime à venir Charisma ! L'adaptation multimédia présente Rikai Kusanagi dans une nouvelle bande-annonce consacrée aux personnages. Rikai possède le Charisma de l'ordre et ne tolérera aucune erreur de la part de ses colocataires. (via Crunchyroll News)\n\n📺 Diffusion : YouTube\n\n💬 Note ta hype sur 10 👇\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Charisma présente Rikai Kusanagi dans un nouveau Trailer",
+   "visual": "visuals/20261218-87b004b3c521.jpg"
+  },
+  {
+   "id": "87b004b3c521",
+   "headline": "Charisma présente Rikai Kusanagi dans un nouveau Trailer",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/18/charisma-trailer-personnage-rikai-kusanagi",
+   "work": "",
+   "key": null,
+   "ts": 1797590451.173416,
+   "type": "story",
+   "files": [
+    "stories/20261218-87b004b3c521.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797590420.5248337,
+ "ig_pause_until": 1797592263.4793093,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W50",
