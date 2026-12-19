@@ -786,43 +786,6 @@
    ]
   },
   {
-   "id": "252440ec0942",
-   "headline": "L’anime La Fiancée du maître des portails s’offre un Nouveau Trailer et…",
-   "category": "ANIME",
-   "link": "https://animotaku.fr/actualite/anime-la-fiancee-du-maitre-des-portails-nouveau-trailer/",
-   "work": "",
-   "key": [
-    "ending",
-    "fiancee",
-    "maisondes",
-    "maitre",
-    "offre",
-    "portails",
-    "revele"
-   ],
-   "ts": 1797634640.183397,
-   "type": "post",
-   "files": [
-    "posts/20261218-252440ec0942.jpg"
-   ],
-   "caption": "🎬 L’ANIME LA FIANCÉE DU MAÎTRE DES PORTAILS S’OFFRE UN NOUVEAU TRAILER ET…\n\nEn parallèle, une nouvelle affiche promotionnelle a également été dévoilée et l’identité des artistes en charge de l’ending a été révélée. C’est le groupe MAISONdes qui interprétera la chanson de fin, intitulée Koishiteru feat. (via Animotaku)\n\n📅 Date : 6 janvier 2027\n📺 Diffusion : Netflix\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — L’anime La Fiancée du maître des portails s’offre un Nouveau Trailer et…",
-   "visual": "visuals/20261218-252440ec0942.jpg"
-  },
-  {
-   "id": "252440ec0942",
-   "headline": "L’anime La Fiancée du maître des portails s’offre un Nouveau Trailer et…",
-   "category": "ANIME",
-   "link": "https://animotaku.fr/actualite/anime-la-fiancee-du-maitre-des-portails-nouveau-trailer/",
-   "work": "",
-   "key": null,
-   "ts": 1797634640.183397,
-   "type": "story",
-   "files": [
-    "stories/20261218-252440ec0942.jpg"
-   ]
-  },
-  {
    "id": "744807d00f29",
    "headline": "Bride of the Barrier Master : Nouveaux Trailer, Visuel et voix",
    "category": "ANIME",
@@ -857,17 +820,37 @@
    "files": [
     "stories/20261218-744807d00f29.jpg"
    ]
+  },
+  {
+   "id": "car-countdown-2026-W51",
+   "type": "carousel",
+   "headline": "⏳ LE DÉCOMPTE EST LANCÉ !",
+   "key": null,
+   "ts": 1797678680.157029,
+   "caption": "⏳ LE DÉCOMPTE EST LANCÉ !\n\nLes animes qui démarrent dans les prochaines semaines, du plus proche au plus lointain.\n\n📌 Enregistre pour suivre le décompte\n💬 Lequel tu attends le plus ?\n\nDonnées : AniList · Visuels © leurs ayants droit\n\n#anime #animefr #nouvelanime #manga #otaku",
+   "files": [
+    "carousels/20261219-2026-W51-countdown-0.jpg",
+    "carousels/20261219-2026-W51-countdown-1.jpg",
+    "carousels/20261219-2026-W51-countdown-2.jpg",
+    "carousels/20261219-2026-W51-countdown-3.jpg",
+    "carousels/20261219-2026-W51-countdown-4.jpg",
+    "carousels/20261219-2026-W51-countdown-5.jpg",
+    "carousels/20261219-2026-W51-countdown-6.jpg",
+    "carousels/20261219-2026-W51-countdown-7.jpg",
+    "carousels/20261219-2026-W51-countdown-8.jpg",
+    "carousels/20261219-2026-W51-countdown-9.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797678648.9521642,
+ "ig_pause_until": 1797680493.4983227,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W51",
-  "countdown": "2026-W50",
+  "countdown": "2026-W51",
   "week": "2026-W51"
  },
  "ig_user_id": "17841459944087335"
