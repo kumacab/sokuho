@@ -387,7 +387,18 @@
   "c0bbf4d7b225": 1797634638.698162,
   "b8d4efbc2ddc": 1797634638.698163,
   "252440ec0942": 1797634638.698165,
-  "744807d00f29": 1797636471.868347
+  "744807d00f29": 1797636471.868347,
+  "8c92614e014a": 1797679605.672241,
+  "ea33935c86ee": 1797679605.672242,
+  "fbda56732562": 1797679605.672243,
+  "796179e11646": 1797679605.672244,
+  "50b5241e8a78": 1797679605.672245,
+  "490c18a32a1e": 1797679605.672245,
+  "2a8d54adbc44": 1797679605.672245,
+  "afed60bdb995": 1797679605.672246,
+  "09bf665f0a21": 1797679605.672247,
+  "9aeac98633ca": 1797679605.672247,
+  "0295bd4de31e": 1797679605.672247
  },
  "queue": [
   {
@@ -839,6 +850,43 @@
     "carousels/20261219-2026-W51-countdown-7.jpg",
     "carousels/20261219-2026-W51-countdown-8.jpg",
     "carousels/20261219-2026-W51-countdown-9.jpg"
+   ]
+  },
+  {
+   "id": "0295bd4de31e",
+   "headline": "Akari The Final Boss Girl sera adapté en anime et disponible sur…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/19/akari-the-final-boss-girl-annonce-adaptation-streaming-crunchyroll",
+   "work": "",
+   "key": [
+    "akari",
+    "boss",
+    "crunchyroll",
+    "disponible",
+    "final",
+    "girl",
+    "sera"
+   ],
+   "ts": 1797679606.238232,
+   "type": "post",
+   "files": [
+    "posts/20261219-0295bd4de31e.jpg"
+   ],
+   "caption": "🎬 AKARI THE FINAL BOSS GIRL SERA ADAPTÉ EN ANIME ET DISPONIBLE SUR…\n\nLe site web et les réseaux sociaux de l'anime Akari The Final Boss Girl ont vu le jour, avec la mise en ligne d’une bande-annonce et d’un visuel, parallèlement à l’annonce. Le casting vocal et le staff principal de la série ont également été dévoilés. (via Crunchyroll News)\n\n📺 Diffusion : Crunchyroll\n\n💬 Note ta hype sur 10 👇\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Akari The Final Boss Girl sera adapté en anime et disponible sur…",
+   "visual": "visuals/20261219-0295bd4de31e.jpg"
+  },
+  {
+   "id": "0295bd4de31e",
+   "headline": "Akari The Final Boss Girl sera adapté en anime et disponible sur…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/19/akari-the-final-boss-girl-annonce-adaptation-streaming-crunchyroll",
+   "work": "",
+   "key": null,
+   "ts": 1797679606.238232,
+   "type": "story",
+   "files": [
+    "stories/20261219-0295bd4de31e.jpg"
    ]
   }
  ],
