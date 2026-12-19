@@ -393,7 +393,32 @@
   "09bf665f0a21": 1797679605.672247,
   "9aeac98633ca": 1797679605.672247,
   "0295bd4de31e": 1797679605.672247,
-  "e86e8ea3f6c1": 1797681443.836118
+  "e86e8ea3f6c1": 1797681443.836118,
+  "346fd75d8ac2": 1797724510.178853,
+  "b656cfbd64f3": 1797724510.178855,
+  "c615f6292fac": 1797724510.178857,
+  "5e1f3f32c0c6": 1797724510.178858,
+  "574bbb41b8f9": 1797724510.178859,
+  "82d672b09b9e": 1797724510.178859,
+  "57af2e9f9765": 1797724510.17886,
+  "1e87c92087e0": 1797724510.178861,
+  "977e95fe1631": 1797724510.178861,
+  "947bee4915dd": 1797724510.178862,
+  "13488848d167": 1797724510.178862,
+  "ee11d5d0f476": 1797724510.178863,
+  "8976576343e8": 1797724510.178864,
+  "6415f4f1fa2e": 1797724510.178864,
+  "b88f4619bc30": 1797724510.178865,
+  "503b4e9e7ab1": 1797724510.178866,
+  "f188cee47247": 1797724510.178866,
+  "83319b9805e0": 1797724510.178867,
+  "a230099849ce": 1797724510.178867,
+  "65b8c83ebb2e": 1797724510.178868,
+  "83d13d463957": 1797724510.178869,
+  "78f380d7f55a": 1797724510.178869,
+  "15ed498cbb41": 1797724510.17887,
+  "d3d7a15c33d1": 1797724510.17887,
+  "bc31d777e19b": 1797724510.178871
  },
  "queue": [
   {
@@ -848,13 +873,44 @@
    "files": [
     "stories/20261219-e86e8ea3f6c1.jpg"
    ]
+  },
+  {
+   "id": "bc31d777e19b",
+   "headline": "Kagurabachi : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/kagurabachi-premier-trailer-officiel-casting-vocal-3-avril-2027-anime/",
+   "work": "Kagurabachi",
+   "key": [
+    "kagurabachi"
+   ],
+   "ts": 1797724511.42745,
+   "type": "post",
+   "files": [
+    "posts/20261219-bc31d777e19b.jpg"
+   ],
+   "caption": "🎬 KAGURABACHI : TOUTES LES NOUVELLES INFOS\n\nUne bande-annonce nerveuse et sanglante qui lève également le voile sur le casting vocal principal et l’équipe technique complète réunie chez Cypic (Cygames Pictures). La série animée Kagurabachi débutera le 3 avril 2027. (via Adala News)\n\n📅 Date : 3 avril 2027\n🎬 Studio : Cypic\n🎥 Réalisation : Tetsuya Takeuchi\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Kagurabachi\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Kagurabachi et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#Kagurabachi #anime #animefr #japanime #manga",
+   "alt": "ANIME — Kagurabachi : toutes les nouvelles infos",
+   "visual": "visuals/20261219-bc31d777e19b.jpg"
+  },
+  {
+   "id": "bc31d777e19b",
+   "headline": "Kagurabachi : toutes les nouvelles infos",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/kagurabachi-premier-trailer-officiel-casting-vocal-3-avril-2027-anime/",
+   "work": "Kagurabachi",
+   "key": null,
+   "ts": 1797724511.42745,
+   "type": "story",
+   "files": [
+    "stories/20261219-bc31d777e19b.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797724485.873948,
+ "ig_pause_until": 1797726323.099793,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W51",
