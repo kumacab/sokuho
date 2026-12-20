@@ -411,7 +411,8 @@
   "d3d7a15c33d1": 1797724510.17887,
   "bc31d777e19b": 1797724510.178871,
   "03078008813f": 1797746528.974362,
-  "9c81806bcada": 1797746528.974364
+  "9c81806bcada": 1797746528.974364,
+  "9b612c916a98": 1797769447.644246
  },
  "queue": [
   {
@@ -860,6 +861,43 @@
    "type": "story",
    "files": [
     "stories/20261220-9c81806bcada.jpg"
+   ]
+  },
+  {
+   "id": "9b612c916a98",
+   "headline": "Reborn! : un nouvel anime officiellement annoncé",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/reborn-nouvel-anime-annonce/",
+   "work": "Reborn!",
+   "key": [
+    "20",
+    "ans",
+    "apres",
+    "debuts",
+    "officiellement",
+    "reborn",
+    "serie"
+   ],
+   "ts": 1797769449.029934,
+   "type": "post",
+   "files": [
+    "posts/20261220-9b612c916a98.jpg"
+   ],
+   "caption": "🎬 REBORN! : UN NOUVEL ANIME OFFICIELLEMENT ANNONCÉ\n\nSi de nombreux fans espèrent un remake de Reborn!, la nature exacte de ce nouveau projet n’a pas encore été précisée. Sa date de sortie, son format et son équipe de production restent également à déterminer. (via Animotaku)\n\n📅 Date : Hiver 2027\n🎬 Studio : Artland\n📺 Diffusion : Crunchyroll, ADN\n🔢 Épisodes : 203\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : Reborn!\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Reborn! et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#Reborn #anime #animefr #japanime #manga",
+   "alt": "ANIME — Reborn! : un nouvel anime officiellement annoncé",
+   "visual": "visuals/20261220-9b612c916a98.jpg"
+  },
+  {
+   "id": "9b612c916a98",
+   "headline": "Reborn! : un nouvel anime officiellement annoncé",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/reborn-nouvel-anime-annonce/",
+   "work": "Reborn!",
+   "key": null,
+   "ts": 1797769449.029934,
+   "type": "story",
+   "files": [
+    "stories/20261220-9b612c916a98.jpg"
    ]
   }
  ],
