@@ -412,7 +412,11 @@
   "bc31d777e19b": 1797724510.178871,
   "03078008813f": 1797746528.974362,
   "9c81806bcada": 1797746528.974364,
-  "9b612c916a98": 1797769447.644246
+  "9b612c916a98": 1797769447.644246,
+  "1c742f4d066e": 1797790827.757443,
+  "3babc346e4ed": 1797790827.757445,
+  "ec01180f52ee": 1797790827.757447,
+  "bc67f5e0d55f": 1797790827.757448
  },
  "queue": [
   {
@@ -866,13 +870,49 @@
    "files": [
     "stories/20261220-9b612c916a98.jpg"
    ]
+  },
+  {
+   "id": "bc67f5e0d55f",
+   "headline": "Black Clover Saison 2 : Visuel de combat pour Yami et Nacht",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/20/black-clover-saison-2-video-speciale-visuel-yami-nacht",
+   "work": "Black Clover Saison 2",
+   "key": [
+    "black",
+    "clover",
+    "combat",
+    "nacht",
+    "visuel",
+    "yami"
+   ],
+   "ts": 1797790828.373819,
+   "type": "post",
+   "files": [
+    "posts/20261220-bc67f5e0d55f.jpg"
+   ],
+   "caption": "🎬 BLACK CLOVER SAISON 2 : VISUEL DE COMBAT POUR YAMI ET NACHT\n\nUn nouveau visuel illustrant un combat acharné de la saison 2 de Black Clover vient d'être dévoilé, accompagné d'une vidéo spéciale. Cette fois-ci, Yami et Nacht sont à l'honneur, mettant en avant leur affrontement contre Lucifero. (via Crunchyroll News)\n\n🎬 Studio : Pierrot\n🎥 Réalisation : Tatsuya Yoshihara\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 170\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : Black Clover Saison 2\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Black Clover Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#BlackCloverSaison2 #anime #animefr #japanime #manga",
+   "alt": "ANIME — Black Clover Saison 2 : Visuel de combat pour Yami et Nacht",
+   "visual": "visuals/20261220-bc67f5e0d55f.jpg"
+  },
+  {
+   "id": "bc67f5e0d55f",
+   "headline": "Black Clover Saison 2 : Visuel de combat pour Yami et Nacht",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/20/black-clover-saison-2-video-speciale-visuel-yami-nacht",
+   "work": "Black Clover Saison 2",
+   "key": null,
+   "ts": 1797790828.373819,
+   "type": "story",
+   "files": [
+    "stories/20261220-bc67f5e0d55f.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797790797.9659257,
+ "ig_pause_until": 1797792640.7864432,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W51",
