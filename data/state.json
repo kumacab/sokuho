@@ -411,7 +411,36 @@
   "1c742f4d066e": 1797790827.757443,
   "3babc346e4ed": 1797790827.757445,
   "ec01180f52ee": 1797790827.757447,
-  "bc67f5e0d55f": 1797790827.757448
+  "bc67f5e0d55f": 1797790827.757448,
+  "28317331ae3b": 1797833257.41804,
+  "e9426d267a6e": 1797833257.418042,
+  "8270bcc2b5c9": 1797833257.418043,
+  "aee52e49bbb3": 1797833257.418044,
+  "226e6e141faf": 1797833257.418044,
+  "a0ecbb57a7d4": 1797833257.418045,
+  "42e0a3662668": 1797833257.418045,
+  "721b62efbb6c": 1797833257.418046,
+  "4741d0d6e885": 1797833257.418046,
+  "e7b66893d466": 1797833257.418047,
+  "3de123ae43f7": 1797833257.418047,
+  "e1df96d6811f": 1797833257.418048,
+  "8c2d4ac6f83d": 1797833257.418048,
+  "7614613d7f53": 1797833257.418049,
+  "944b0f4e2e06": 1797833257.418049,
+  "638d8c3a0947": 1797833257.41805,
+  "3a8ba549b68a": 1797833257.41805,
+  "77d6e9644928": 1797833257.418051,
+  "7191f85b9cb5": 1797833257.418052,
+  "7f9901d9ac3f": 1797833257.418053,
+  "bc68f7c60539": 1797833257.418053,
+  "875f5a37363d": 1797833257.418054,
+  "43c255391cd2": 1797833257.418055,
+  "ab6ae19496fd": 1797833257.418055,
+  "63792f6d6977": 1797833257.418056,
+  "69f5df41777b": 1797833257.418056,
+  "33d15213912e": 1797833257.418057,
+  "c8f804e8227e": 1797833257.418058,
+  "61013a5c9ae7": 1797833257.418058
  },
  "queue": [
   {
@@ -864,13 +893,49 @@
    "files": [
     "stories/20261220-bc67f5e0d55f.jpg"
    ]
+  },
+  {
+   "id": "61013a5c9ae7",
+   "headline": "L’anime Though I Am an Inept Villainess Part 2, en Trailer 2",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/though-i-am-an-inept-villainess-part-2-second-trailer-10-janvier-2027-anime/",
+   "work": "Though I Am an Inept Villainess",
+   "key": [
+    "am",
+    "an",
+    "inept",
+    "part",
+    "though",
+    "villainess"
+   ],
+   "ts": 1797833259.336048,
+   "type": "post",
+   "files": [
+    "posts/20261221-61013a5c9ae7.jpg"
+   ],
+   "caption": "🎬 L’ANIME THOUGH I AM AN INEPT VILLAINESS PART 2, EN TRAILER 2\n\nLa série animée Though I Am an Inept Villainess reprend le 10 janvier 2027 avec l’ épisode 12, faisant suite aux 11 épisodes de la première partie diffusés en avril 2026. Grâce aux efforts conjugués de Reirin Kou et Keigetsu Shu, l’affaire de la malédiction qui secouait le palais intérieur est désormais résolue. (via Adala News)\n\n📅 Date : 10 janvier 2027\n🎬 Studio : Doga Kobo\n🎥 Réalisation : Mitsue Yamazaki\n🔢 Épisodes : 11\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : Though I Am an Inept Villainess\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Though I Am an Inept Villainess et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#ThoughIAmAnIneptVillainess #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime Though I Am an Inept Villainess Part 2, en Trailer 2",
+   "visual": "visuals/20261221-61013a5c9ae7.jpg"
+  },
+  {
+   "id": "61013a5c9ae7",
+   "headline": "L’anime Though I Am an Inept Villainess Part 2, en Trailer 2",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/though-i-am-an-inept-villainess-part-2-second-trailer-10-janvier-2027-anime/",
+   "work": "Though I Am an Inept Villainess",
+   "key": null,
+   "ts": 1797833259.336048,
+   "type": "story",
+   "files": [
+    "stories/20261221-61013a5c9ae7.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797813000.118057,
+ "ig_pause_until": 1797835072.7851272,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W51",
