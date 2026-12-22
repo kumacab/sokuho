@@ -440,7 +440,9 @@
   "af704dafd547": 1797923279.009001,
   "cebaa8458cea": 1797928779.806793,
   "42901c18c803": 1797938873.247467,
-  "6f4c35250e70": 1797973814.10996
+  "6f4c35250e70": 1797973814.10996,
+  "8656d7993631": 1797982993.613513,
+  "3d9d123c89c5": 1797982993.613718
  },
  "queue": [
   {
@@ -908,6 +910,41 @@
    "type": "story",
    "files": [
     "stories/20261222-6f4c35250e70.jpg"
+   ]
+  },
+  {
+   "id": "3d9d123c89c5",
+   "headline": "The Legend of Zelda : 1er Trailer pour le film live-action",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/22/the-legend-of-zelda-film-live-action-trailer-1",
+   "work": "The Legend of Zelda",
+   "key": [
+    "1er",
+    "action",
+    "legend",
+    "live",
+    "zelda"
+   ],
+   "ts": 1797982994.500168,
+   "type": "post",
+   "files": [
+    "posts/20261222-3d9d123c89c5.jpg"
+   ],
+   "caption": "🎬 THE LEGEND OF ZELDA : 1ER TRAILER POUR LE FILM LIVE-ACTION\n\nAvertissement : Crunchyroll est une coentreprise gérée de manière indépendante entre Sony Pictures Entertainment (basé aux États-Unis) et Aniplex (basé au Japon). Shigeru Miyamoto, créateur de Zelda, a animé ce soir un Nintendo Direct au cours duquel il a dévoilé la première bande-annonce du film live-action The Legend of Zelda. (via Crunchyroll News)\n\n📅 Date : 30 avril 2027\n📺 Diffusion : Crunchyroll, YouTube\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : The Legend of Zelda\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de The Legend of Zelda et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#TheLegendOfZelda #anime #animefr #japanime #manga",
+   "alt": "ANIME — The Legend of Zelda : 1er Trailer pour le film live-action",
+   "visual": "visuals/20261222-3d9d123c89c5.jpg"
+  },
+  {
+   "id": "3d9d123c89c5",
+   "headline": "The Legend of Zelda : 1er Trailer pour le film live-action",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/22/the-legend-of-zelda-film-live-action-trailer-1",
+   "work": "The Legend of Zelda",
+   "key": null,
+   "ts": 1797982994.500168,
+   "type": "story",
+   "files": [
+    "stories/20261222-3d9d123c89c5.jpg"
    ]
   }
  ],
