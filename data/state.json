@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e1b3c3c616f3": 1795390060.602423,
   "284a872a6851": 1795432066.382456,
   "b0b8b9fff081": 1795432066.382458,
   "36568c237bed": 1795432066.38246,
@@ -878,44 +877,6 @@
    ]
   },
   {
-   "id": "42901c18c803",
-   "headline": "THE CROW : Le Donghua sortira en version japonaise simultanée au…",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/22/the-crow-donghua-printemps-2027-doublage-japonais-casting",
-   "work": "THE CROW",
-   "key": [
-    "2027",
-    "crow",
-    "donghua",
-    "japonaise",
-    "printemps",
-    "simultanee",
-    "sortira",
-    "version"
-   ],
-   "ts": 1797938874.130373,
-   "type": "post",
-   "files": [
-    "posts/20261222-42901c18c803.jpg"
-   ],
-   "caption": "🎬 THE CROW : LE DONGHUA SORTIRA EN VERSION JAPONAISE SIMULTANÉE AU…\n\nUn site web japonais et un compte X dédiés à THE CROW ont été lancés aujourd’hui, révélant qu’une version doublée en japonais de ce donghua d’horreur et d’action fantastique sortira en même temps que la version originale chinoise au printemps 2027. (via Crunchyroll News)\n\n📅 Date : printemps 2027\n🎬 Studio : Lychee Time\n🔢 Épisodes : 13\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : THE CROW\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de THE CROW et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#THECROW #anime #animefr #japanime #manga",
-   "alt": "ANIME — THE CROW : Le Donghua sortira en version japonaise simultanée au…",
-   "visual": "visuals/20261222-42901c18c803.jpg"
-  },
-  {
-   "id": "42901c18c803",
-   "headline": "THE CROW : Le Donghua sortira en version japonaise simultanée au…",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/22/the-crow-donghua-printemps-2027-doublage-japonais-casting",
-   "work": "THE CROW",
-   "key": null,
-   "ts": 1797938874.130373,
-   "type": "story",
-   "files": [
-    "stories/20261222-42901c18c803.jpg"
-   ]
-  },
-  {
    "id": "6f4c35250e70",
    "headline": "Le manhwa Une réincarnation presque ordinaire sera adapté en anime",
    "category": "ANIME",
@@ -954,7 +915,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1797982045.9919562,
+ "ig_pause_until": 1797983878.713539,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W51",
