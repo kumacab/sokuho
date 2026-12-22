@@ -440,7 +440,8 @@
   "58dc23f8743d": 1797923279.008999,
   "c8f7cea4cba0": 1797923279.009,
   "af704dafd547": 1797923279.009001,
-  "cebaa8458cea": 1797928779.806793
+  "cebaa8458cea": 1797928779.806793,
+  "42901c18c803": 1797938873.247467
  },
  "queue": [
   {
@@ -909,6 +910,44 @@
    "type": "story",
    "files": [
     "stories/20261222-cebaa8458cea.jpg"
+   ]
+  },
+  {
+   "id": "42901c18c803",
+   "headline": "THE CROW : Le Donghua sortira en version japonaise simultanée au…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/22/the-crow-donghua-printemps-2027-doublage-japonais-casting",
+   "work": "THE CROW",
+   "key": [
+    "2027",
+    "crow",
+    "donghua",
+    "japonaise",
+    "printemps",
+    "simultanee",
+    "sortira",
+    "version"
+   ],
+   "ts": 1797938874.130373,
+   "type": "post",
+   "files": [
+    "posts/20261222-42901c18c803.jpg"
+   ],
+   "caption": "🎬 THE CROW : LE DONGHUA SORTIRA EN VERSION JAPONAISE SIMULTANÉE AU…\n\nUn site web japonais et un compte X dédiés à THE CROW ont été lancés aujourd’hui, révélant qu’une version doublée en japonais de ce donghua d’horreur et d’action fantastique sortira en même temps que la version originale chinoise au printemps 2027. (via Crunchyroll News)\n\n📅 Date : printemps 2027\n🎬 Studio : Lychee Time\n🔢 Épisodes : 13\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : THE CROW\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de THE CROW et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#THECROW #anime #animefr #japanime #manga",
+   "alt": "ANIME — THE CROW : Le Donghua sortira en version japonaise simultanée au…",
+   "visual": "visuals/20261222-42901c18c803.jpg"
+  },
+  {
+   "id": "42901c18c803",
+   "headline": "THE CROW : Le Donghua sortira en version japonaise simultanée au…",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/22/the-crow-donghua-printemps-2027-doublage-japonais-casting",
+   "work": "THE CROW",
+   "key": null,
+   "ts": 1797938874.130373,
+   "type": "story",
+   "files": [
+    "stories/20261222-42901c18c803.jpg"
    ]
   }
  ],
