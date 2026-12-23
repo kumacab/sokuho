@@ -442,7 +442,9 @@
   "42901c18c803": 1797938873.247467,
   "6f4c35250e70": 1797973814.10996,
   "8656d7993631": 1797982993.613513,
-  "3d9d123c89c5": 1797982993.613718
+  "3d9d123c89c5": 1797982993.613718,
+  "be74b1c7498b": 1798018840.830291,
+  "1b37f3d3a105": 1798018840.830294
  },
  "queue": [
   {
@@ -912,13 +914,50 @@
    "files": [
     "stories/20261222-3d9d123c89c5.jpg"
    ]
+  },
+  {
+   "id": "1b37f3d3a105",
+   "headline": "Mon bias est obsédé par moi ! adapté en anime · pour avril 2027",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-mon-bias-est-obsede-par-moi-date-sortie/",
+   "work": "",
+   "key": [
+    "2027",
+    "avril",
+    "bias",
+    "est",
+    "moi",
+    "mon",
+    "obsede"
+   ],
+   "ts": 1798018843.846533,
+   "type": "post",
+   "files": [
+    "posts/20261223-1b37f3d3a105.jpg"
+   ],
+   "caption": "🎬 MON BIAS EST OBSÉDÉ PAR MOI ! ADAPTÉ EN ANIME · POUR AVRIL 2027\n\nÀ l’occasion de cette annonce, un premier visuel promotionnel et un teaser spécial ont été présentés. Retrouvez dès maintenant les premières informations sur cette nouvelle comédie romantique centrée sur une joueuse un peu trop fan de son personnage favori… (via Animotaku)\n\n📅 Date : Avril 2027\n🎬 Studio : ZOON\n\n💬 Tu attendais cette annonce ?\n\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Mon bias est obsédé par moi ! adapté en anime · pour avril 2027",
+   "visual": "visuals/20261223-1b37f3d3a105.jpg"
+  },
+  {
+   "id": "1b37f3d3a105",
+   "headline": "Mon bias est obsédé par moi ! adapté en anime · pour avril 2027",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-mon-bias-est-obsede-par-moi-date-sortie/",
+   "work": "",
+   "key": null,
+   "ts": 1798018843.846533,
+   "type": "story",
+   "files": [
+    "stories/20261223-1b37f3d3a105.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798018800.9332879,
+ "ig_pause_until": 1798020658.6169214,
  "carousels_done": {
   "upcoming": "2026-W51",
   "movies": "2026-W51",
