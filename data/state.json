@@ -439,7 +439,11 @@
   "3d9d123c89c5": 1797982993.613718,
   "be74b1c7498b": 1798018840.830291,
   "1b37f3d3a105": 1798018840.830294,
-  "9d1cccaa6596": 1798027134.014605
+  "9d1cccaa6596": 1798027134.014605,
+  "3fea57ab00b1": 1798063866.567548,
+  "8748c400c6a4": 1798063866.56755,
+  "0831d250b71c": 1798063866.567551,
+  "8c9e2d07999e": 1798063866.567676
  },
  "queue": [
   {
@@ -933,6 +937,43 @@
     "carousels/20261223-2026-W52-upcoming-4.jpg",
     "carousels/20261223-2026-W52-upcoming-5.jpg",
     "carousels/20261223-2026-W52-upcoming-6.jpg"
+   ]
+  },
+  {
+   "id": "8c9e2d07999e",
+   "headline": "Sekiro: No Defeat sera diffusé dès le 6 janvier 2027",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/23/sekiro-no-defeat-date-diffusion-trailer",
+   "work": "Sekiro",
+   "key": [
+    "2027",
+    "defeat",
+    "diffuse",
+    "janvier",
+    "no",
+    "sekiro",
+    "sera"
+   ],
+   "ts": 1798063867.426822,
+   "type": "post",
+   "files": [
+    "posts/20261223-8c9e2d07999e.jpg"
+   ],
+   "caption": "🎬 SEKIRO: NO DEFEAT SERA DIFFUSÉ DÈS LE 6 JANVIER 2027\n\nLe site web et les réseaux sociaux de Sekiro: No Defeat, l'adaptation animée du jeu vidéo Sekiro: Shadows Die Twice développé par FromSoftware, ont annoncé aujourd'hui que la série de 8 épisodes sera diffusée au Japon à partir du 6 janvier 2027. (via Crunchyroll News)\n\n📅 Date : 6 janvier 2027\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 8\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Sekiro\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Sekiro et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#Sekiro #anime #animefr #japanime #manga",
+   "alt": "ANIME — Sekiro: No Defeat sera diffusé dès le 6 janvier 2027",
+   "visual": "visuals/20261223-8c9e2d07999e.jpg"
+  },
+  {
+   "id": "8c9e2d07999e",
+   "headline": "Sekiro: No Defeat sera diffusé dès le 6 janvier 2027",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/23/sekiro-no-defeat-date-diffusion-trailer",
+   "work": "Sekiro",
+   "key": null,
+   "ts": 1798063867.426822,
+   "type": "story",
+   "files": [
+    "stories/20261223-8c9e2d07999e.jpg"
    ]
   }
  ],
