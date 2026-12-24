@@ -448,7 +448,12 @@
   "7eaed9e05507": 1798108821.746154,
   "d27e49ab98ae": 1798108821.746154,
   "77a24b6705d5": 1798108821.746155,
-  "387c65b3f770": 1798108821.746156
+  "387c65b3f770": 1798108821.746156,
+  "fdcc190ff07c": 1798137265.905633,
+  "a5787e5b4bfa": 1798137265.905636,
+  "7f8217e1c9e9": 1798137265.905638,
+  "f7bedccd74fa": 1798137265.90564,
+  "3ef45ce74d12": 1798137265.905642
  },
  "queue": [
   {
@@ -932,6 +937,48 @@
    "type": "story",
    "files": [
     "stories/20261224-387c65b3f770.jpg"
+   ]
+  },
+  {
+   "id": "3ef45ce74d12",
+   "headline": "Fall in Love, You False Angels : l’anime du studio MAPPA sortira en…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-fall-in-love-you-false-angels-date-sortie/",
+   "work": "Fall in Love, You False Angels",
+   "key": [
+    "2027",
+    "angels",
+    "avril",
+    "fall",
+    "false",
+    "in",
+    "love",
+    "mappa",
+    "netflix",
+    "sortira",
+    "studio",
+    "you"
+   ],
+   "ts": 1798137267.253992,
+   "type": "post",
+   "files": [
+    "posts/20261224-3ef45ce74d12.jpg"
+   ],
+   "caption": "🎬 FALL IN LOVE, YOU FALSE ANGELS : L’ANIME DU STUDIO MAPPA SORTIRA EN…\n\nL’adaptation en anime du manga de Coco Uzuki sortira en avril 2027 sur Netflix, qui proposera la série en version originale sous-titrée mais également en version française. Entre deux lycéens au visage d’ange qui dissimulent leur véritable personnalité, une romance pleine de complicité se dessine. (via Animotaku)\n\n📅 Date : avril 2027\n🎬 Studio : MAPPA\n🎥 Réalisation : Taichi Okamoto\n📺 Diffusion : Netflix\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : Fall in Love, You False Angels\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Fall in Love, You False Angels et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#FallInLoveYouFalseAngels #anime #animefr #japanime #manga",
+   "alt": "ANIME — Fall in Love, You False Angels : l’anime du studio MAPPA sortira en…",
+   "visual": "visuals/20261224-3ef45ce74d12.jpg"
+  },
+  {
+   "id": "3ef45ce74d12",
+   "headline": "Fall in Love, You False Angels : l’anime du studio MAPPA sortira en…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-fall-in-love-you-false-angels-date-sortie/",
+   "work": "Fall in Love, You False Angels",
+   "key": null,
+   "ts": 1798137267.253992,
+   "type": "story",
+   "files": [
+    "stories/20261224-3ef45ce74d12.jpg"
    ]
   }
  ],
