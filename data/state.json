@@ -442,7 +442,14 @@
   "92904b3d0d7e": 1798092341.279088,
   "a31bfbc1b203": 1798092341.279089,
   "de37cdce7cf7": 1798092341.279089,
-  "66cb6418c450": 1798092341.27909
+  "66cb6418c450": 1798092341.27909,
+  "deedb0647c79": 1798108821.746149,
+  "b6f7ae48cdfb": 1798108821.746151,
+  "d4ff1df5b4fb": 1798108821.746153,
+  "7eaed9e05507": 1798108821.746154,
+  "d27e49ab98ae": 1798108821.746154,
+  "77a24b6705d5": 1798108821.746155,
+  "387c65b3f770": 1798108821.746156
  },
  "queue": [
   {
@@ -928,13 +935,46 @@
    "files": [
     "stories/20261224-66cb6418c450.jpg"
    ]
+  },
+  {
+   "id": "387c65b3f770",
+   "headline": "L’anime From Far Away, en Trailer 2",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/from-far-away-kanata-kara-trailer-2-partie-2-date-sortie-3-janvier-2027-anime/",
+   "work": "From Far Away",
+   "key": [
+    "away",
+    "far",
+    "from"
+   ],
+   "ts": 1798108822.839891,
+   "type": "post",
+   "files": [
+    "posts/20261224-387c65b3f770.jpg"
+   ],
+   "caption": "🎬 L’ANIME FROM FAR AWAY, EN TRAILER 2\n\nLe voyage de Noriko et Izark continue ! Le site officiel de l’anime From Far Away (Kanata Kara), adapté du manga shojo culte de Kyouko Hikawa, a mis en ligne son second trailer principal ! La série animée From Far Away, composée de 24 épisodes, entamera sa seconde partie le 3 janvier 2027 avec l’ épisode 13. (via Adala News)\n\n📅 Date : 3 janvier 2027\n🔢 Épisodes : 24\n\n💬 Note ta hype sur 10 👇\n\n📌 Œuvre : From Far Away\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de From Far Away et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#FromFarAway #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime From Far Away, en Trailer 2",
+   "visual": "visuals/20261224-387c65b3f770.jpg"
+  },
+  {
+   "id": "387c65b3f770",
+   "headline": "L’anime From Far Away, en Trailer 2",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/from-far-away-kanata-kara-trailer-2-partie-2-date-sortie-3-janvier-2027-anime/",
+   "work": "From Far Away",
+   "key": null,
+   "ts": 1798108822.839891,
+   "type": "story",
+   "files": [
+    "stories/20261224-387c65b3f770.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798108791.3247426,
+ "ig_pause_until": 1798110635.8586268,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W51",
