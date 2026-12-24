@@ -437,7 +437,17 @@
   "3fea57ab00b1": 1798063866.567548,
   "8748c400c6a4": 1798063866.56755,
   "0831d250b71c": 1798063866.567551,
-  "8c9e2d07999e": 1798063866.567676
+  "8c9e2d07999e": 1798063866.567676,
+  "5710802f9401": 1798092341.279083,
+  "2421a651ce76": 1798092341.279084,
+  "03408976a246": 1798092341.279086,
+  "6eea21268e01": 1798092341.279087,
+  "3f07419e6a94": 1798092341.279087,
+  "3d7bd80803f2": 1798092341.279088,
+  "92904b3d0d7e": 1798092341.279088,
+  "a31bfbc1b203": 1798092341.279089,
+  "de37cdce7cf7": 1798092341.279089,
+  "66cb6418c450": 1798092341.27909
  },
  "queue": [
   {
@@ -926,13 +936,47 @@
    "files": [
     "stories/20261223-8c9e2d07999e.jpg"
    ]
+  },
+  {
+   "id": "66cb6418c450",
+   "headline": "Reincarnated as a Sword : La Saison 3 annoncée !",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/23/reincarnated-as-a-sword-saison-3-annonce-trailer-visuel",
+   "work": "Reincarnated as a Sword",
+   "key": [
+    "annoncee",
+    "as",
+    "reincarnated",
+    "sword"
+   ],
+   "ts": 1798092342.105961,
+   "type": "post",
+   "files": [
+    "posts/20261224-66cb6418c450.jpg"
+   ],
+   "caption": "🎬 REINCARNATED AS A SWORD : LA SAISON 3 ANNONCÉE !\n\nL'anime Reincarnated as a Sword a clôturé sa deuxième saison, et une troisième a été annoncée à l'issue de la diffusion. Un nouveau visuel (ci-dessus) et une vidéo d'annonce ont été publiés pour l'occasion. Aucune autre information, telle que la date de sortie de la nouvelle saison, n'a été dévoilée pour le moment. (via Crunchyroll News)\n\n📺 Diffusion : ADN\n🔢 Épisodes : 12\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : Reincarnated as a Sword\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Reincarnated as a Sword et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#ReincarnatedAsASword #anime #animefr #japanime #manga",
+   "alt": "ANIME — Reincarnated as a Sword : La Saison 3 annoncée !",
+   "visual": "visuals/20261224-66cb6418c450.jpg"
+  },
+  {
+   "id": "66cb6418c450",
+   "headline": "Reincarnated as a Sword : La Saison 3 annoncée !",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/23/reincarnated-as-a-sword-saison-3-annonce-trailer-visuel",
+   "work": "Reincarnated as a Sword",
+   "key": null,
+   "ts": 1798092342.105961,
+   "type": "story",
+   "files": [
+    "stories/20261224-66cb6418c450.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798072080.4236524,
+ "ig_pause_until": 1798094155.0713851,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W51",
