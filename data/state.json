@@ -449,7 +449,8 @@
   "cbbb2988847c": 1798182255.849923,
   "72fd16f7ab80": 1798182255.849926,
   "5f3b29cad79e": 1798182255.849928,
-  "b17c829e24ad": 1798206156.556639
+  "b17c829e24ad": 1798206156.556639,
+  "59c787cbede9": 1798227216.21243
  },
  "queue": [
   {
@@ -954,13 +955,45 @@
     "carousels/20261225-2026-W52-movies-8.jpg",
     "carousels/20261225-2026-W52-movies-9.jpg"
    ]
+  },
+  {
+   "id": "59c787cbede9",
+   "headline": "Nouvel anime annoncé : Les Noces des Lucioles Saison 2",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/les-noces-des-lucioles-firefly-wedding-saison-2-annonce-en-video-2027/",
+   "work": "Les Noces des Lucioles Saison 2",
+   "key": [
+    "lucioles",
+    "noces"
+   ],
+   "ts": 1798227218.300962,
+   "type": "post",
+   "files": [
+    "posts/20261225-59c787cbede9.jpg"
+   ],
+   "caption": "🎬 NOUVEL ANIME ANNONCÉ : LES NOCES DES LUCIOLES SAISON 2\n\nFiche complète : Les Noces des Lucioles Saison 2 : date de sortie et streaming La romance historique et mortelle entre Satoko et Shinpei se poursuit ! Fuji TV a officiellement annoncé la production de la saison 2 de l’anime Les Noces des Lucioles (Firefly Wedding Saison 2 / Hotaru no Yomeiri Saison 2) à travers une vidéo d’annonce et une première affiche teaser ! (via Adala News)\n\n🎬 Studio : David Production\n🎥 Réalisation : Takahiro Kamei\n📺 Diffusion : Crunchyroll\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Les Noces des Lucioles Saison 2\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan des Noces des Lucioles Saison 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#LesNocesDesLuciolesSaison2 #anime #animefr #japanime #manga",
+   "alt": "ANIME — Nouvel anime annoncé : Les Noces des Lucioles Saison 2",
+   "visual": "visuals/20261225-59c787cbede9.jpg"
+  },
+  {
+   "id": "59c787cbede9",
+   "headline": "Nouvel anime annoncé : Les Noces des Lucioles Saison 2",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/les-noces-des-lucioles-firefly-wedding-saison-2-annonce-en-video-2027/",
+   "work": "Les Noces des Lucioles Saison 2",
+   "key": null,
+   "ts": 1798227218.300962,
+   "type": "story",
+   "files": [
+    "stories/20261225-59c787cbede9.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798227182.8962748,
+ "ig_pause_until": 1798229032.7656124,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
