@@ -446,7 +446,11 @@
   "7f8217e1c9e9": 1798137265.905638,
   "f7bedccd74fa": 1798137265.90564,
   "3ef45ce74d12": 1798137265.905642,
-  "b56ae8ffcdc0": 1798153758.220107
+  "b56ae8ffcdc0": 1798153758.220107,
+  "99ed38355266": 1798182255.849917,
+  "cbbb2988847c": 1798182255.849923,
+  "72fd16f7ab80": 1798182255.849926,
+  "5f3b29cad79e": 1798182255.849928
  },
  "queue": [
   {
@@ -929,13 +933,46 @@
    "files": [
     "stories/20261224-b56ae8ffcdc0.jpg"
    ]
+  },
+  {
+   "id": "5f3b29cad79e",
+   "headline": "Promise Me the Spotlight : nouveau trailer",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/watashi-wo-center-ni-suru-to-chikaimasu-ka-trailer-opening-yuika-2027-anime/",
+   "work": "Promise Me the Spotlight",
+   "key": [
+    "me",
+    "promise",
+    "spotlight"
+   ],
+   "ts": 1798182257.305906,
+   "type": "post",
+   "files": [
+    "posts/20261225-5f3b29cad79e.jpg"
+   ],
+   "caption": "🎬 PROMISE ME THE SPOTLIGHT : NOUVEAU TRAILER\n\nLa comédie romantique Promise Me the Spotlight ( Watashi wo Center ni suru to Chikaimasu ka? ) revient sur le devant de la scène ! Bandai Namco Filmworks a mis en ligne son premier trailer officiel révélant un aperçu de l’opening interprété par Yuika ! (via Adala News)\n\n📅 Date : 6 janvier 2027\n🎥 Réalisation : Seiji Kishi\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : Promise Me the Spotlight\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Promise Me the Spotlight et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#PromiseMeTheSpotlight #anime #animefr #japanime #manga",
+   "alt": "ANIME — Promise Me the Spotlight : nouveau trailer",
+   "visual": "visuals/20261225-5f3b29cad79e.jpg"
+  },
+  {
+   "id": "5f3b29cad79e",
+   "headline": "Promise Me the Spotlight : nouveau trailer",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/watashi-wo-center-ni-suru-to-chikaimasu-ka-trailer-opening-yuika-2027-anime/",
+   "work": "Promise Me the Spotlight",
+   "key": null,
+   "ts": 1798182257.305906,
+   "type": "story",
+   "files": [
+    "stories/20261225-5f3b29cad79e.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798182209.2771223,
+ "ig_pause_until": 1798184070.5003223,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W51",
