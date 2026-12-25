@@ -967,6 +967,26 @@
    "files": [
     "stories/20261225-b17c829e24ad.jpg"
    ]
+  },
+  {
+   "id": "car-movies-2026-W52",
+   "type": "carousel",
+   "headline": "🎬 LES PROCHAINS FILMS D'ANIMATION À NE PAS RATER !",
+   "key": null,
+   "ts": 1798218058.046567,
+   "caption": "🎬 LES PROCHAINS FILMS D'ANIMATION À NE PAS RATER !\n\nLes films d'animation japonais les plus attendus, avec leur date de sortie au Japon. Les sorties françaises sont annoncées plus tard : on vous tient au courant.\n\n📌 Enregistre le post\n💬 Tu vas voir lequel au cinéma ?\n\nDonnées : AniList · Visuels © leurs ayants droit\n\n#filmanime #animefr #anime #cinema #manga",
+   "files": [
+    "carousels/20261225-2026-W52-movies-0.jpg",
+    "carousels/20261225-2026-W52-movies-1.jpg",
+    "carousels/20261225-2026-W52-movies-2.jpg",
+    "carousels/20261225-2026-W52-movies-3.jpg",
+    "carousels/20261225-2026-W52-movies-4.jpg",
+    "carousels/20261225-2026-W52-movies-5.jpg",
+    "carousels/20261225-2026-W52-movies-6.jpg",
+    "carousels/20261225-2026-W52-movies-7.jpg",
+    "carousels/20261225-2026-W52-movies-8.jpg",
+    "carousels/20261225-2026-W52-movies-9.jpg"
+   ]
   }
  ],
  "posted": [],
@@ -976,7 +996,7 @@
  "ig_pause_until": 1798219049.342614,
  "carousels_done": {
   "upcoming": "2026-W52",
-  "movies": "2026-W51",
+  "movies": "2026-W52",
   "countdown": "2026-W51",
   "week": "2026-W52"
  },
