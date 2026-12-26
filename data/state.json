@@ -431,7 +431,8 @@
   "59c787cbede9": 1798227216.21243,
   "627872b729d2": 1798264844.607932,
   "0b9332c4fc45": 1798264844.607935,
-  "b78e56181f69": 1798295120.368101
+  "b78e56181f69": 1798295120.368101,
+  "2330fb78e6d4": 1798309806.978826
  },
  "queue": [
   {
@@ -961,13 +962,48 @@
    "files": [
     "stories/20261226-b78e56181f69.jpg"
    ]
+  },
+  {
+   "id": "2330fb78e6d4",
+   "headline": "Black Clover : la saison finale de l’anime officiellement en production",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-black-clover-saison-finale-date-sortie/",
+   "work": "Black Clover",
+   "key": [
+    "black",
+    "clover",
+    "finale",
+    "officiellement",
+    "production"
+   ],
+   "ts": 1798309808.149495,
+   "type": "post",
+   "files": [
+    "posts/20261226-2330fb78e6d4.jpg"
+   ],
+   "caption": "🎬 BLACK CLOVER : LA SAISON FINALE DE L’ANIME OFFICIELLEMENT EN PRODUCTION\n\nÀ l’issue de la diffusion du treizième et dernier épisode de la saison 2, la production d’une saison finale a été officiellement confirmée. Sa date de sortie reste toutefois encore inconnue. Un premier visuel a été dévoilé pour accompagner l’annonce, tandis que les premières informations concernant l’un des principaux antagonistes de cet ultime arc ont été révélées. (via Animotaku)\n\n📅 Date : 26 décembre 2026\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 13\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Black Clover\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Black Clover et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#BlackClover #anime #animefr #japanime #manga",
+   "alt": "ANIME — Black Clover : la saison finale de l’anime officiellement en production",
+   "visual": "visuals/20261226-2330fb78e6d4.jpg"
+  },
+  {
+   "id": "2330fb78e6d4",
+   "headline": "Black Clover : la saison finale de l’anime officiellement en production",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-black-clover-saison-finale-date-sortie/",
+   "work": "Black Clover",
+   "key": null,
+   "ts": 1798309808.149495,
+   "type": "story",
+   "files": [
+    "stories/20261226-2330fb78e6d4.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798309776.0737064,
+ "ig_pause_until": 1798311620.6723733,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
