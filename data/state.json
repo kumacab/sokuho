@@ -430,7 +430,8 @@
   "b17c829e24ad": 1798206156.556639,
   "59c787cbede9": 1798227216.21243,
   "627872b729d2": 1798264844.607932,
-  "0b9332c4fc45": 1798264844.607935
+  "0b9332c4fc45": 1798264844.607935,
+  "b78e56181f69": 1798295120.368101
  },
  "queue": [
   {
@@ -956,13 +957,51 @@
     "carousels/20261226-2026-W52-countdown-8.jpg",
     "carousels/20261226-2026-W52-countdown-9.jpg"
    ]
+  },
+  {
+   "id": "b78e56181f69",
+   "headline": "Kaguya, Princesse Cosmique : le manga spin-off Chou Kaguya Meshi! sera…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-chou-kaguya-meshi-annonce/",
+   "work": "Kaguya, Princesse Cosmique",
+   "key": [
+    "chou",
+    "cosmique",
+    "kaguya",
+    "meshi",
+    "off",
+    "princesse",
+    "sera",
+    "spin"
+   ],
+   "ts": 1798295122.268943,
+   "type": "post",
+   "files": [
+    "posts/20261226-b78e56181f69.jpg"
+   ],
+   "caption": "🎬 KAGUYA, PRINCESSE COSMIQUE : LE MANGA SPIN-OFF CHOU KAGUYA MESHI! SERA…\n\nCette annonce s’inscrit dans le cadre de plusieurs nouveaux projets destinés à prolonger le succès du long-métrage, qui cumule désormais 1,85 million d’entrées dans les cinémas japonais. Pour le moment, ni le format ni la date de sortie de ce nouvel anime n’ont été précisés. (via Animotaku)\n\n📅 Date : 22 janvier 2026\n🎬 Studio : Colorido\n📺 Diffusion : Netflix\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Kaguya, Princesse Cosmique\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Kaguya, Princesse Cosmique et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#KaguyaPrincesseCosmique #anime #animefr #japanime #manga",
+   "alt": "ANIME — Kaguya, Princesse Cosmique : le manga spin-off Chou Kaguya Meshi! sera…",
+   "visual": "visuals/20261226-b78e56181f69.jpg"
+  },
+  {
+   "id": "b78e56181f69",
+   "headline": "Kaguya, Princesse Cosmique : le manga spin-off Chou Kaguya Meshi! sera…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-chou-kaguya-meshi-annonce/",
+   "work": "Kaguya, Princesse Cosmique",
+   "key": null,
+   "ts": 1798295122.268943,
+   "type": "story",
+   "files": [
+    "stories/20261226-b78e56181f69.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798295079.3338518,
+ "ig_pause_until": 1798296935.3389053,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
