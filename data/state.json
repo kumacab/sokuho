@@ -428,7 +428,9 @@
   "c5842244ee2b": 1798352033.845408,
   "b0703323c72f": 1798354775.882529,
   "3a1985338f1b": 1798396962.145561,
-  "97cc3b730fe2": 1798396962.145563
+  "97cc3b730fe2": 1798396962.145563,
+  "5dd3dfbce059": 1798399707.262323,
+  "c79c01555e76": 1798399707.26242
  },
  "queue": [
   {
@@ -952,13 +954,50 @@
    "files": [
     "stories/20261227-97cc3b730fe2.jpg"
    ]
+  },
+  {
+   "id": "c79c01555e76",
+   "headline": "Millennium Family : l’anime sur une famille d’immortels sortira en…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-millennium-family-date-sortie/",
+   "work": "Millennium Family",
+   "key": [
+    "2027",
+    "avril",
+    "famille",
+    "family",
+    "immortels",
+    "millennium",
+    "sortira"
+   ],
+   "ts": 1798399708.92096,
+   "type": "post",
+   "files": [
+    "posts/20261227-c79c01555e76.jpg"
+   ],
+   "caption": "🎬 MILLENNIUM FAMILY : L’ANIME SUR UNE FAMILLE D’IMMORTELS SORTIRA EN…\n\nAdapté du manga de Sho Kasugai, l’anime Millennium Family ( Odoru Sennen Kazoku ) sortira en avril 2027 au Japon. Produite par le studio PartsCraft, cette comédie d’action nous plongera dans le quotidien mouvementé de sept frères et soeurs qui traversent les siècles sans pouvoir mourir. (via Animotaku)\n\n📅 Date : avril 2027\n🎬 Studio : PartsCraft\n🎥 Réalisation : Masato Jinbo\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : Millennium Family\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Millennium Family et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#MillenniumFamily #anime #animefr #japanime #manga",
+   "alt": "ANIME — Millennium Family : l’anime sur une famille d’immortels sortira en…",
+   "visual": "visuals/20261227-c79c01555e76.jpg"
+  },
+  {
+   "id": "c79c01555e76",
+   "headline": "Millennium Family : l’anime sur une famille d’immortels sortira en…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-millennium-family-date-sortie/",
+   "work": "Millennium Family",
+   "key": null,
+   "ts": 1798399708.92096,
+   "type": "story",
+   "files": [
+    "stories/20261227-c79c01555e76.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798399679.645436,
+ "ig_pause_until": 1798401521.085362,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
