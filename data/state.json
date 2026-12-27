@@ -426,7 +426,9 @@
   "2330fb78e6d4": 1798309806.978826,
   "7bffb3465aca": 1798352033.845406,
   "c5842244ee2b": 1798352033.845408,
-  "b0703323c72f": 1798354775.882529
+  "b0703323c72f": 1798354775.882529,
+  "3a1985338f1b": 1798396962.145561,
+  "97cc3b730fe2": 1798396962.145563
  },
  "queue": [
   {
@@ -950,6 +952,38 @@
    "type": "story",
    "files": [
     "stories/20261227-b0703323c72f.jpg"
+   ]
+  },
+  {
+   "id": "97cc3b730fe2",
+   "headline": "Nouvel anime annoncé : Blue Box Saison 3",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/blue-box-saison-3-ao-no-hako-anime-annonce-en-video/",
+   "work": "Blue Box Saison 3",
+   "key": [
+    "blue",
+    "box"
+   ],
+   "ts": 1798396963.875366,
+   "type": "post",
+   "files": [
+    "posts/20261227-97cc3b730fe2.jpg"
+   ],
+   "caption": "🎬 NOUVEL ANIME ANNONCÉ : BLUE BOX SAISON 3\n\nFiche complète : Blue Box Saison 3 : trailer, histoire et infos La romance sportive entre Taiki et Chinatsu continue ! Le site officiel a annoncé la production de l’anime Blue Box Saison 3 ( Ao no Hako Saison 3 / Blue Box Season 3 ) ! (via Adala News)\n\n📅 Date : décembre 2026\n🎬 Studio : Saison 1\n🎥 Réalisation : Yuichiro Yano\n📺 Diffusion : Netflix\n🔢 Épisodes : 12\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : Blue Box Saison 3\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Blue Box Saison 3 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#BlueBoxSaison3 #anime #animefr #japanime #manga",
+   "alt": "ANIME — Nouvel anime annoncé : Blue Box Saison 3",
+   "visual": "visuals/20261227-97cc3b730fe2.jpg"
+  },
+  {
+   "id": "97cc3b730fe2",
+   "headline": "Nouvel anime annoncé : Blue Box Saison 3",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/blue-box-saison-3-ao-no-hako-anime-annonce-en-video/",
+   "work": "Blue Box Saison 3",
+   "key": null,
+   "ts": 1798396963.875366,
+   "type": "story",
+   "files": [
+    "stories/20261227-97cc3b730fe2.jpg"
    ]
   }
  ],
