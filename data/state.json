@@ -429,7 +429,9 @@
   "627872b729d2": 1798264844.607932,
   "0b9332c4fc45": 1798264844.607935,
   "b78e56181f69": 1798295120.368101,
-  "2330fb78e6d4": 1798309806.978826
+  "2330fb78e6d4": 1798309806.978826,
+  "7bffb3465aca": 1798352033.845406,
+  "c5842244ee2b": 1798352033.845408
  },
  "queue": [
   {
@@ -956,13 +958,46 @@
    "files": [
     "stories/20261226-2330fb78e6d4.jpg"
    ]
+  },
+  {
+   "id": "c5842244ee2b",
+   "headline": "Nouvel anime annoncé : Black Clover Final Season",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/black-clover-final-season-anime-saison-finale-annoncee/",
+   "work": "Black Clover Final Season",
+   "key": [
+    "black",
+    "clover",
+    "final"
+   ],
+   "ts": 1798352035.082409,
+   "type": "post",
+   "files": [
+    "posts/20261227-c5842244ee2b.jpg"
+   ],
+   "caption": "🎬 NOUVEL ANIME ANNONCÉ : BLACK CLOVER FINAL SEASON\n\nFiche complète : Black Clover Final Season : histoire, équipe et infos La grande bataille finale approche ! À l’issue de la diffusion du dernier épisode de la saison 2, le site officiel a annoncé la mise en production de l’anime Black Clover Final Season ( Black Clover Saison Finale ) avec un premier visuel teaser ! (via Adala News)\n\n📅 Date : 3 octobre 2026\n🎬 Studio : Pierrot\n🎥 Réalisation : Ayataka Tanemura\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 13\n\n💬 Tu attendais cette annonce ?\n\n📌 Œuvre : Black Clover Final Season\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Black Clover Final Season et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#BlackCloverFinalSeason #anime #animefr #japanime #manga",
+   "alt": "ANIME — Nouvel anime annoncé : Black Clover Final Season",
+   "visual": "visuals/20261227-c5842244ee2b.jpg"
+  },
+  {
+   "id": "c5842244ee2b",
+   "headline": "Nouvel anime annoncé : Black Clover Final Season",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/black-clover-final-season-anime-saison-finale-annoncee/",
+   "work": "Black Clover Final Season",
+   "key": null,
+   "ts": 1798352035.082409,
+   "type": "story",
+   "files": [
+    "stories/20261227-c5842244ee2b.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798329951.7668903,
+ "ig_pause_until": 1798353846.9725025,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
