@@ -415,7 +415,9 @@
   "39d3847e517f": 1798445529.92049,
   "55a49431fc78": 1798445529.920493,
   "1a2934a78c65": 1798451027.236117,
-  "bb509f7cf7b0": 1798451941.943627
+  "bb509f7cf7b0": 1798451941.943627,
+  "faaae48b22b5": 1798495978.555917,
+  "ecca082fc448": 1798495978.555919
  },
  "queue": [
   {
@@ -925,38 +927,38 @@
    ]
   },
   {
-   "id": "bb509f7cf7b0",
-   "headline": "Black Clover Final Season en cours de développement",
+   "id": "ecca082fc448",
+   "headline": "A Certain Scientific Railgun dévoile le titre de sa Saison 4",
    "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/black-clover-final-season-annonce-video-visuel",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/a-certain-scientific-railgun-gun-f-saison-4-video-speciale-manga",
    "work": "",
    "key": [
-    "black",
-    "clover",
-    "cours",
-    "developpement",
-    "final"
+    "certain",
+    "devoile",
+    "railgun",
+    "scientific",
+    "titre"
    ],
-   "ts": 1798451942.727514,
+   "ts": 1798495979.111682,
    "type": "post",
    "files": [
-    "posts/20261228-bb509f7cf7b0.jpg"
+    "posts/20261228-ecca082fc448.jpg"
    ],
-   "caption": "🎬 BLACK CLOVER FINAL SEASON EN COURS DE DÉVELOPPEMENT\n\nLe site web et les réseaux sociaux de l'anime Black Clover ont annoncé à l’issue de la diffusion de l’épisode 13 de la saison 2 que Black Clover Final Season était officiellement en cours de développement, avec la publication d'un nouveau visuel teaser. (via Crunchyroll News)\n\n🎬 Studio : Pierrot\n🎥 Réalisation : Tatsuya Yoshihara\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 170\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — Black Clover Final Season en cours de développement",
-   "visual": "visuals/20261228-bb509f7cf7b0.jpg"
+   "caption": "🎬 A CERTAIN SCIENTIFIC RAILGUN DÉVOILE LE TITRE DE SA SAISON 4\n\nAprès avoir été annoncée en février 2025, la saison 4 de l'adaptation animée de A Certain Scientific Railgun a révélé que son titre officiel serait A Certain Scientific Railgun F. Une vidéo spéciale a été publiée avec l'information selon laquelle le manga aurait franchi le cap des 40 millions d'exemplaires vendus. (via Crunchyroll News)\n\n📺 Diffusion : Crunchyroll\n\n💬 Hype ou pas hype ? 🔥\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — A Certain Scientific Railgun dévoile le titre de sa Saison 4",
+   "visual": "visuals/20261228-ecca082fc448.jpg"
   },
   {
-   "id": "bb509f7cf7b0",
-   "headline": "Black Clover Final Season en cours de développement",
+   "id": "ecca082fc448",
+   "headline": "A Certain Scientific Railgun dévoile le titre de sa Saison 4",
    "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/black-clover-final-season-annonce-video-visuel",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/a-certain-scientific-railgun-gun-f-saison-4-video-speciale-manga",
    "work": "",
    "key": null,
-   "ts": 1798451942.727514,
+   "ts": 1798495979.111682,
    "type": "story",
    "files": [
-    "stories/20261228-bb509f7cf7b0.jpg"
+    "stories/20261228-ecca082fc448.jpg"
    ]
   }
  ],
