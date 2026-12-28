@@ -413,7 +413,9 @@
   "3a1985338f1b": 1798396962.145561,
   "97cc3b730fe2": 1798396962.145563,
   "5dd3dfbce059": 1798399707.262323,
-  "c79c01555e76": 1798399707.26242
+  "c79c01555e76": 1798399707.26242,
+  "39d3847e517f": 1798445529.92049,
+  "55a49431fc78": 1798445529.920493
  },
  "queue": [
   {
@@ -905,18 +907,34 @@
     "carousels/20261226-2026-W52-countdown-8.jpg",
     "carousels/20261226-2026-W52-countdown-9.jpg"
    ]
+  },
+  {
+   "id": "car-week-2026-W53",
+   "type": "carousel",
+   "headline": "🗓️ LE PLANNING DE LA SEMAINE EST LÀ ! (28/12 → 3/01)",
+   "key": null,
+   "ts": 1798445531.357921,
+   "caption": "🗓️ LE PLANNING DE LA SEMAINE EST LÀ ! (28/12 → 3/01)\n\n7 épisodes des séries les plus suivies, jour par jour, avec l'heure de sortie au Japon (heure de Paris) et la plateforme.\n\n📌 Enregistre le post pour l'avoir sous la main toute la semaine\n💬 Tu regardes lequel en premier ?\n\nPlateformes : catalogue variable selon les pays · Données : AniList · Visuels © leurs ayants droit\n\n#planninganime #animefr #crunchyroll #simulcast #anime",
+   "files": [
+    "carousels/20261228-2026-W53-week-0.jpg",
+    "carousels/20261228-2026-W53-week-1.jpg",
+    "carousels/20261228-2026-W53-week-2.jpg",
+    "carousels/20261228-2026-W53-week-3.jpg",
+    "carousels/20261228-2026-W53-week-4.jpg",
+    "carousels/20261228-2026-W53-week-5.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798445498.2438636,
+ "ig_pause_until": 1798447344.1194537,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
   "countdown": "2026-W52",
-  "week": "2026-W52"
+  "week": "2026-W53"
  },
  "ig_user_id": "17841459944087335"
 }
