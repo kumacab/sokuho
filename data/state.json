@@ -1,6 +1,5 @@
 {
  "seen": {
-  "de60f3e95427": 1795859777.477474,
   "012a740030d7": 1795890781.469693,
   "aedc6e28a785": 1795904470.473521,
   "558c33ca2ef3": 1795935472.720345,
@@ -416,7 +415,8 @@
   "c79c01555e76": 1798399707.26242,
   "39d3847e517f": 1798445529.92049,
   "55a49431fc78": 1798445529.920493,
-  "1a2934a78c65": 1798451027.236117
+  "1a2934a78c65": 1798451027.236117,
+  "bb509f7cf7b0": 1798451941.943627
  },
  "queue": [
   {
@@ -959,6 +959,41 @@
    "type": "story",
    "files": [
     "stories/20261228-1a2934a78c65.jpg"
+   ]
+  },
+  {
+   "id": "bb509f7cf7b0",
+   "headline": "Black Clover Final Season en cours de développement",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/black-clover-final-season-annonce-video-visuel",
+   "work": "",
+   "key": [
+    "black",
+    "clover",
+    "cours",
+    "developpement",
+    "final"
+   ],
+   "ts": 1798451942.727514,
+   "type": "post",
+   "files": [
+    "posts/20261228-bb509f7cf7b0.jpg"
+   ],
+   "caption": "🎬 BLACK CLOVER FINAL SEASON EN COURS DE DÉVELOPPEMENT\n\nLe site web et les réseaux sociaux de l'anime Black Clover ont annoncé à l’issue de la diffusion de l’épisode 13 de la saison 2 que Black Clover Final Season était officiellement en cours de développement, avec la publication d'un nouveau visuel teaser. (via Crunchyroll News)\n\n🎬 Studio : Pierrot\n🎥 Réalisation : Tatsuya Yoshihara\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 170\n\n💬 Ton avis sur le studio ? 🎬\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Black Clover Final Season en cours de développement",
+   "visual": "visuals/20261228-bb509f7cf7b0.jpg"
+  },
+  {
+   "id": "bb509f7cf7b0",
+   "headline": "Black Clover Final Season en cours de développement",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/black-clover-final-season-annonce-video-visuel",
+   "work": "",
+   "key": null,
+   "ts": 1798451942.727514,
+   "type": "story",
+   "files": [
+    "stories/20261228-bb509f7cf7b0.jpg"
    ]
   }
  ],
