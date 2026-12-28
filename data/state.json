@@ -415,7 +415,8 @@
   "5dd3dfbce059": 1798399707.262323,
   "c79c01555e76": 1798399707.26242,
   "39d3847e517f": 1798445529.92049,
-  "55a49431fc78": 1798445529.920493
+  "55a49431fc78": 1798445529.920493,
+  "1a2934a78c65": 1798451027.236117
  },
  "queue": [
   {
@@ -923,13 +924,49 @@
     "carousels/20261228-2026-W53-week-4.jpg",
     "carousels/20261228-2026-W53-week-5.jpg"
    ]
+  },
+  {
+   "id": "1a2934a78c65",
+   "headline": "Cheat Skill Level Up Saison 2 dévoile un nouveau Visuel",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/i-got-a-cheat-skill-in-another-world-saison-2-visuel",
+   "work": "",
+   "key": [
+    "cheat",
+    "devoile",
+    "level",
+    "skill",
+    "up",
+    "visuel"
+   ],
+   "ts": 1798451027.946218,
+   "type": "post",
+   "files": [
+    "posts/20261228-1a2934a78c65.jpg"
+   ],
+   "caption": "🎬 CHEAT SKILL LEVEL UP SAISON 2 DÉVOILE UN NOUVEAU VISUEL\n\nUn nouveau visuel a été dévoilé pour la deuxième saison de Cheat Skill Level Up, dont la diffusion est prévue à partir du 11 janvier. On y voit Yuya aux côtés de nouveaux personnages alors qu’ils affrontent les antagonistes Avis et Quaro. (via Crunchyroll News)\n\n📅 Date : hiver 2027\n🎬 Studio : Millepensee\n📺 Diffusion : Crunchyroll\n\n💬 Tu attendais cette annonce ?\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Cheat Skill Level Up Saison 2 dévoile un nouveau Visuel",
+   "visual": "visuals/20261228-1a2934a78c65.jpg"
+  },
+  {
+   "id": "1a2934a78c65",
+   "headline": "Cheat Skill Level Up Saison 2 dévoile un nouveau Visuel",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/i-got-a-cheat-skill-in-another-world-saison-2-visuel",
+   "work": "",
+   "key": null,
+   "ts": 1798451027.946218,
+   "type": "story",
+   "files": [
+    "stories/20261228-1a2934a78c65.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798451000.962798,
+ "ig_pause_until": 1798452840.6940858,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
