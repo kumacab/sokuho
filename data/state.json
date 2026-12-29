@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c82595f852b5": 1795991114.681593,
   "4ae53b5b2b30": 1795993857.619221,
   "737a8ffce2f8": 1796035832.414624,
   "a4861a00eac5": 1796035832.414626,
@@ -930,42 +929,6 @@
     "carousels/20261228-2026-W53-week-3.jpg",
     "carousels/20261228-2026-W53-week-4.jpg",
     "carousels/20261228-2026-W53-week-5.jpg"
-   ]
-  },
-  {
-   "id": "6dcdc30a5880",
-   "headline": "PSYREN : La suite de l'anime sortira le 28 mars 2027",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/psyren-diffusion-arc-sauvetage-kagetora-3-episodes-28-mars-2027",
-   "work": "PSYREN",
-   "key": [
-    "2027",
-    "28",
-    "mars",
-    "psyren",
-    "sortira",
-    "suite"
-   ],
-   "ts": 1798540600.597268,
-   "type": "post",
-   "files": [
-    "posts/20261229-6dcdc30a5880.jpg"
-   ],
-   "caption": "🎬 PSYREN : LA SUITE DE L'ANIME SORTIRA LE 28 MARS 2027\n\nL'anime PSYREN a annoncé sur ses réseaux sociaux, à la suite de la diffusion de l’épisode 10, que la série ferait une pause et que les trois prochains épisodes (11 à 13) de l’« arc du sauvetage de Kagetora » seraient diffusés le 28 mars 2027. (via Crunchyroll News)\n\n📅 Date : 28 mars 2027\n📺 Diffusion : Crunchyroll\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : PSYREN\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de PSYREN et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#PSYREN #anime #animefr #japanime #manga",
-   "alt": "ANIME — PSYREN : La suite de l'anime sortira le 28 mars 2027",
-   "visual": "visuals/20261229-6dcdc30a5880.jpg"
-  },
-  {
-   "id": "6dcdc30a5880",
-   "headline": "PSYREN : La suite de l'anime sortira le 28 mars 2027",
-   "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/psyren-diffusion-arc-sauvetage-kagetora-3-episodes-28-mars-2027",
-   "work": "PSYREN",
-   "key": null,
-   "ts": 1798540600.597268,
-   "type": "story",
-   "files": [
-    "stories/20261229-6dcdc30a5880.jpg"
    ]
   },
   {
