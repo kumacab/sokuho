@@ -413,7 +413,17 @@
   "bb509f7cf7b0": 1798451941.943627,
   "faaae48b22b5": 1798495978.555917,
   "ecca082fc448": 1798495978.555919,
-  "a19db19e5814": 1798496898.551261
+  "a19db19e5814": 1798496898.551261,
+  "783dcb645c6b": 1798540599.708029,
+  "3d320cbe45b4": 1798540599.708031,
+  "17e86e54b49a": 1798540599.708033,
+  "be0db330ca38": 1798540599.708034,
+  "47f1578b7057": 1798540599.708035,
+  "65ff65ad829c": 1798540599.708035,
+  "cf8e2a046ed2": 1798540599.708036,
+  "016297203a03": 1798540599.708037,
+  "37b7ef69d916": 1798540599.708037,
+  "6dcdc30a5880": 1798540599.708038
  },
  "queue": [
   {
@@ -923,37 +933,39 @@
    ]
   },
   {
-   "id": "a19db19e5814",
-   "headline": "A Tale of the Secret Saint : La Saison 2 annoncée",
+   "id": "6dcdc30a5880",
+   "headline": "PSYREN : La suite de l'anime sortira le 28 mars 2027",
    "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/a-tale-of-the-secret-saint-saison-2-annonce-video",
-   "work": "A Tale of the Secret Saint",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/psyren-diffusion-arc-sauvetage-kagetora-3-episodes-28-mars-2027",
+   "work": "PSYREN",
    "key": [
-    "annoncee",
-    "saint",
-    "secret",
-    "tale"
+    "2027",
+    "28",
+    "mars",
+    "psyren",
+    "sortira",
+    "suite"
    ],
-   "ts": 1798496899.575222,
+   "ts": 1798540600.597268,
    "type": "post",
    "files": [
-    "posts/20261228-a19db19e5814.jpg"
+    "posts/20261229-6dcdc30a5880.jpg"
    ],
-   "caption": "🎬 A TALE OF THE SECRET SAINT : LA SAISON 2 ANNONCÉE\n\nL'adaptation animée de A Tale of the Secret Saint a conclu sa première saison avec la diffusion de l'épisode 13, et la deuxième saison a également été confirmée. Une courte vidéo (ci-dessous) a été publiée en même temps que l'annonce, mais aucune information complémentaire n'a encore été dévoilée. (via Crunchyroll News)\n\n📺 Diffusion : Crunchyroll\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : A Tale of the Secret Saint\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’A Tale of the Secret Saint et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#ATaleOfTheSecretSaint #anime #animefr #japanime #manga",
-   "alt": "ANIME — A Tale of the Secret Saint : La Saison 2 annoncée",
-   "visual": "visuals/20261228-a19db19e5814.jpg"
+   "caption": "🎬 PSYREN : LA SUITE DE L'ANIME SORTIRA LE 28 MARS 2027\n\nL'anime PSYREN a annoncé sur ses réseaux sociaux, à la suite de la diffusion de l’épisode 10, que la série ferait une pause et que les trois prochains épisodes (11 à 13) de l’« arc du sauvetage de Kagetora » seraient diffusés le 28 mars 2027. (via Crunchyroll News)\n\n📅 Date : 28 mars 2027\n📺 Diffusion : Crunchyroll\n\n💬 Tu vas le regarder ? 👀\n\n📌 Œuvre : PSYREN\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de PSYREN et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#PSYREN #anime #animefr #japanime #manga",
+   "alt": "ANIME — PSYREN : La suite de l'anime sortira le 28 mars 2027",
+   "visual": "visuals/20261229-6dcdc30a5880.jpg"
   },
   {
-   "id": "a19db19e5814",
-   "headline": "A Tale of the Secret Saint : La Saison 2 annoncée",
+   "id": "6dcdc30a5880",
+   "headline": "PSYREN : La suite de l'anime sortira le 28 mars 2027",
    "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/28/a-tale-of-the-secret-saint-saison-2-annonce-video",
-   "work": "A Tale of the Secret Saint",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/psyren-diffusion-arc-sauvetage-kagetora-3-episodes-28-mars-2027",
+   "work": "PSYREN",
    "key": null,
-   "ts": 1798496899.575222,
+   "ts": 1798540600.597268,
    "type": "story",
    "files": [
-    "stories/20261228-a19db19e5814.jpg"
+    "stories/20261229-6dcdc30a5880.jpg"
    ]
   }
  ],
@@ -961,7 +973,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798540571.977963,
+ "ig_pause_until": 1798542412.985601,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
