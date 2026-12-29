@@ -422,7 +422,9 @@
   "016297203a03": 1798540599.708037,
   "37b7ef69d916": 1798540599.708037,
   "6dcdc30a5880": 1798540599.708038,
-  "22827765c6a2": 1798541526.960491
+  "22827765c6a2": 1798541526.960491,
+  "9343414e2751": 1798584727.92721,
+  "5ef902c97a78": 1798584727.927211
  },
  "queue": [
   {
@@ -932,36 +934,41 @@
    ]
   },
   {
-   "id": "22827765c6a2",
-   "headline": "NEXT GRIDMAN PROJECT annoncé",
+   "id": "5ef902c97a78",
+   "headline": "Nia Liston The Merciless Maiden Cour 2 : Trailer",
    "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/next-gridman-project-annonce-anime",
-   "work": "",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-trailer-generiques-casting",
+   "work": "Nia Liston The Merciless Maiden Cour 2",
    "key": [
-    "gridman",
-    "next",
-    "project"
+    "cour",
+    "generiques",
+    "liston",
+    "maiden",
+    "merciless",
+    "nia",
+    "nouvelles",
+    "voix"
    ],
-   "ts": 1798541527.354002,
+   "ts": 1798584728.435139,
    "type": "post",
    "files": [
-    "posts/20261229-22827765c6a2.jpg"
+    "posts/20261229-5ef902c97a78.jpg"
    ],
-   "caption": "🎬 NEXT GRIDMAN PROJECT ANNONCÉ\n\nUn nouvel anime, intitulé provisoirement NEXT GRIDMAN PROJECT, a été annoncé pour la série Gridman Universe. Une illustration conceptuelle (ci-dessus), une vidéo d'annonce (ci-dessous) et l'équipe principale de ce projet ont été dévoilées. (via Crunchyroll News)\n\n🎬 Studio : TriF\n📺 Diffusion : Crunchyroll\n\n💬 Note ta hype sur 10 👇\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
-   "alt": "ANIME — NEXT GRIDMAN PROJECT annoncé",
-   "visual": "visuals/20261229-22827765c6a2.jpg"
+   "caption": "🎬 NIA LISTON THE MERCILESS MAIDEN COUR 2 : TRAILER\n\nLa deuxième cour de Nia Liston The Merciless Maiden débute dans une semaine, le 5 janvier plus précisément. Une nouvelle bande-annonce donne un avant-goût de l'action à venir, accompagnée des noms de quatre nouveaux membres du casting vocal et de tout nouveaux génériques. (via Crunchyroll News)\n\n📺 Diffusion : YouTube\n\n💬 Ton avis sur le studio ? 🎬\n\n📌 Œuvre : Nia Liston The Merciless Maiden Cour 2\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Nia Liston The Merciless Maiden Cour 2 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Nia Liston The Merciless Maiden Cour 2 : Trailer",
+   "visual": "visuals/20261229-5ef902c97a78.jpg"
   },
   {
-   "id": "22827765c6a2",
-   "headline": "NEXT GRIDMAN PROJECT annoncé",
+   "id": "5ef902c97a78",
+   "headline": "Nia Liston The Merciless Maiden Cour 2 : Trailer",
    "category": "ANIME",
-   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/next-gridman-project-annonce-anime",
-   "work": "",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-trailer-generiques-casting",
+   "work": "Nia Liston The Merciless Maiden Cour 2",
    "key": null,
-   "ts": 1798541527.354002,
+   "ts": 1798584728.435139,
    "type": "story",
    "files": [
-    "stories/20261229-22827765c6a2.jpg"
+    "stories/20261229-5ef902c97a78.jpg"
    ]
   }
  ],
@@ -969,7 +976,7 @@
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798584690.3266437,
+ "ig_pause_until": 1798586542.176373,
  "carousels_done": {
   "upcoming": "2026-W52",
   "movies": "2026-W52",
