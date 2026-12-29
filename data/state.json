@@ -424,7 +424,8 @@
   "6dcdc30a5880": 1798540599.708038,
   "22827765c6a2": 1798541526.960491,
   "9343414e2751": 1798584727.92721,
-  "5ef902c97a78": 1798584727.927211
+  "5ef902c97a78": 1798584727.927211,
+  "c05f574e7ba1": 1798585640.141154
  },
  "queue": [
   {
@@ -969,6 +970,38 @@
    "type": "story",
    "files": [
     "stories/20261229-5ef902c97a78.jpg"
+   ]
+  },
+  {
+   "id": "c05f574e7ba1",
+   "headline": "L’anime Nia Liston, en Trailer 3",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/nia-liston-the-merciless-maiden-partie-2-trailer-3-generiques-janvier-2027/",
+   "work": "Nia Liston",
+   "key": [
+    "liston",
+    "nia"
+   ],
+   "ts": 1798585641.421982,
+   "type": "post",
+   "files": [
+    "posts/20261229-c05f574e7ba1.jpg"
+   ],
+   "caption": "🎬 L’ANIME NIA LISTON, EN TRAILER 3\n\nFiche complète : Nia Liston: The Merciless Maiden : streaming et date de sortie L’ascension fulgurante de Nia se poursuit ! MBS Animation a mis en ligne le troisième trailer de Nia Liston: The Merciless Maiden ( Kyouran Reijou Nia Liston ), consacré à la seconde partie de la série attendue en janvier 2027 ! (via Adala News)\n\n📅 Date : 6 octobre 2026\n🎥 Réalisation : Motoki Nakanishi\n📺 Diffusion : ADN\n🔢 Épisodes : 25\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Nia Liston\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Nia Liston et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#NiaListon #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime Nia Liston, en Trailer 3",
+   "visual": "visuals/20261229-c05f574e7ba1.jpg"
+  },
+  {
+   "id": "c05f574e7ba1",
+   "headline": "L’anime Nia Liston, en Trailer 3",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2026/12/nia-liston-the-merciless-maiden-partie-2-trailer-3-generiques-janvier-2027/",
+   "work": "Nia Liston",
+   "key": null,
+   "ts": 1798585641.421982,
+   "type": "story",
+   "files": [
+    "stories/20261229-c05f574e7ba1.jpg"
    ]
   }
  ],
