@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e7d798e7f6fc": 1795949157.663125,
   "c82595f852b5": 1795991114.681593,
   "4ae53b5b2b30": 1795993857.619221,
   "737a8ffce2f8": 1796035832.414624,
@@ -423,7 +422,8 @@
   "cf8e2a046ed2": 1798540599.708036,
   "016297203a03": 1798540599.708037,
   "37b7ef69d916": 1798540599.708037,
-  "6dcdc30a5880": 1798540599.708038
+  "6dcdc30a5880": 1798540599.708038,
+  "22827765c6a2": 1798541526.960491
  },
  "queue": [
   {
@@ -966,6 +966,39 @@
    "type": "story",
    "files": [
     "stories/20261229-6dcdc30a5880.jpg"
+   ]
+  },
+  {
+   "id": "22827765c6a2",
+   "headline": "NEXT GRIDMAN PROJECT annoncé",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/next-gridman-project-annonce-anime",
+   "work": "",
+   "key": [
+    "gridman",
+    "next",
+    "project"
+   ],
+   "ts": 1798541527.354002,
+   "type": "post",
+   "files": [
+    "posts/20261229-22827765c6a2.jpg"
+   ],
+   "caption": "🎬 NEXT GRIDMAN PROJECT ANNONCÉ\n\nUn nouvel anime, intitulé provisoirement NEXT GRIDMAN PROJECT, a été annoncé pour la série Gridman Universe. Une illustration conceptuelle (ci-dessus), une vidéo d'annonce (ci-dessous) et l'équipe principale de ce projet ont été dévoilées. (via Crunchyroll News)\n\n🎬 Studio : TriF\n📺 Diffusion : Crunchyroll\n\n💬 Note ta hype sur 10 👇\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — NEXT GRIDMAN PROJECT annoncé",
+   "visual": "visuals/20261229-22827765c6a2.jpg"
+  },
+  {
+   "id": "22827765c6a2",
+   "headline": "NEXT GRIDMAN PROJECT annoncé",
+   "category": "ANIME",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/29/next-gridman-project-annonce-anime",
+   "work": "",
+   "key": null,
+   "ts": 1798541527.354002,
+   "type": "story",
+   "files": [
+    "stories/20261229-22827765c6a2.jpg"
    ]
   }
  ],
