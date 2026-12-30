@@ -418,7 +418,8 @@
   "22827765c6a2": 1798541526.960491,
   "9343414e2751": 1798584727.92721,
   "5ef902c97a78": 1798584727.927211,
-  "c05f574e7ba1": 1798585640.141154
+  "c05f574e7ba1": 1798585640.141154,
+  "aac23707432f": 1798629703.245501
  },
  "queue": [
   {
@@ -928,35 +929,40 @@
    ]
   },
   {
-   "id": "c05f574e7ba1",
-   "headline": "L’anime Nia Liston, en Trailer 3",
+   "id": "aac23707432f",
+   "headline": "Mobile Suit Gundam Battle Operation 2 annonce sa fin de service",
    "category": "ANIME",
-   "link": "https://adala-news.fr/2026/12/nia-liston-the-merciless-maiden-partie-2-trailer-3-generiques-janvier-2027/",
-   "work": "Nia Liston",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/30/mobile-suit-gundam-battle-operation-2-annonce-fin-de-service",
+   "work": "",
    "key": [
-    "liston",
-    "nia"
+    "battle",
+    "fin",
+    "gundam",
+    "mobile",
+    "operation",
+    "service",
+    "suit"
    ],
-   "ts": 1798585641.421982,
+   "ts": 1798629703.798046,
    "type": "post",
    "files": [
-    "posts/20261229-c05f574e7ba1.jpg"
+    "posts/20261230-aac23707432f.jpg"
    ],
-   "caption": "🎬 L’ANIME NIA LISTON, EN TRAILER 3\n\nFiche complète : Nia Liston: The Merciless Maiden : streaming et date de sortie L’ascension fulgurante de Nia se poursuit ! MBS Animation a mis en ligne le troisième trailer de Nia Liston: The Merciless Maiden ( Kyouran Reijou Nia Liston ), consacré à la seconde partie de la série attendue en janvier 2027 ! (via Adala News)\n\n📅 Date : 6 octobre 2026\n🎥 Réalisation : Motoki Nakanishi\n📺 Diffusion : ADN\n🔢 Épisodes : 25\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Nia Liston\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Nia Liston et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#NiaListon #anime #animefr #japanime #manga",
-   "alt": "ANIME — L’anime Nia Liston, en Trailer 3",
-   "visual": "visuals/20261229-c05f574e7ba1.jpg"
+   "caption": "🎬 MOBILE SUIT GUNDAM BATTLE OPERATION 2 ANNONCE SA FIN DE SERVICE\n\nMobile Suit Gundam Battle Operation 2 a été lancé en juillet 2018, et les dispositions quant à la fin de service du jeu multijoueur sont désormais prises. Bandai Namco a annoncé que sa fermeture était prévue pour le printemps 2027, et une version hors ligne devrait suivre quelque temps après. (via Crunchyroll News)\n\n📅 Date : printemps 2027\n\n💬 Tu vas le regarder ? 👀\n\n📰 Source : Crunchyroll News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote qui doit savoir ça et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Mobile Suit Gundam Battle Operation 2 annonce sa fin de service",
+   "visual": "visuals/20261230-aac23707432f.jpg"
   },
   {
-   "id": "c05f574e7ba1",
-   "headline": "L’anime Nia Liston, en Trailer 3",
+   "id": "aac23707432f",
+   "headline": "Mobile Suit Gundam Battle Operation 2 annonce sa fin de service",
    "category": "ANIME",
-   "link": "https://adala-news.fr/2026/12/nia-liston-the-merciless-maiden-partie-2-trailer-3-generiques-janvier-2027/",
-   "work": "Nia Liston",
+   "link": "https://crunchyroll.com/fr/news/latest/2026/12/30/mobile-suit-gundam-battle-operation-2-annonce-fin-de-service",
+   "work": "",
    "key": null,
-   "ts": 1798585641.421982,
+   "ts": 1798629703.798046,
    "type": "story",
    "files": [
-    "stories/20261229-c05f574e7ba1.jpg"
+    "stories/20261230-aac23707432f.jpg"
    ]
   }
  ],
