@@ -401,7 +401,8 @@
   "e822e080fe4b": 1798783731.86928,
   "1fd7a7df9970": 1798783731.869282,
   "06c5b5eec779": 1798783731.869284,
-  "436522cf630d": 1798794699.972996
+  "436522cf630d": 1798794699.972996,
+  "d43b055ae137": 1798802021.919525
  },
  "queue": [
   {
@@ -962,13 +963,49 @@
    "files": [
     "stories/20270101-436522cf630d.jpg"
    ]
+  },
+  {
+   "id": "d43b055ae137",
+   "headline": "Mushoku Tensei Saison 3 : la partie 2 sortira en juillet 2027",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-mushoku-tensei-saison-3-partie-2-date-sortie/",
+   "work": "Mushoku Tensei Saison 3",
+   "key": [
+    "2027",
+    "juillet",
+    "mushoku",
+    "partie",
+    "sortira",
+    "tensei"
+   ],
+   "ts": 1798802023.344606,
+   "type": "post",
+   "files": [
+    "posts/20270101-d43b055ae137.jpg"
+   ],
+   "caption": "🎬 MUSHOKU TENSEI SAISON 3 : LA PARTIE 2 SORTIRA EN JUILLET 2027\n\nUn nouveau visuel consacré au redoutable Dieu-Dragon Orsted a été dévoilé pour accompagner cette annonce. Alors que Rudeus Greyrat se prépare à affronter l’un des adversaires les plus puissants de ce monde, on fait le point sur la date de reprise de la série, son nombre d’épisodes et les prochains événements à venir dans l’histoire. (via Animotaku)\n\n📅 Date : Juillet 2027\n🎬 Studio : Bind\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 14\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Mushoku Tensei Saison 3\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Mushoku Tensei Saison 3 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#MushokuTenseiSaison3 #anime #animefr #japanime #manga",
+   "alt": "ANIME — Mushoku Tensei Saison 3 : la partie 2 sortira en juillet 2027",
+   "visual": "visuals/20270101-d43b055ae137.jpg"
+  },
+  {
+   "id": "d43b055ae137",
+   "headline": "Mushoku Tensei Saison 3 : la partie 2 sortira en juillet 2027",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/anime-mushoku-tensei-saison-3-partie-2-date-sortie/",
+   "work": "Mushoku Tensei Saison 3",
+   "key": null,
+   "ts": 1798802023.344606,
+   "type": "story",
+   "files": [
+    "stories/20270101-d43b055ae137.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798801995.6376243,
+ "ig_pause_until": 1798803835.4766498,
  "carousels_done": {
   "upcoming": "2026-W53",
   "movies": "2026-W52",
