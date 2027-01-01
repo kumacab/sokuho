@@ -1,7 +1,5 @@
 {
  "seen": {
-  "e8dff3698aca": 1796202141.155789,
-  "224635cdc9d1": 1796202143.028703,
   "ed45983b9565": 1796246958.376214,
   "ece433a0b7d3": 1796246959.816249,
   "a9d1888c0f5e": 1796291730.108624,
@@ -402,7 +400,8 @@
   "50b89283dbad": 1798729768.433457,
   "e822e080fe4b": 1798783731.86928,
   "1fd7a7df9970": 1798783731.869282,
-  "06c5b5eec779": 1798783731.869284
+  "06c5b5eec779": 1798783731.869284,
+  "436522cf630d": 1798794699.972996
  },
  "queue": [
   {
@@ -927,13 +926,49 @@
     "carousels/20261230-2026-W53-upcoming-5.jpg",
     "carousels/20261230-2026-W53-upcoming-6.jpg"
    ]
+  },
+  {
+   "id": "436522cf630d",
+   "headline": "Liste complète des animes du printemps 2027 : toutes les sorties de la…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/animes-printemps-2027/",
+   "work": "Liste complète des animes du printemps 2027",
+   "key": [
+    "2027",
+    "animes",
+    "complete",
+    "liste",
+    "printemps",
+    "sorties"
+   ],
+   "ts": 1798794702.607904,
+   "type": "post",
+   "files": [
+    "posts/20270101-436522cf630d.jpg"
+   ],
+   "caption": "🎬 LISTE COMPLÈTE DES ANIMES DU PRINTEMPS 2027 : TOUTES LES SORTIES DE LA…\n\nRetrouvez dans ce guide la liste complète des animes et films d’animation de la saison, avec leurs dates de sortie, leurs diffuseurs en France, leur disponibilité en VF et leurs synopsis. Parmi les animes attendus en avril 2027, nous retrouverons notamment la partie 2 de la saison 3 des Carnets de l’Apothicaire, ainsi que la saison 3 de The Dangers in My Heart. (via Animotaku)\n\n📅 Date : printemps 2027\n🎬 Studio : Cypic\n📺 Diffusion : Crunchyroll\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Liste complète des animes du printemps 2027\n📰 Source : Animotaku\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Liste complète des animes du printemps 2027 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#anime #animefr #japanime #manga #actuanime",
+   "alt": "ANIME — Liste complète des animes du printemps 2027 : toutes les sorties de la…",
+   "visual": "visuals/20270101-436522cf630d.jpg"
+  },
+  {
+   "id": "436522cf630d",
+   "headline": "Liste complète des animes du printemps 2027 : toutes les sorties de la…",
+   "category": "ANIME",
+   "link": "https://animotaku.fr/actualite/animes-printemps-2027/",
+   "work": "Liste complète des animes du printemps 2027",
+   "key": null,
+   "ts": 1798794702.607904,
+   "type": "story",
+   "files": [
+    "stories/20270101-436522cf630d.jpg"
+   ]
   }
  ],
  "posted": [],
  "last_recap": "2026-W46",
  "news_count": 39,
  "manual_reels": [],
- "ig_pause_until": 1798794677.5306804,
+ "ig_pause_until": 1798796516.398572,
  "carousels_done": {
   "upcoming": "2026-W53",
   "movies": "2026-W52",
