@@ -1,7 +1,5 @@
 {
  "seen": {
-  "ed45983b9565": 1796246958.376214,
-  "ece433a0b7d3": 1796246959.816249,
   "a9d1888c0f5e": 1796291730.108624,
   "3e5f6ae61ef9": 1796291730.108626,
   "703e3ebdb3ec": 1796291730.108628,
@@ -402,7 +400,8 @@
   "1fd7a7df9970": 1798783731.869282,
   "06c5b5eec779": 1798783731.869284,
   "436522cf630d": 1798794699.972996,
-  "d43b055ae137": 1798802021.919525
+  "d43b055ae137": 1798802021.919525,
+  "c6b9b150885f": 1798839505.535136
  },
  "queue": [
   {
@@ -982,6 +981,39 @@
     "carousels/20270101-2026-W53-movies-7.jpg",
     "carousels/20270101-2026-W53-movies-8.jpg",
     "carousels/20270101-2026-W53-movies-9.jpg"
+   ]
+  },
+  {
+   "id": "c6b9b150885f",
+   "headline": "L’anime Yuru Camp Saison 4 : Date de sortie + Affiche officielle",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2027/01/yuru-camp-saison-4-date-de-sortie-1er-avril-2027-anime/",
+   "work": "Yuru Camp Saison 4",
+   "key": [
+    "camp",
+    "officielle",
+    "yuru"
+   ],
+   "ts": 1798839507.254947,
+   "type": "post",
+   "files": [
+    "posts/20270101-c6b9b150885f.jpg"
+   ],
+   "caption": "🎬 L’ANIME YURU CAMP SAISON 4 : DATE DE SORTIE + AFFICHE OFFICIELLE\n\nFiche complète : Yuru Camp Saison 4 : date de sortie, streaming, trailer et infos Le site officiel a mis à jour le trailer de l’anime Yuru Camp Saison 4 ( Yuru Camp : Au grand air Saison 4, Laid-Back Camp Season 4 ) et révèle sa date de sortie : le 1er avril 2027 ! (via Adala News)\n\n📅 Date : 1er avril 2027\n🎥 Réalisation : Shin Tosaka\n📺 Diffusion : Crunchyroll\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Yuru Camp Saison 4\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan d’Yuru Camp Saison 4 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#YuruCampSaison4 #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime Yuru Camp Saison 4 : Date de sortie + Affiche officielle",
+   "visual": "visuals/20270101-c6b9b150885f.jpg"
+  },
+  {
+   "id": "c6b9b150885f",
+   "headline": "L’anime Yuru Camp Saison 4 : Date de sortie + Affiche officielle",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2027/01/yuru-camp-saison-4-date-de-sortie-1er-avril-2027-anime/",
+   "work": "Yuru Camp Saison 4",
+   "key": null,
+   "ts": 1798839507.254947,
+   "type": "story",
+   "files": [
+    "stories/20270101-c6b9b150885f.jpg"
    ]
   }
  ],
