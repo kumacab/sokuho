@@ -401,7 +401,8 @@
   "06c5b5eec779": 1798783731.869284,
   "436522cf630d": 1798794699.972996,
   "d43b055ae137": 1798802021.919525,
-  "c6b9b150885f": 1798839505.535136
+  "c6b9b150885f": 1798839505.535136,
+  "936cdad041f0": 1798846812.447258
  },
  "queue": [
   {
@@ -978,6 +979,39 @@
    "type": "story",
    "files": [
     "stories/20270101-c6b9b150885f.jpg"
+   ]
+  },
+  {
+   "id": "936cdad041f0",
+   "headline": "L’anime Mushoku Tensei Saison 3 Part 2 : Date de sortie + Affiche teaser",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2027/01/mushoku-tensei-saison-3-part-2-date-de-sortie-juillet-2027-anime/",
+   "work": "Mushoku Tensei Saison 3",
+   "key": [
+    "mushoku",
+    "part",
+    "tensei"
+   ],
+   "ts": 1798846813.572097,
+   "type": "post",
+   "files": [
+    "posts/20270101-936cdad041f0.jpg"
+   ],
+   "caption": "🎬 L’ANIME MUSHOKU TENSEI SAISON 3 PART 2 : DATE DE SORTIE + AFFICHE TEASER\n\nFiche complète : Mushoku Tensei Saison 3 : épisodes, streaming, date de sortie, trailer et infos Le combat le plus redouté de Rudeus approche ! Le site officiel a annoncé que la seconde partie de l’anime Mushoku Tensei Saison 3 ( Mushoku Tensei: Jobless Reincarnation III ) sera diffusée en juillet 2027, avec une affiche teaser consacrée à Orsted, le Dieu Dragon ! (via Adala News)\n\n📅 Date : juillet 2027\n🎬 Studio : Bind\n🎥 Réalisation : Ryosuke Shibuya\n📺 Diffusion : Crunchyroll\n🔢 Épisodes : 14\n\n💬 Hype ou pas hype ? 🔥\n\n📌 Œuvre : Mushoku Tensei Saison 3\n📰 Source : Adala News\n🖼️ Visuel officiel © ses ayants droit\n\n📤 Partage à un pote fan de Mushoku Tensei Saison 3 et enregistre le post\n🔔 Abonne-toi à @sokuho.fr pour avoir les annonces en premier\n\n#MushokuTenseiSaison3 #anime #animefr #japanime #manga",
+   "alt": "ANIME — L’anime Mushoku Tensei Saison 3 Part 2 : Date de sortie + Affiche teaser",
+   "visual": "visuals/20270101-936cdad041f0.jpg"
+  },
+  {
+   "id": "936cdad041f0",
+   "headline": "L’anime Mushoku Tensei Saison 3 Part 2 : Date de sortie + Affiche teaser",
+   "category": "ANIME",
+   "link": "https://adala-news.fr/2027/01/mushoku-tensei-saison-3-part-2-date-de-sortie-juillet-2027-anime/",
+   "work": "Mushoku Tensei Saison 3",
+   "key": null,
+   "ts": 1798846813.572097,
+   "type": "story",
+   "files": [
+    "stories/20270101-936cdad041f0.jpg"
    ]
   }
  ],
